@@ -94,7 +94,7 @@ for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sta
 import imgs, hashlib
 IMG = imgs.build(posts, OUT)
 imgs.render(imgs.hero_svg({"slug": "home", "cat": "PS5", "title": SITE, "desc": TAGLINE, "body": ""}).replace(">PS5<", ">GAME &amp; TECH<"), os.path.join(OUT, "img", "og-default.jpg"), 85)
-AUTHOR = "サム"
+AUTHOR = "Kitten Paw"
 AUTHOR_BIO = "Kitten Paw Tutorials 運営。東京在住16年以上、日本語と英語のバイリンガル（JLPT N1）。ゲーム機・PC・ガジェットのトラブルを、日本語と英語の両方の情報で調べて、わかりやすく解説しています。"
 CAT = '''<svg width="{s}" height="{s}" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#181716"/><path d="M14 22 L18 8 L28 18 Z M50 22 L46 8 L36 18 Z" fill="#fff"/><ellipse cx="32" cy="36" rx="20" ry="17" fill="#fff"/><circle cx="25" cy="34" r="2.6" fill="#181716"/><circle cx="39" cy="34" r="2.6" fill="#181716"/><path d="M29 41 Q32 44 35 41" stroke="#181716" stroke-width="1.8" fill="none"/><path d="M30.5 38 h3 l-1.5 1.6z" fill="#b88a48"/></svg>'''
 def avatar(s): return CAT.replace("{s}", str(s))
