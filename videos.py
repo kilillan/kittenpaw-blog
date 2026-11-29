@@ -9,12 +9,12 @@ VIDEOS = {
     "ps5-system-software-error": "DGqL1w29yvc",
     "rayban-meta-photo-import": "TglbZxuiFos",
     "rayban-meta-first-steps": "2AmH-a9ujYc",
+    "gta6-code-expiry": "sV8fHDFSFwA",
 }
 
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
 PENDING = {
     "gta6-ssd-osusume": "-6346835893294772768",
-    "gta6-code-expiry": "-5640777564873931097",
     "gta6-update-01-002-002": "-6368008049977243623",
     "gta6-ce-100096-6": "-2191796921119060726",
     "gta6-ce-109573-5": "6587905270055979761",
