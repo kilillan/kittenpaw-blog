@@ -110,7 +110,8 @@ def steps_fig(p):
     alt = "図解：" + (head or "手順") + "：" + " → ".join(steps)
     return f'<figure><img src="{PREFIX}/img/{p["slug"]}-steps.webp" alt="{e(alt)}" width="1200" loading="lazy"><figcaption>図解：{e(head or "手順")}</figcaption></figure>'
 def related(p):
-    rs = [q for q in posts if q["cat"] == p["cat"] and q["slug"] != p["slug"]][:3]
+    rs = [q for q in posts if q["cat"] == p["cat"] and q["slug"] != p["slug"]]
+    rs = (rs + [q for q in posts if q["cat"] != p["cat"]])[:3]
     if not rs: return ""
     return '<div class="related"><h2>あわせて読みたい</h2>' + "".join(card(q, False) for q in rs) + "</div>"
 from videos import VIDEOS
@@ -129,6 +130,11 @@ for p in posts:
         {"@type": "ListItem", "position": 1, "name": "ホーム", "item": BASE + "/"},
         {"@type": "ListItem", "position": 2, "name": p["cat"], "item": f'{BASE}/category/{CSLUG[p["cat"]]}/'},
         {"@type": "ListItem", "position": 3, "name": p["title"], "item": BASE + path}]}, ensure_ascii=False)
+    vld = ""
+    if v:
+        vld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "VideoObject", "name": p["title"], "description": p["desc"],
+            "thumbnailUrl": [f"https://i.ytimg.com/vi/{v}/hqdefault.jpg"], "uploadDate": p["date"] + "T00:00:00+09:00",
+            "embedUrl": f"https://www.youtube.com/embed/{v}", "contentUrl": ylink}, ensure_ascii=False) + "</script>"
     sl = SUMLABEL[int(hashlib.md5(p["slug"].encode()).hexdigest(), 16) % 3]
     updline = f' ・ 更新：{upd}' if upd != p["date"] else ""
     tested = f'<div class="tested"><b>✔ 実際に試しました：</b>{e(p["tested"])}</div>' if p.get("tested") else ""
@@ -139,7 +145,6 @@ for p in posts:
 <p class="disc">{e(DISCLOSE)}</p><div class="summary"><b>{sl}：</b>{e(p["summary"])}</div>
 {tested}
 {video_html(p)}
-{items_html(p["items"][:1])}
 {toc(p["body"])}
 {steps_fig(p) if (IMG[p["slug"]]["steps"] or (0, 0, 0))[2] == -1 else ""}
 {md(p["body"], steps_fig(p), (IMG[p["slug"]]["steps"] or (0, 0, 0))[2])}
@@ -148,11 +153,11 @@ for p in posts:
 <a class="yt" href="{ylink}" rel="noopener" target="_blank">▶ YouTubeで見る・コメントする</a>
 <div class="author">{avatar(56)}<div><b>この記事を書いた人：{AUTHOR}</b><p>{e(AUTHOR_BIO)}</p></div></div>
 {related(p)}</article>"""
-    write(path, page(f'{p["title"]} | {SITE}', p["desc"], body, path, "article", f'<script type="application/ld+json">{ld}</script><script type="application/ld+json">{crumbs}</script>', himg))
-write("/", page(f"{SITE} | {TAGLINE}", TAGLINE + "。GTA6、PS5、Ray-Ban Meta、Windowsのトラブル解決ガイド。", f'<p class="disc">{e(DISCLOSE)}</p>' + "".join(card(p) for p in posts), "/"))
+    write(path, page(f'{p["title"]} | {SITE}', p["desc"], body, path, "article", f'<script type="application/ld+json">{ld}</script><script type="application/ld+json">{crumbs}</script>{vld}', himg))
+write("/", page(f"{SITE} | {TAGLINE}", TAGLINE + "。GTA6、PS5、Ray-Ban Meta、Windowsのトラブル解決ガイド。", f'<h1 style="font-size:24px;margin:0 0 6px">ゲーム・ガジェットのエラー解決ガイド</h1><p>PS5やGTA6のエラーコード、Windowsの更新エラー、Ray-Ban Metaの不具合などを、手順つきで解説しています。各記事はYouTube動画とあわせて確認できます。</p><p class="disc">{e(DISCLOSE)}</p>' + "".join(card(p) for p in posts), "/"))
 for c in CATS:
     ps = [p for p in posts if p["cat"] == c]
-    write(f"/category/{CSLUG[c]}/", page(f"{c}の記事一覧 | {SITE}", f"{c}のエラーや使い方の解説記事一覧。", f"<h1>{e(c)}</h1>" + "".join(card(p) for p in ps), f"/category/{CSLUG[c]}/"))
+    write(f"/category/{CSLUG[c]}/", page(f"{c}の記事一覧 | {SITE}", f"{c}のエラーや使い方の解説記事一覧。", f"<h1>{e(c)}</h1><p>{e(c)}のエラーや使い方の解説記事一覧です（{len(ps)}件）。</p>" + "".join(card(p) for p in ps), f"/category/{CSLUG[c]}/"))
 about = f"""<article><h1>このサイトについて</h1><p>Kitten Paw Tutorialsは、ゲーム機・PC・ガジェットのエラーや使い方を、わかりやすく解説するサイトです。YouTubeチャンネル「Kitten Paw Tutorials」と連動して、動画の内容を記事でも確認できるようにしています。</p>
 <h2>運営者</h2><div class="author">{avatar(64)}<div><b>{AUTHOR}</b><p>{e(AUTHOR_BIO)}</p></div></div>
 <h2>記事の作り方</h2><p>記事の内容は、各メーカーの公式サポート情報などをもとに作成していますが、最新の状況と異なる場合があります。お使いの機器の公式サポートもあわせてご確認ください。</p><p>{e(AMZNOTE)}</p></article>"""
@@ -162,7 +167,11 @@ privacy = f"""<article><h1>プライバシーポリシー</h1><h2>広告につ�
 <h2>免責事項</h2><p>当サイトの情報はできるかぎり正確に提供するよう努めていますが、内容の正確性や安全性を保証するものではありません。当サイトの情報を利用したことによる損害について、一切の責任を負いかねます。</p>
 <h2>お問い合わせ</h2><p>お問い合わせは、<a href="{YT}">YouTubeチャンネル</a>のコメント欄からお願いします。</p><p>制定日：2026年11月26日</p></article>"""
 write("/privacy/", page(f"プライバシーポリシー | {SITE}", "Kitten Paw Tutorialsのプライバシーポリシー", privacy, "/privacy/"))
-urls = ["/", "/about/", "/privacy/"] + [f"/category/{CSLUG[c]}/" for c in CATS] + [f"/posts/{p['slug']}/" for p in posts]
-write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{BASE}{u}</loc></url>" for u in urls) + "</urlset>")
+latest = max(p.get("updated", p["date"]) for p in posts)
+lm = {"/": latest, "/about/": latest, "/privacy/": "2026-11-26"}
+for c in CATS: lm[f"/category/{CSLUG[c]}/"] = max([p.get("updated", p["date"]) for p in posts if p["cat"] == c] or [latest])
+for p in posts: lm[f"/posts/{p['slug']}/"] = p.get("updated", p["date"])
+urls = list(lm)
+write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{lm[u]}</lastmod></url>" for u in urls) + "</urlset>")
 write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 print("pages", len(urls))

@@ -118,7 +118,7 @@ def pick(p):
     """図の中身: 手順リスト。なければ見出しを「この記事のポイント」として使う（位置 -1 = 本文の先頭）"""
     h, st, i = first_steps(p["body"])
     if len(st) >= 2: return h, st, i
-    hs = [re.sub(r"^\d+[.．]\s*", "", l[3:]) for l in p["body"].strip().split("\n") if l.startswith("## ")]
+    hs = [re.sub(r"^\d+[.．]\s*", "", l[3:]) for l in p["body"].strip().split("\n") if l.startswith("## ") and "よくある質問" not in l]
     return ("この記事のポイント", hs, -1) if len(hs) >= 3 else (None, [], -1)
 
 def wrap(t, n):
