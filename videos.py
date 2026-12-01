@@ -11,11 +11,11 @@ VIDEOS = {
     "rayban-meta-first-steps": "2AmH-a9ujYc",
     "gta6-code-expiry": "sV8fHDFSFwA",
     "gta6-update-01-002-002": "LZ6zOExxyn8",
+    "gta6-update-1003": "FSBJkaMxkaA",
 }
 
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
 PENDING = {
-    "gta6-update-1003": "3709435013743135787",
     "gta6-ssd-osusume": "-6346835893294772768",
     "gta6-ce-100096-6": "-2191796921119060726",
     "gta6-ce-109573-5": "6587905270055979761",
