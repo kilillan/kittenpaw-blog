@@ -138,4 +138,102 @@ A. No. Low Power Mode cuts background activity like Mail fetch and some visual e
  items=[("USB-C fast charger for iPhone", s("usb c fast charger iphone"), "Quick top-ups so you can stay under 80%"),
         ("MagSafe power bank", s("magsafe power bank"), "Extra battery for long days"),
         ("Braided USB-C cable", s("braided usb c cable"), "A sturdy spare cable")]),
+dict(slug="bf6-javelin-anticheat-error", cat="Battlefield 6", date="2026-12-06",
+ title="Battlefield 6 \"EA Javelin Anticheat Encountered an Error\" (94): How to Fix It on PC",
+ desc="Fix the Battlefield 6 error \"EA Javelin anticheat encountered an error\" (94) on PC: run the EA app as administrator, reinstall EA Javelin from C:\\Program Files\\EA\\AC, repair the game files, and check Secure Boot. Steps from EA Help.",
+ summary="Close everything, right-click the EA app and choose Run as administrator, then launch Battlefield 6 from the EA app (even if you own it on Steam). If that fails, reinstall the anticheat with EAAntiCheat.Installer.exe in C:\\Program Files\\EA\\AC, then repair the game files.",
+ body="""## What this error is telling you
+Battlefield 6 uses EA Javelin, EA's own kernel-level anticheat. Before you reach the main menu, a Javelin service has to start and check that your PC is in a state it trusts. When the service cannot start, or something it checks fails, the game stops with "EA Javelin anticheat encountered an error", sometimes with a number such as (94). EA's Battlefield 6 help page lists the same three first moves for it: run the EA app as administrator, launch from the EA app, and reinstall the anticheat. The order below follows that, from quickest to most involved.
+## Fix 1: Give the EA app admin rights and launch from it
+The Javelin service is installed and started by the EA app, so the app needs permission to do that.
+1. Close Battlefield 6, the EA app and Steam or Epic if they are open (check the system tray too)
+2. Right-click the EA app icon and choose Run as administrator
+3. In the EA app, open Library, select Battlefield 6 and press Play
+Do this even if you bought the game on Steam or the Epic Games Store. EA says the admin step applies to those copies as well.
+## Fix 2: Reinstall EA Javelin anticheat
+If the service files themselves are damaged, a clean reinstall replaces them. EA keeps the installer on your PC.
+1. Fully exit the game and the EA app
+2. Open File Explorer and go to C:\\Program Files\\EA\\AC
+3. Right-click EAAntiCheat.Installer.exe and choose Run as administrator
+4. Pick Battlefield 6 in the list
+5. Select Uninstall, wait for it to finish, then select Install
+6. When you see "Install success!", restart your PC and launch the game from the EA app
+If the folder is missing, EA also offers the installer as a download on its EA anticheat help page.
+## Fix 3: Repair the game files
+A single missing or modified game file is enough for the anticheat to refuse to load the game.
+EA app:
+1. Open Library and find Battlefield 6
+2. Select the Manage icon (three dots)
+3. Choose Repair and let it finish
+Steam:
+1. Right-click Battlefield 6 in your Library and choose Properties
+2. Open Installed Files
+3. Click Verify integrity of game files
+## Fix 4: Check Secure Boot and close blocked software
+Battlefield 6 requires Secure Boot on PC, and Javelin refuses to run next to some input tools.
+1. Press Windows + R, type msinfo32 and press Enter
+2. In System Summary, find Secure Boot State. It should say On
+3. If it says Off, Secure Boot has to be enabled in your PC's UEFI/BIOS settings. Follow your motherboard or PC maker's guide, because the menu names differ between brands
+If you get a message saying some software cannot be used at the same time as the game, EA names Interception, AutoHotkey and reWASD as programs that are not allowed. Close them completely (including tray icons) and restart the game.
+## If you see a different Javelin error number
+EA lists separate steps for some numbered Javelin errors on its EA anticheat help page. For example, #115 and #1053 are fixed with the same admin plus Uninstall/Install routine above, and #1053 can also mean your antivirus is blocking EAAntiCheat.GameService.exe. #95 points to tampering, VPN or proxy software, or outdated fan-control and device software.
+## Frequently asked questions
+Q. Is it safe to uninstall EA Javelin anticheat?
+A. Yes. Games that need it just will not start until you install it again, which is why the steps above reinstall it right away.
+Q. I bought Battlefield 6 on Steam. Do I still need the EA app?
+A. Yes. The EA app runs alongside Steam for EA games, and EA's steps tell Steam players to run the EA app as administrator too.
+Q. Will turning on Secure Boot delete anything?
+A. Enabling Secure Boot does not erase your files, but it only works when Windows was installed in UEFI mode. If msinfo32 shows BIOS Mode as Legacy, read your PC maker's instructions before changing anything.""",
+ items=[("PCIe 4.0 NVMe SSD 2TB", s("pcie 4.0 nvme ssd 2tb"), "Room for big shooters like Battlefield 6"),
+        ("Cat 6 Ethernet cable", s("cat 6 ethernet cable"), "A steadier connection than Wi-Fi for online matches"),
+        ("Wired gaming headset with mic", s("wired gaming headset with mic"), "Hear footsteps and talk to your squad")]),
+dict(slug="one-airpod-not-working", cat="AirPods", date="2026-12-06",
+ title="One AirPod Not Working? How to Fix No Sound in the Left or Right AirPod",
+ desc="Only one AirPod playing sound, or one side quieter? Apple's steps in order: charge both for 30 seconds, test the silent AirPod alone, center the audio Balance, clean the mesh, then forget and reset your AirPods (including AirPods Pro 3 and AirPods 4).",
+ summary="Put both AirPods in the case for 30 seconds, open it next to your iPhone and check both are charging. Test the silent AirPod on its own. If one side is only quieter, center Settings › Accessibility › Audio & Visual › Balance. Still silent? Forget This Device and reset the AirPods.",
+ body="""## Dead side or just quiet side?
+Before you change anything, listen carefully. If one AirPod makes no sound at all, it is usually a charge or connection problem, and the first two fixes are for you. If both work but one is clearly quieter, skip to the Balance and cleaning section. Apple splits its own troubleshooting the same way.
+## Step 1: Give both AirPods 30 seconds in the case
+A flat AirPod cannot connect, even when the other one works fine.
+1. Make sure the charging case itself has charge. If it will not charge, clean its charging port first
+2. Put both AirPods in the case and close the lid
+3. Wait 30 seconds
+4. Open the case right next to your iPhone or iPad
+5. Look at the battery card that pops up and check that each AirPod shows as charging
+## Step 2: Test the silent AirPod on its own
+This tells you whether the AirPod or the pairing is the problem.
+1. Put the AirPod that is not working in the correct ear
+2. Leave the other AirPod in the case and close the lid
+3. Make sure the AirPods are connected to your iPhone or iPad
+4. Play some audio
+If it plays now, put both back in the case for 30 seconds, open the case near your device and test them together. If it stays silent, go to the reset.
+## If one AirPod is quieter than the other
+Two things cause this: a shifted audio balance, or debris on the speaker mesh.
+1. Open Settings and tap Accessibility
+2. Tap Audio & Visual
+3. Scroll to Balance and drag the slider to the middle
+Then remove the ear tips (on AirPods Pro) and look at the microphone and speaker mesh on each AirPod. If you see wax or dust, clean it gently following Apple's cleaning guide. Do not push anything sharp into the mesh.
+## Step 3: Forget and reset your AirPods
+A reset clears the link between the two AirPods, the case and your devices, which is often what fixes a stubborn silent side.
+First, forget them on your iPhone:
+1. Put the AirPods in the case, close the lid and wait 30 seconds
+2. Open Settings and tap Bluetooth
+3. Tap the More Info button next to your AirPods, tap Forget This Device, then confirm
+AirPods Pro 3, AirPods 4 (all models) and AirPods 5:
+1. Open the lid
+2. Double-tap the front of the case while the status light is on
+3. Double-tap again when the light flashes white
+4. Double-tap a third time when it flashes faster
+5. When the light flashes amber, then white, follow the steps on your iPhone to reconnect
+Older models (AirPods 1 to 3, AirPods Pro and AirPods Pro 2): with the lid open, press and hold the setup button on the back of the case for about 15 seconds, until the status light flashes amber, then white.
+## Frequently asked questions
+Q. Will resetting my AirPods delete anything?
+A. No. You just need to reconnect them to your devices afterwards.
+Q. The status light never flashes white on my AirPods 4. What now?
+A. Apple's tip is to close the lid for 20 seconds, open it, and repeat the double-tap sequence until the light flashes amber, then white.
+Q. One AirPod still does not work after a reset. Is it broken?
+A. If it charges but never plays sound after all of these steps, contact Apple Support or book a repair. A single AirPod can be replaced.""",
+ items=[("AirPods cleaning kit", s("airpods cleaning kit"), "Clear wax from the speaker mesh safely"),
+        ("USB-C wall charger", s("usb c wall charger 20w"), "Make sure the case actually charges"),
+        ("Replacement silicone ear tips", s("replacement ear tips for airpods pro"), "Fresh tips for AirPods Pro")]),
 ]
