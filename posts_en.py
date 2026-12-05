@@ -5,6 +5,49 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="iphone-keyboard-tricks", cat="iPhone", date="2026-12-05", yt="Ibzu6sDwcfs",
+ title="5 iPhone Keyboard Tricks That Make Typing Faster",
+ desc="Five built-in iPhone keyboard tricks with exact steps: keyboard haptics, the one-handed keyboard, three-finger undo, Text Replacement and the Space bar trackpad.",
+ summary="Hold the Space bar to turn the keyboard into a trackpad, swipe left with three fingers to undo, set up Text Replacement in Settings › General › Keyboard, and turn on Haptic in Settings › Sounds & Haptics › Keyboard Feedback.",
+ body="""## Why bother
+Most people use the iPhone keyboard exactly as it came out of the box. These five tricks are already built in, cost nothing, and take less than a minute each to learn.
+## Trick 1: Feel every key press
+Keyboard haptics give a tiny tap under your thumb for each key, which makes typos easier to notice without looking.
+1. Open Settings and tap Sounds & Haptics
+2. Tap Keyboard Feedback
+3. Turn on Haptic
+Not feeling anything? Check that Vibration is on in Settings › Accessibility › Touch.
+## Trick 2: Shrink the keyboard toward your thumb
+The one-handed keyboard moves the keys to the left or right edge so your thumb can reach every letter.
+1. Touch and hold the Emoji key or the Switch Keyboard key
+2. Tap the left or right keyboard layout
+3. To go back, touch and hold the same key and pick the centered layout
+Availability can vary by model and how the phone is being held.
+## Trick 3: Undo with three fingers
+Deleted a sentence by mistake? A three-finger swipe brings it back.
+- Undo: swipe left with three fingers, then tap Undo
+- Redo: swipe right with three fingers, then tap Redo
+## Trick 4: Let shortcuts type for you
+Text Replacement expands a short code into a full phrase, like your email address or a reply you send every day.
+1. Open Settings and tap General
+2. Tap Keyboard, then Text Replacement
+3. Tap the Add button, type the full phrase and the shortcut, then save
+You can also get there while typing: touch and hold the Emoji or Switch Keyboard key and tap Keyboard Settings.
+## Trick 5: Turn the keyboard into a trackpad
+Tapping exactly between two letters is hard. The Space bar trackpad lets you slide the cursor precisely.
+1. Touch and hold the Space bar until the keyboard turns light gray
+2. Without lifting your finger, slide to move the cursor
+3. Let go when it is where you want it
+## Frequently asked questions
+Q. I turned on Haptic but feel nothing. Why?
+A. Keyboard haptics need Vibration. Go to Settings › Accessibility › Touch and turn on Vibration.
+Q. Can I add a Text Replacement without leaving the app I am typing in?
+A. Yes. Touch and hold the Emoji or Switch Keyboard key, tap Keyboard Settings, then Text Replacement.
+Q. The Space bar does not turn gray. What now?
+A. Keep your finger still on the Space bar until the letters disappear, then slide. Sliding too early just types a space.""",
+ items=[("Bluetooth keyboard for iPhone", s("bluetooth keyboard for iphone"), "For long messages and notes"),
+        ("Phone grip ring", s("phone grip ring magsafe"), "Steadier one-handed typing"),
+        ("Matte iPhone screen protector", s("matte iphone screen protector"), "Smoother glide for the trackpad trick")]),
 dict(slug="iphone-battery-settings", cat="iPhone", date="2026-12-05", yt="vvO88Wu02wc",
  title="5 iPhone Battery Settings to Change Tonight (Exact Menu Paths)",
  desc="Five iPhone battery settings worth changing, with the exact menu path for each: Auto-Brightness, 5G Auto, Always On Display, Adaptive Power and an 80% Charge Limit.",
