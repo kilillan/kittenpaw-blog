@@ -5,6 +5,55 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="airpods-hidden-tricks", cat="AirPods", date="2026-12-05",
+ title="5 Hidden AirPods Tricks That Feel Like Magic (With Exact Steps)",
+ desc="Five lesser-used AirPods features with exact steps: noise cancelling with one AirPod, Share Audio, Live Listen, Head Gestures and Live Translation, plus which models support each.",
+ summary="Turn on Noise Cancellation with One AirPod in Settings › Accessibility › AirPods, share a movie with Share Audio, add Live Listen to Control Center, nod or shake your head to answer calls, and try Live Translation (beta) by holding both stems.",
+ body="""## Before you try these
+Not every trick works on every pair, so each section lists the supported models. Keep your iPhone and AirPods up to date, and put the AirPods in your ears before you open their settings.
+## Silence the room with just one AirPod
+Why it matters: you can keep one ear in for a call or a podcast and still get noise cancellation. Works on AirPods Pro, AirPods 4 with Active Noise Cancellation and AirPods 5.
+1. Open Settings and tap Accessibility
+2. Under Accessories, tap AirPods
+3. Turn on Noise Cancellation with One AirPod
+## Share one iPhone between two sets of headphones
+Why it matters: two people can watch the same video without a splitter or a speaker. You need AirPods or compatible Beats.
+1. Start playing something with your own AirPods connected
+2. Open Control Center and tap the AirPods icon on the Now Playing control
+3. Tap Share Audio
+4. Bring your friend's headphones close (they may need to be in pairing mode), then follow the prompts
+To stop, tap the Share Audio button again and tap the name of your friend's headphones.
+## Use your iPhone as a remote microphone
+Why it matters: Live Listen sends what the iPhone microphone picks up to your AirPods, which helps when someone is speaking across a noisy table. Needs iOS 14.3 or later.
+1. Open Control Center and tap the Add Controls button
+2. Tap Add a Control
+3. Under Hearing Accessibility, tap Live Listen
+4. With your AirPods connected, open Control Center, tap Live Listen, and place the iPhone near the person speaking
+Let people around you know when you are using it.
+## Answer calls by moving your head
+Why it matters: you can respond when your hands are full. Works on AirPods 4 and later, AirPods Pro 2 and later, and AirPods Max 2.
+1. Wear your AirPods and open Settings
+2. Tap the name of your AirPods
+3. Tap Head Gestures (or Controls & Gestures) and turn on Head Gestures
+- Nod up and down to accept a call or reply to a notification
+- Shake side to side to decline a call or dismiss a notification
+- Announce Calls and Announce Notifications need to be on. The notification switch is in Settings › Notifications › Announce Notifications
+## Understand another language with Live Translation
+Why it matters: you can follow an in-person conversation without passing a phone back and forth. It is a beta feature, needs iOS 26 or later, an iPhone 15 Pro or later with Apple Intelligence turned on, the Translate app, up-to-date AirPods firmware, and AirPods 4 (ANC), AirPods 5, AirPods Pro 2, AirPods Pro 3 or AirPods Max 2.
+1. Wear your AirPods, open Settings and tap the name of your AirPods
+2. Tap Live Translation (Beta) and download the languages you need
+3. To start, press and hold the stem on both AirPods at the same time (on AirPods Max 2, hold the listening mode button)
+You can also open the Translate app, tap Live, choose the languages and tap Start Translation. Some features are not available in every region or language.
+## Frequently asked questions
+Q. I cannot find Live Translation in my AirPods settings. Why?
+A. Check the requirements above: a supported AirPods model, an iPhone 15 Pro or later with Apple Intelligence on, current software and firmware, and availability in your region and language.
+Q. My head gestures do nothing. What should I check?
+A. Make sure Head Gestures is on, and that Announce Calls and Announce Notifications are turned on too.
+Q. Does Share Audio work with Beats?
+A. Yes, with compatible Beats headphones. Both sets of headphones are used with the same supported iPhone or iPad.""",
+ items=[("AirPods replacement ear tips", s("airpods pro replacement ear tips"), "A good seal helps noise cancellation"),
+        ("AirPods case cover with clip", s("airpods case cover with clip"), "Harder to lose, easier to grab"),
+        ("AirPods cleaning kit", s("airpods cleaning kit"), "Keeps mics and speaker mesh clear")]),
 dict(slug="iphone-keyboard-tricks", cat="iPhone", date="2026-12-05", yt="Ibzu6sDwcfs",
  title="5 iPhone Keyboard Tricks That Make Typing Faster",
  desc="Five built-in iPhone keyboard tricks with exact steps: keyboard haptics, the one-handed keyboard, three-finger undo, Text Replacement and the Space bar trackpad.",
