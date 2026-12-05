@@ -28,3 +28,11 @@
 - 記事を直したら `updated="YYYY-MM-DD"` を付ける。サイトマップの lastmod に反映される。
 - 動画がある記事には VideoObject の構造化データが自動で付く。
 - 同じ型の記事を量産しない。見出しの構成や切り口を記事ごとに変える。
+
+# English guides for Top5tech (2026-12-05 added)
+
+- Every Top5tech Short gets one English post at https://kilillan.github.io/kittenpaw-blog/en/SLUG/ .
+- Add it to `EN_POSTS` in `posts_en.py` (slug, cat, date, title, desc, summary, body, items, and `yt` = YouTube ID once published). `gen_en.py` builds `/en/`, its header images (`img/en/`) and adds the pages to the sitemap; `gen.py` calls it automatically.
+- English only, amazon.com links with tag=kittenpaw23-20 (helper `s()` in posts_en.py). Never put Japanese chrome or amazon.co.jp links on /en/ pages.
+- Content: every menu path verified against the official support page, one short "why" per tip, numbered steps, model/version notes, and a "Frequently asked questions" section. Vary headings and angle between posts.
+- Build: `python3 gen.py && rm -rf docs && cp -r site docs && rm -rf site`, then commit and push to main.
