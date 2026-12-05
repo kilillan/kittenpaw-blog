@@ -236,4 +236,54 @@ A. If it charges but never plays sound after all of these steps, contact Apple S
  items=[("AirPods cleaning kit", s("airpods cleaning kit"), "Clear wax from the speaker mesh safely"),
         ("USB-C wall charger", s("usb c wall charger 20w"), "Make sure the case actually charges"),
         ("Replacement silicone ear tips", s("replacement ear tips for airpods pro"), "Fresh tips for AirPods Pro")]),
+dict(slug="steam-disk-write-error", cat="Steam", date="2026-12-06",
+ title="Steam \"Disk Write Error\" When Installing or Updating: 4 Fixes That Work",
+ desc="Steam says \"An error occurred while updating (disk write error)\"? Clear the download cache, repair the library folder, verify the game files, then give Steam admin rights and an antivirus exclusion. Exact menu paths for the current Steam client on Windows.",
+ summary="Quick fix: Steam › Settings › Downloads › Clear Download Cache. If the error comes back, go to Settings › Storage, pick the drive, open the three-dot menu and choose Repair Folder. Then verify the game's files, and as a last step run Steam as administrator and add the Steam folder to your antivirus exclusions.",
+ body="""## What \"disk write error\" actually means
+The full message reads something like \"An error occurred while installing [game] (disk write error)\" or \"while updating\". Steam downloaded data but could not save it to your drive. It is almost never a dead drive. The usual suspects are a corrupted download cache, a library folder Steam no longer has permission to write to, a broken game file, or an antivirus scanner locking a file at the exact moment Steam tries to write it.
+Before anything else, restart Steam (Steam › Exit, then open it again) and try the download once more. If the error repeats, work through the fixes below in order. Each one is quick and none of them deletes your saves.
+## Fix 1: Clear the download cache
+Stale or half-written chunks in the cache are the most common cause, and clearing it takes ten seconds.
+1. Click the Steam menu in the top-left corner and choose Settings
+2. Open the Downloads tab
+3. Next to Clear Download Cache, click Clear Cache
+4. Confirm, then start the install or update again
+Your installed games are not touched. Steam simply forgets the temporary download data and fetches it fresh.
+## Fix 2: Repair the Steam library folder
+When folder permissions get out of sync, for example after moving a library or changing Windows accounts, Steam can read the folder but not write to it. Steam has a built-in repair for exactly this.
+1. Open Steam › Settings › Storage
+2. Use the drop-down at the top to select the drive that holds the game
+3. Click the three-dot menu on the right of that drive
+4. Choose Repair Folder and approve the Windows prompt if one appears
+When it finishes, retry the download. If you have several library drives, repair the one the game installs to.
+## Fix 3: Verify integrity of game files
+If the error only happens with one game, one of its existing files may be damaged, so Steam cannot overwrite it during an update.
+1. Open your Library
+2. Right-click the game and choose Properties
+3. Select Installed Files
+4. Click Verify integrity of game files
+Steam checks every file against the server copy and re-downloads only the ones that do not match. Big games can take several minutes.
+## Fix 4: Run Steam as administrator and exclude it from antivirus
+Security software scans new files as they appear. If it locks a file while Steam is still writing it, Steam reports a disk write error.
+1. Exit Steam completely
+2. Right-click the Steam shortcut and choose Run as administrator, then retry the download
+3. If that works, add an exclusion so you do not need admin mode every time: open Windows Security › Virus & threat protection › Manage settings (under Virus & threat protection settings) › Exclusions › Add or remove exclusions › Add an exclusion › Folder
+4. Pick your Steam folder (by default C:\\Program Files (x86)\\Steam) and any other Steam library folders
+Using a third-party antivirus? Look for its own exclusions or allow-list setting and add the same folders there.
+## Still stuck? Three last checks
+- Free space: big updates need room for the new files before the old ones are removed. Check the drive in Settings › System › Storage and free up more space than the update size
+- Write protection: right-click the Steam library folder › Properties and make sure your account has Full control on the Security tab
+- Drive health: in File Explorer, right-click the drive › Properties › Tools › Check, to scan the drive for file system errors
+## Frequently asked questions
+Q. Will clearing the download cache or repairing the folder delete my games or saves?
+A. No. Both only reset temporary download data and folder permissions. Installed games and save files stay where they are.
+Q. The error only happens on one drive. What does that tell me?
+A. The problem is with that library folder or drive. Run Repair Folder on it, check its free space, and scan it for errors. As a workaround, you can install the game to a different library drive from the install dialog.
+Q. Is it safe to keep Steam excluded from antivirus scans?
+A. Excluding only the Steam folder is a common fix, but it means files there are not scanned in real time. If you prefer, remove the exclusion after the update finishes and run a manual scan.""",
+ items=[("NVMe SSD 1TB for a fresh game library", s("nvme ssd 1tb"), "Give big games a fast drive with room to update"),
+        ("External SSD 1TB", s("portable ssd 1tb"), "Back up your Steam library before moving drives"),
+        ("Cat 6 Ethernet cable", s("cat 6 ethernet cable"), "Steadier downloads than Wi-Fi")]),
+
 ]
