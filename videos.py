@@ -21,4 +21,11 @@ VIDEOS = {
 PENDING = {
     "gta6-ssd-osusume": "-6346835893294772768",
     "ps5-nw-102261-2": "4077206858076341468",
+    "ps5-ce-100028-1": "5920114379092282051",
+}
+
+# English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
+PENDING_EN = {
+    "bf6-javelin-anticheat-error": "6544986125125370075",
+    "one-airpod-not-working": "-4169979434370708835",
 }
