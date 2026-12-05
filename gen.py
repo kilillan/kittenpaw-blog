@@ -50,7 +50,7 @@ def page(title, desc, body, path, canonical_type="website", extra_head="", image
 <link rel="stylesheet" href="{PREFIX}/style.css">{extra_head}</head><body>
 <header><div class="in"><div><a class="logo" href="{PREFIX}/">Kitten Paw <span>Tutorials</span></a><p class="tag">{e(TAGLINE)}</p></div><nav>{nav}</nav></div></header>
 <main>{body}</main>
-<footer><div class="in"><p>{e(AMZNOTE)}</p><p><a href="{PREFIX}/about/">このサイトについて</a> ・ <a href="{PREFIX}/privacy/">プライバシーポリシー</a> ・ <a href="{YT}" rel="noopener">YouTubeチャンネル</a></p><p>© 2026 {e(SITE)}</p></div></footer></body></html>"""
+<footer><div class="in"><p>{e(AMZNOTE)}</p><p><a href="{PREFIX}/about/">このサイトについて</a> ・ <a href="{PREFIX}/privacy/">プライバシーポリシー</a> ・ <a href="{YT}" rel="noopener">YouTubeチャンネル</a> ・ <a href="{PREFIX}/en/">English</a></p><p>© 2026 {e(SITE)}</p></div></footer></body></html>"""
 
 def md(src, fig="", at=0):
     out = []; lst = None; n = 0; k = -1
@@ -171,6 +171,8 @@ latest = max(p.get("updated", p["date"]) for p in posts)
 lm = {"/": latest, "/about/": latest, "/privacy/": "2026-11-26"}
 for c in CATS: lm[f"/category/{CSLUG[c]}/"] = max([p.get("updated", p["date"]) for p in posts if p["cat"] == c] or [latest])
 for p in posts: lm[f"/posts/{p['slug']}/"] = p.get("updated", p["date"])
+import gen_en
+lm.update(gen_en.build(OUT, BASE, PREFIX, write, imgs.render, avatar, AUTHOR))
 urls = list(lm)
 write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{lm[u]}</lastmod></url>" for u in urls) + "</urlset>")
 write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
