@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="airpods-hidden-tricks", cat="AirPods", date="2026-12-05",
+dict(slug="airpods-hidden-tricks", cat="AirPods", date="2026-12-05", yt="Nr3mp8QJ0Pw",
  title="5 Hidden AirPods Tricks That Feel Like Magic (With Exact Steps)",
  desc="Five lesser-used AirPods features with exact steps: noise cancelling with one AirPod, Share Audio, Live Listen, Head Gestures and Live Translation, plus which models support each.",
  summary="Turn on Noise Cancellation with One AirPod in Settings › Accessibility › AirPods, share a movie with Share Audio, add Live Listen to Control Center, nod or shake your head to answer calls, and try Live Translation (beta) by holding both stems.",
