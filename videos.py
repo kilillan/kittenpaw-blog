@@ -35,4 +35,5 @@ PENDING_EN = {
     "iphone-stuck-on-apple-logo": "-5213141611081873232",
     "discord-update-failed-loop": "1372049319619608648",
     "windows-11-mic-not-working": "5679081035077927805",
+    "0xc000007b-unable-to-start-correctly": "5164439178562258263",
 }
