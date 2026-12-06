@@ -30,4 +30,5 @@ PENDING_EN = {
     "bf6-javelin-anticheat-error": "6544986125125370075",
     "one-airpod-not-working": "-4169979434370708835",
     "steam-disk-write-error": "6940291834625933939",
+    "iphone-stuck-on-apple-logo": "-5213141611081873232",
 }
