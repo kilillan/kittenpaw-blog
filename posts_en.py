@@ -687,4 +687,55 @@ A. Yes. It uses infrared light, so it works in low light. Bright direct sunlight
         ("Microfiber cleaning cloths", s("microfiber cleaning cloth screen"), "Clean the camera area without scratches"),
         ("Slim iPhone case", s("slim iphone case"), "Keeps the top edge clear")]),
 
+dict(slug="valorant-van-1067", cat="VALORANT", date="2026-12-06",
+ title="VALORANT VAN 1067 on Windows 11: Turn On TPM 2.0 and Secure Boot (and 3 More Fixes)",
+ desc="VALORANT says VAN 1067, \"This build of Vanguard requires TPM version 2.0 and secure boot to be enabled\"? Restart the PC, enable Secure Boot and TPM 2.0 in the BIOS, set the vgc service to Automatic, then reinstall Riot Vanguard.",
+ summary="Quick fix: restart the PC (Restart, not Shut down) so Riot Vanguard loads at boot. On Windows 11, VAN 1067 means Vanguard needs TPM 2.0 and Secure Boot: check them with msinfo32 and tpm.msc, and switch on whichever is off in your BIOS/UEFI. If it persists, set the vgc service to Automatic in services.msc and reinstall Riot Vanguard.",
+ body="""## What VAN 1067 means
+VAN errors come from Riot Vanguard, the anti-cheat that VALORANT uses. On Windows 11, error VAN 1067 usually comes with the message that this build of Vanguard requires TPM version 2.0 and Secure Boot to be enabled. In plain terms, Vanguard checked the security features of your PC at boot and one of them was off, or Vanguard itself did not start correctly.
+Work through the four fixes in order. Fixes 1 and 3 take a minute; Fix 2 needs a trip into the BIOS.
+## Fix 1: Restart the PC properly
+Vanguard runs a driver that starts together with Windows. If it did not load, VALORANT cannot pass its check.
+1. Close VALORANT and the Riot Client
+2. Select Start › Power › Restart (Restart, not Shut down, because Fast Startup can skip a full boot)
+3. Open the Riot Client and launch VALORANT again
+## Fix 2: Enable Secure Boot and TPM 2.0
+First, check what is on:
+1. Press Win + R, type msinfo32 and press Enter. In System Summary, find Secure Boot State. It should say On
+2. Press Win + R, type tpm.msc and press Enter. Under TPM Manufacturer Information, Specification Version should be 2.0. If it says a compatible TPM cannot be found, TPM is turned off
+If either is off, turn it on in your BIOS/UEFI:
+1. Restart the PC and press the setup key while it starts (often Del, F2 or F10; it is shown briefly on screen)
+2. Find TPM. On Intel boards it is usually called PTT or Intel Platform Trust Technology; on AMD boards it is fTPM or AMD CPU fTPM. Set it to Enabled
+3. Find Secure Boot (usually under Boot or Security) and set it to Enabled. Some boards require the boot mode to be UEFI rather than Legacy/CSM first
+4. Save and exit (often F10) and let Windows start
+Menu names differ by manufacturer, so check your motherboard or laptop manual if you cannot find them. Do not change unrelated settings while you are there.
+## Fix 3: Set the vgc service to Automatic
+Vanguard's service is called vgc. If it is disabled, the anti-cheat cannot run.
+1. Press Win + R, type services.msc and press Enter
+2. Scroll to vgc and double-click it
+3. Set Startup type to Automatic
+4. Click Start if the service is stopped, then OK
+5. Restart the PC
+## Fix 4: Reinstall Riot Vanguard
+A fresh install replaces a damaged Vanguard driver.
+1. Open Settings › Apps › Installed apps
+2. Find Riot Vanguard, open the three-dot menu and choose Uninstall
+3. Restart the PC
+4. Open the Riot Client. It reinstalls Vanguard automatically
+5. Restart once more when asked, then launch VALORANT
+## Still seeing VAN 1067?
+- Install all pending Windows updates, then restart
+- Update your motherboard BIOS from the manufacturer's site if Secure Boot or TPM options are missing
+- Submit a ticket to Riot Support with your system information if nothing works
+## Frequently asked questions
+Q. Is it safe to enable Secure Boot and TPM?
+A. Yes. They are standard Windows 11 security features. If you dual-boot other operating systems, check they support Secure Boot before you enable it.
+Q. Does enabling TPM delete anything?
+A. No. Turning on firmware TPM does not touch your files. If you use BitLocker, make sure you know your recovery key before changing BIOS security settings.
+Q. I am on Windows 10. Do I need TPM 2.0?
+A. The TPM 2.0 and Secure Boot requirement behind VAN 1067 applies to Windows 11. On Windows 10, focus on Fixes 1, 3 and 4.""",
+ items=[("Gaming mouse", s("gaming mouse lightweight"), "Precision for tactical shooters"),
+        ("Large mouse pad", s("large gaming mouse pad"), "Room for low-sensitivity aim"),
+        ("Wired gaming headset with mic", s("wired gaming headset with mic"), "Hear footsteps clearly")]),
+
 ]
