@@ -24,6 +24,7 @@ LABELS = {
     "iphone-charge-not-working": ("充電できない", "80%で止まる原因と直し方"),
     "win11-wifi-not-connecting": ("Wi-Fi", "つながらない・表示されない時に"),
     "switch-tv-not-showing": ("テレビに映らない", "Switchのつなぐ順番と直し方"),
+    "line-notification-not-coming": ("通知が来ない", "LINEで確認する4つの設定"),
     "ps5-nw-102261-2": ("NW-102261-2", "サーバーに接続できない時の直し方"),
     "win11-update-error-0x800f0993": ("0x800f0993", "Windows 11 更新エラー"),
     "gta6-update-01-002-002": ("01.002.002", "アップデートの修正内容"),
