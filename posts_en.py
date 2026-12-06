@@ -5,6 +5,56 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="iphone-safari-tricks", cat="iPhone", date="2026-12-06",
+ title="5 iPhone Safari Tricks That Save Time: Pin Tabs, Groups, Reopen, Close All and Hide Distractions",
+ desc="Five Safari tricks for iPhone with exact steps: Pin Tab, Tab Groups, reopening closed tabs, Close All Tabs and Hide Distracting Items.",
+ summary="In Safari on iPhone, touch and hold a tab to Pin Tab or Move Tab into a new Tab Group, touch and hold New Tab to reopen recently closed tabs, touch and hold Done to Close All Tabs, and use the Page Menu to Hide Distracting Items.",
+ body="""## Quick tour before you start
+Safari hides some of its best tools behind a long press instead of a menu. The five tricks below are all taps and holds inside the Safari app, so there is nothing to install. Steps follow Apple's iPhone User Guide for iOS 27, and button positions can shift slightly between versions.
+## Pin the tabs you always need
+Why it matters: a pinned tab stays at the top of its group, so your email, calendar or a reference page is always one tap away.
+1. Open Safari and tap the Tabs button
+2. Touch and hold the tab you want to keep
+3. Tap Pin Tab
+The pinned tab stays at the top of its Tab Group.
+## Sort tabs into Tab Groups
+Why it matters: work pages, trip planning and shopping stop mixing together in one long pile.
+1. Touch and hold a tab
+2. Tap Move Tab
+3. Tap New Tab Group
+4. Enter a name and tap Done
+To switch groups later, tap the tab groups at the bottom center of the screen. To move another tab, touch and hold it, tap Move Tab and pick the group.
+## Bring back a tab you just closed
+Why it matters: one slip of the thumb no longer means hunting through your history.
+1. In Safari, touch and hold the New Tab button
+2. Pick a page from the list of recently closed tabs
+## Close every tab in one move
+Why it matters: when dozens of tabs build up, this clears them in seconds instead of closing each one.
+1. Open Safari and tap the Tabs button
+2. Touch and hold the Done button
+3. Tap Close All, with the number of tabs shown
+Apple notes this closes all tabs in the current Tab Group.
+## Hide pop-ups and banners with Distraction Control
+Why it matters: a pinned banner or sticky box can cover the text you came to read.
+1. Open a webpage in Safari
+2. Tap the Page Menu button
+3. Tap Hide Distracting Items
+4. Tap an item on the page, then tap Hide
+You can hide as many items as you like. To stop hiding items, tap the Clear button.
+## Good to know
+- Touch and hold also works on Back and Forward to see that tab's browsing history
+- Safari settings live in Settings › Apps › Safari
+- Apple Intelligence tab features, such as automatic topic organizing, need a supported iPhone and are not available in every language or region
+## Frequently asked questions
+Q. Does Close All delete my browsing history?
+A. Apple describes it as closing all tabs in the current Tab Group. History is a separate list.
+Q. Why can I not see Pin Tab?
+A. Touch and hold the tab itself, either in the tab view or on the tab bar, and look for Pin Tab in the menu that appears.
+Q. Can I reopen a tab after closing everything?
+A. Touch and hold the New Tab button to see recently closed tabs.""",
+ items=[("iPhone case with MagSafe grip", s("iphone magsafe grip case"), "Easier one-handed browsing"),
+        ("Phone stand for desk", s("adjustable phone stand desk"), "Keeps Safari at eye level"),
+        ("Matte iPhone screen protector", s("matte iphone screen protector"), "Less glare while you read")]),
 dict(slug="airpods-hidden-tricks", cat="AirPods", date="2026-12-05", yt="Nr3mp8QJ0Pw",
  title="5 Hidden AirPods Tricks That Feel Like Magic (With Exact Steps)",
  desc="Five lesser-used AirPods features with exact steps: noise cancelling with one AirPod, Share Audio, Live Listen, Head Gestures and Live Translation, plus which models support each.",
