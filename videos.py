@@ -32,4 +32,5 @@ PENDING_EN = {
     "one-airpod-not-working": "-4169979434370708835",
     "steam-disk-write-error": "6940291834625933939",
     "iphone-stuck-on-apple-logo": "-5213141611081873232",
+    "discord-update-failed-loop": "1372049319619608648",
 }
