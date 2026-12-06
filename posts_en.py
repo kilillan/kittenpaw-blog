@@ -594,4 +594,50 @@ A. Make sure no other gamepad software is running, and in Steam check Settings �
         ("Rechargeable AA batteries", s("rechargeable aa batteries"), "Stop low-power disconnects"),
         ("Xbox Wireless Adapter for Windows", s("xbox wireless adapter for windows"), "For several controllers or older models")]),
 
+dict(slug="directx-12-not-supported", cat="Windows", date="2026-12-06",
+ title="\"DirectX 12 Is Not Supported on Your System\": How to Fix It on Windows 11 and 10",
+ desc="A game refuses to start with \"DirectX 12 is not supported on your system\"? Update the graphics driver from NVIDIA, AMD or Intel, force the game onto your dedicated GPU, install all Windows updates, then check Feature Levels in dxdiag.",
+ summary="Quick fix: install the latest graphics driver from NVIDIA, AMD or Intel and restart. On laptops, set the game to High performance in Settings › System › Display › Graphics so it runs on the dedicated GPU. Then install all Windows updates. If dxdiag shows no Feature Level of 12_0 or higher, the graphics card itself is too old for DirectX 12.",
+ body="""## What the error means
+DirectX 12 is part of Windows 10 and 11, so you never install it on its own. When a game says \"DirectX 12 is not supported on your system\", it checked your graphics card through the driver and did not get a DirectX 12 answer. Usually that is because the driver is old or generic, the game is running on the wrong GPU, or Windows is missing an update. Only sometimes is the card genuinely too old.
+## Fix 1: Update the graphics driver from the manufacturer
+Windows' own basic driver, or a driver that is years old, can report less than the card can do.
+- NVIDIA: open the NVIDIA app (or GeForce Experience) › Drivers › Download, or get the driver from nvidia.com
+- AMD: open AMD Software: Adrenalin Edition › Check for updates, or use amd.com/support
+- Intel: run the Intel Driver & Support Assistant from intel.com
+Choose a clean or full install if the installer offers it, then restart the PC. In Device Manager › Display adapters, your card should appear by its real name, not as \"Microsoft Basic Display Adapter\".
+## Fix 2: Make the game run on the dedicated GPU (laptops)
+Gaming laptops have two graphics chips. If a game starts on the integrated one, it may not support DirectX 12 at the level the game needs.
+1. Open Settings › System › Display › Graphics
+2. Find the game in the list, or use Add desktop app / Browse to pick its .exe
+3. Select the game and choose Options (or the GPU preference drop-down)
+4. Pick High performance (your NVIDIA or AMD GPU) and Save
+5. Restart the game
+Also plug the laptop in. Some laptops limit the dedicated GPU on battery.
+## Fix 3: Install every Windows update
+DirectX 12 components are updated through Windows Update.
+1. Open Settings › Windows Update
+2. Select Check for updates and install everything offered
+3. Under Advanced options › Optional updates, install any driver updates listed for your graphics hardware
+4. Restart, even if Windows does not ask you to
+## Fix 4: Check whether your GPU really supports DirectX 12
+1. Press Win + R, type dxdiag and press Enter
+2. Open the Display tab (Display 1 and Display 2 on laptops; check the dedicated GPU)
+3. Under Drivers, look at Feature Levels
+If the list includes 12_0 or higher, the hardware supports DirectX 12 and one of the fixes above should solve it. If the highest level is 11_1 or lower, the card is too old for games that require DirectX 12, and the only real fix is a newer graphics card.
+## Other things worth trying
+- If the game has a DirectX 11 option (in its launcher, settings file or launch options), use it as a fallback
+- Verify the game's files in Steam, the EA app or the Xbox app
+- Remove leftover overlay or tuning tools temporarily if the error started after installing one
+## Frequently asked questions
+Q. Can I download DirectX 12 separately?
+A. No. DirectX 12 is built into Windows 10 and 11. Microsoft's DirectX End-User Runtime adds older DirectX 9 to 11 files, not DirectX 12.
+Q. dxdiag says DirectX Version: DirectX 12 on the System tab. Why does the game still complain?
+A. That line shows the Windows version of DirectX, not what your graphics card supports. Check Feature Levels on the Display tab instead.
+Q. My GPU supports 12_0 but the game still says no.
+A. Some newer games need extra features such as DirectX 12 Ultimate or a minimum shader model. Check the game's minimum requirements and compare them with your card.""",
+ items=[("Graphics card (GPU) upgrade", s("graphics card rtx"), "If dxdiag shows no 12_0 feature level"),
+        ("Laptop cooling pad", s("laptop cooling pad gaming"), "Keeps the dedicated GPU from throttling"),
+        ("DisplayPort cable", s("displayport cable 1.4"), "Plug the monitor into the graphics card, not the motherboard")]),
+
 ]
