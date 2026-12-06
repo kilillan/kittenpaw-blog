@@ -38,4 +38,5 @@ PENDING_EN = {
     "windows-11-mic-not-working": "5679081035077927805",
     "0xc000007b-unable-to-start-correctly": "5164439178562258263",
     "xbox-controller-not-connecting-pc": "8134801805573310566",
+    "directx-12-not-supported": "-7884022160045620121",
 }
