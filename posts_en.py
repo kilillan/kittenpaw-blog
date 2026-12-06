@@ -640,4 +640,51 @@ A. Some newer games need extra features such as DirectX 12 Ultimate or a minimum
         ("Laptop cooling pad", s("laptop cooling pad gaming"), "Keeps the dedicated GPU from throttling"),
         ("DisplayPort cable", s("displayport cable 1.4"), "Plug the monitor into the graphics card, not the motherboard")]),
 
+dict(slug="face-id-not-working", cat="iPhone", date="2026-12-06",
+ title="Face ID Not Working on iPhone? 4 Fixes Before You Book a Repair",
+ desc="Face ID won't unlock your iPhone or says it is not available? Update iOS, check the switches in Settings › Face ID & Passcode, clear and clean the TrueDepth camera, then reset Face ID and set it up again.",
+ summary="Quick fix: install any iOS update in Settings › General › Software Update. Then open Settings › Face ID & Passcode and make sure iPhone Unlock (and Face ID with a Mask, if you need it) is on. Remove anything covering the top of the screen and wipe the camera. If it still fails, choose Reset Face ID and set it up again.",
+ body="""## Two kinds of Face ID problems
+It helps to know which one you have. If Face ID simply fails to recognise you, or works for some things but not others, it is almost always a setting, a dirty or covered camera, or an old face scan, and the fixes below solve it. If iPhone says \"Face ID is not available\" or \"Unable to activate Face ID\", the hardware check failed. Try the same steps, but if that message stays, the TrueDepth camera needs a repair.
+## Fix 1: Update iOS
+Face ID problems are often fixed in software updates.
+1. Open Settings › General › Software Update
+2. Install any update that is offered
+3. Restart the iPhone afterwards, even if it restarted during the update
+## Fix 2: Check the Face ID settings
+A switched-off feature looks exactly like a broken sensor.
+1. Open Settings › Face ID & Passcode and enter your passcode
+2. Under Use Face ID For, turn on iPhone Unlock, and anything else you use it for, such as iTunes & App Store, Wallet & Apple Pay or Password AutoFill
+3. If you wear a mask, turn on Face ID with a Mask (iPhone 12 and later)
+4. If Face ID works in other apps but not one particular app, open Other Apps on this screen and turn that app on
+Also check Require Attention for Face ID. When it is on, you need to look at the screen with your eyes open. It is a safety feature, so only turn it off if you understand that trade-off.
+## Fix 3: Clear the TrueDepth camera and show your face
+The TrueDepth camera at the top of the screen needs a clean, unobstructed view.
+1. Take off any case or screen protector that covers the top edge of the screen and try again
+2. Wipe the top of the display gently with a soft, lint-free cloth
+3. Hold the iPhone about an arm's length or closer from your face, in portrait (or landscape on supported models)
+4. Make sure your eyes, nose and mouth are fully visible. Some sunglasses block the infrared light Face ID uses
+## Fix 4: Reset Face ID and set it up again
+If your appearance has changed or the stored scan has become unreliable, start over.
+1. Open Settings › Face ID & Passcode
+2. Tap Reset Face ID
+3. Tap Set Up Face ID and follow the two scans, moving your head slowly in a circle
+4. Restart the iPhone and test it
+You can also tap Set Up an Alternate Appearance to add a second look, for example with and without glasses.
+## When it is time for a repair
+- \"Face ID is not available\" or \"A problem was detected with the TrueDepth camera\" still shows after all the steps
+- The phone was dropped or got wet just before Face ID stopped working
+- The screen or camera area was recently repaired somewhere other than Apple or an authorised provider
+In these cases, contact Apple Support or visit an Apple Store or Apple Authorised Service Provider.
+## Frequently asked questions
+Q. Does resetting Face ID delete anything else?
+A. No. It removes only the saved face data. Your passcode, apps and data stay as they are.
+Q. Face ID stopped working after a screen protector was fitted. Why?
+A. Some protectors cover or blur the TrueDepth camera at the top. Try without it, and look for a protector with a cutout or one designed for your model.
+Q. Can Face ID work in the dark?
+A. Yes. It uses infrared light, so it works in low light. Bright direct sunlight on the camera can make it less reliable.""",
+ items=[("Screen protector with camera cutout", s("iphone screen protector face id compatible"), "Doesn't cover the TrueDepth camera"),
+        ("Microfiber cleaning cloths", s("microfiber cleaning cloth screen"), "Clean the camera area without scratches"),
+        ("Slim iPhone case", s("slim iphone case"), "Keeps the top edge clear")]),
+
 ]
