@@ -738,4 +738,52 @@ A. The TPM 2.0 and Secure Boot requirement behind VAN 1067 applies to Windows 11
         ("Large mouse pad", s("large gaming mouse pad"), "Room for low-sensitivity aim"),
         ("Wired gaming headset with mic", s("wired gaming headset with mic"), "Hear footsteps clearly")]),
 
+dict(slug="chrome-aw-snap-status-access-violation", cat="Chrome", date="2026-12-06",
+ title="Chrome \"Aw, Snap!\" and STATUS_ACCESS_VIOLATION: 4 Fixes That Stop the Crashes",
+ desc="Chrome pages crash with \"Aw, Snap! Something went wrong\" or error code STATUS_ACCESS_VIOLATION? Reload and close tabs, test in Incognito to find a bad extension, update Chrome, clear the cache, then try a new profile.",
+ summary="Quick fix: reload the page, close tabs you don't need and fully quit and reopen Chrome. If it keeps happening, open the page in an Incognito window: if it works there, turn off extensions one by one in Menu › Extensions › Manage Extensions. Then update Chrome in Menu › Help › About Google Chrome, clear cached images and files (Ctrl + Shift + Delete), and try a new Chrome profile.",
+ body="""## What \"Aw, Snap!\" means
+\"Aw, Snap! Something went wrong while displaying this webpage\" appears when the process drawing a tab crashes. Chrome often adds an error code underneath, such as STATUS_ACCESS_VIOLATION, STATUS_BREAKPOINT or Out of Memory. STATUS_ACCESS_VIOLATION means the tab tried to read memory it was not allowed to, which is usually caused by a misbehaving extension, a damaged cache or profile, or an outdated browser. The same codes appear in Microsoft Edge, and the same fixes apply.
+## Fix 1: Reload, close tabs and restart Chrome
+Single crashes are often just a hiccup or a lack of free memory.
+1. Click Reload on the error page
+2. Close tabs and windows you are not using, especially video, games or heavy web apps
+3. Quit Chrome completely (Menu › Exit, or close it from the system tray) and open it again
+If the error says Out of Memory, closing tabs is the real fix. Restarting the PC also frees memory taken by other programs.
+## Fix 2: Find a bad extension with Incognito
+Extensions run inside every page, so one broken extension can crash many sites.
+1. Press Ctrl + Shift + N to open an Incognito window (extensions are off there by default)
+2. Open the page that crashes
+3. If it works in Incognito, open Menu › Extensions › Manage Extensions
+4. Turn all extensions off, then turn them back on one at a time, reloading the page each time
+5. When the crash returns, remove that extension
+Security, ad-blocking and download-helper extensions are common culprits after an update.
+## Fix 3: Update Chrome
+Crash bugs are fixed regularly, and an old version can also clash with updated extensions.
+1. Open Menu › Help › About Google Chrome
+2. Chrome checks for updates and downloads them automatically
+3. Click Relaunch when it appears
+## Fix 4: Clear the cache, then try a new profile
+Damaged cached files or a corrupted profile can crash pages over and over.
+1. Press Ctrl + Shift + Delete
+2. Set Time range to All time
+3. Tick Cached images and files (you can leave cookies and passwords unticked)
+4. Click Delete data
+If crashes continue, create a fresh profile: click your profile picture at the top right › Add › Continue without an account (or sign in). Test the page in the new profile. If it works, your old profile was the problem and you can move your bookmarks over with sync or export.
+## If every page crashes
+- Restart the PC and test again
+- Temporarily turn off any third-party antivirus web shield and test, then turn it back on
+- Reset settings: Menu › Settings › Reset settings › Restore settings to their original defaults (this turns off extensions and resets the start page, but keeps bookmarks and passwords)
+- Reinstall Chrome from google.com/chrome
+## Frequently asked questions
+Q. Will clearing the cache log me out of websites?
+A. Not if you only tick Cached images and files. Cookies are what keep you signed in.
+Q. Edge shows STATUS_ACCESS_VIOLATION too. Same fixes?
+A. Yes. Edge is built on the same engine. Use edge://extensions for extensions and Settings › Privacy, search, and services to clear the cache.
+Q. Is STATUS_ACCESS_VIOLATION a virus?
+A. Usually not. It is a crash code. If the problem started after installing new software, run a scan with Windows Security to be safe.""",
+ items=[("RAM upgrade kit (16GB)", s("ddr4 16gb ram kit"), "More memory for many tabs"),
+        ("USB flash drive 64GB", s("usb flash drive 64gb"), "Back up bookmarks and files"),
+        ("Laptop cooling pad", s("laptop cooling pad"), "Keeps an overworked laptop stable")]),
+
 ]
