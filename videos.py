@@ -36,4 +36,5 @@ PENDING_EN = {
     "discord-update-failed-loop": "1372049319619608648",
     "windows-11-mic-not-working": "5679081035077927805",
     "0xc000007b-unable-to-start-correctly": "5164439178562258263",
+    "xbox-controller-not-connecting-pc": "8134801805573310566",
 }
