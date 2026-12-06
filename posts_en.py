@@ -389,4 +389,56 @@ A. Check that a Bluetooth device is connected, and that the audio device chosen 
  items=[("Portable Bluetooth speaker", s("portable bluetooth speaker"), "A second output for Separate app sound"),
         ("Samsung Galaxy phone case", s("samsung galaxy phone case"), "Protects the phone between repairs"),
         ("Samsung Galaxy screen protector", s("samsung galaxy screen protector"), "Cheaper to replace than a screen")]),
+dict(slug="discord-update-failed-loop", cat="Discord", date="2026-12-06",
+ title="Discord \"Update Failed\" Loop on Windows: How to Break It (4 Fixes)",
+ desc="Discord keeps saying Update Failed and retrying forever? Fully quit and run it as administrator, let it past your antivirus, delete the discord folders in %appdata% and %localappdata%, then reinstall from the official site.",
+ summary="Quick fix: end every Discord task in Task Manager (Ctrl + Shift + Esc), then right-click Discord and choose Run as administrator. If it still loops, delete the discord folder in %appdata% and the Discord folder in %localappdata%, then install a fresh copy from discord.com/download. Your servers and messages are stored online, so nothing is lost.",
+ body="""## Why Discord gets stuck on \"Update Failed\"
+Every time Discord opens on Windows, a small updater checks for a new version, downloads it and swaps in the new files. If it cannot write those files, it shows \"Update Failed\" and tries again, often in an endless loop. The usual reasons are an old Discord process still holding files open, missing permissions, a security program blocking the new update file, or a corrupted update cache left behind by an earlier failed attempt.
+None of the fixes below touch your account. Servers, DMs and settings synced to your account live on Discord's servers. At worst you sign in again.
+## Fix 1: Quit Discord completely, then run it as administrator
+Closing the window does not close Discord, it keeps running in the system tray. A leftover process can lock the files the updater needs.
+1. Press Ctrl + Shift + Esc to open Task Manager
+2. On the Processes tab, select each Discord entry and click End task
+3. Right-click the Discord shortcut (desktop or Start menu)
+4. Choose Run as administrator and confirm the prompt
+Admin rights let the updater replace its own files even if folder permissions got scrambled. If it updates, you can open Discord normally from then on.
+## Fix 2: Let Discord past your antivirus
+Some security programs see a freshly downloaded executable and quarantine or lock it, which breaks the update halfway.
+1. Open your antivirus. On a PC with only Microsoft Defender, open Windows Security › Virus & threat protection
+2. Check Protection history or the quarantine list for anything from Discord and restore or allow it
+3. Add an exclusion for Discord, or pause real-time protection for a minute
+4. Open Discord and let the update finish
+5. Turn protection back on right away
+If you use a VPN or a proxy, switch it off while Discord updates too. A blocked download looks the same as a failed one.
+## Fix 3: Delete both Discord folders
+This is the fix that breaks most loops. It clears the half-installed update so Discord can start clean.
+1. Quit Discord fully (Task Manager › End task on every Discord entry)
+2. Press Win + R, type %appdata% and press Enter
+3. Find the folder named discord and delete it
+4. Press Win + R again, type %localappdata% and press Enter
+5. Find the folder named Discord and delete it
+If Windows says a file is in use, a Discord process is still running. Go back to Task Manager, end it, and try again.
+## Fix 4: Reinstall from the official site
+With both folders gone, install a fresh copy:
+1. Open your browser and go to discord.com/download
+2. Click Download for Windows
+3. Run DiscordSetup.exe from your Downloads folder
+4. Sign in when the app opens
+A clean installer brings the current version with it, so it does not need the stuck updater at all.
+## If it still fails
+- Restart the PC before installing, so nothing is left locking files
+- Make sure the drive with your Windows user folder has free space
+- As a temporary workaround, you can use Discord in your browser at discord.com/app while you sort out the desktop app
+## Frequently asked questions
+Q. Will deleting the Discord folders delete my messages or servers?
+A. No. Messages, servers and most settings are stored on Discord's side. You only lose local things like cached images and you will need to sign in again.
+Q. Is it safe to turn off my antivirus?
+A. Only for a moment and only while Discord updates. Adding an exclusion for Discord is the safer option. Always turn protection back on afterwards.
+Q. Do I need to uninstall Discord from Settings › Apps first?
+A. You can, and it does no harm, but deleting the two folders and running the new installer is usually enough.""",
+ items=[("USB gaming headset with mic", s("usb gaming headset with mic"), "Clear voice for Discord calls"),
+        ("Cat 6 Ethernet cable", s("cat 6 ethernet cable"), "A steadier connection for downloads and voice"),
+        ("USB desktop microphone", s("usb desktop microphone"), "Upgrade your voice quality")]),
+
 ]

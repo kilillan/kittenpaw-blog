@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtag/js?id=G-FDHPT87BGP"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FDHPT87BGP');</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discord &quot;Update Failed&quot; Loop on Windows: How to Break It (4 Fixes) | Kitten Paw Tutorials</title><meta name="description" content="Discord keeps saying Update Failed and retrying forever? Fully quit and run it as administrator, let it past your antivirus, delete the discord folders in %appdata% and %localappdata%, then reinstall from the official site."><link rel="canonical" href="https://kilillan.github.io/kittenpaw-blog/en/discord-update-failed-loop/">
+<meta property="og:title" content="Discord &quot;Update Failed&quot; Loop on Windows: How to Break It (4 Fixes) | Kitten Paw Tutorials"><meta property="og:description" content="Discord keeps saying Update Failed and retrying forever? Fully quit and run it as administrator, let it past your antivirus, delete the discord folders in %appdata% and %localappdata%, then reinstall from the official site."><meta property="og:type" content="article"><meta property="og:url" content="https://kilillan.github.io/kittenpaw-blog/en/discord-update-failed-loop/"><meta property="og:image" content="https://kilillan.github.io/kittenpaw-blog/img/en/discord-update-failed-loop.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://kilillan.github.io/kittenpaw-blog/img/en/discord-update-failed-loop.jpg">
+<link rel="stylesheet" href="/kittenpaw-blog/style.css"><style>body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "inLanguage": "en", "headline": "Discord \"Update Failed\" Loop on Windows: How to Break It (4 Fixes)", "image": ["https://kilillan.github.io/kittenpaw-blog/img/en/discord-update-failed-loop.jpg"], "datePublished": "2026-12-06", "dateModified": "2026-12-06", "description": "Discord keeps saying Update Failed and retrying forever? Fully quit and run it as administrator, let it past your antivirus, delete the discord folders in %appdata% and %localappdata%, then reinstall from the official site.", "author": {"@type": "Person", "name": "Kitten Paw", "description": "Runs Kitten Paw Tutorials and the Top5tech channel. Bilingual in English and Japanese, based in Tokyo for 16+ years. Every menu path here is checked against the official support pages before publishing."}, "publisher": {"@type": "Organization", "name": "Kitten Paw Tutorials", "url": "https://kilillan.github.io/kittenpaw-blog/en/"}}</script></head><body>
+<header><div class="in"><div><a class="logo" href="/kittenpaw-blog/en/">Kitten Paw <span>Tutorials</span></a><p class="tag">Hidden phone and tech settings, explained step by step</p></div><nav><a href="/kittenpaw-blog/en/">English guides</a><a href="/kittenpaw-blog/">日本語</a></nav></div></header>
+<main><article><p class="crumb"><a href="/kittenpaw-blog/en/">English guides</a> › Discord</p>
+<span class="cat">Discord</span><h1>Discord &quot;Update Failed&quot; Loop on Windows: How to Break It (4 Fixes)</h1>
+<div class="byline"><svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#181716"/><path d="M14 22 L18 8 L28 18 Z M50 22 L46 8 L36 18 Z" fill="#fff"/><ellipse cx="32" cy="36" rx="20" ry="17" fill="#fff"/><circle cx="25" cy="34" r="2.6" fill="#181716"/><circle cx="39" cy="34" r="2.6" fill="#181716"/><path d="M29 41 Q32 44 35 41" stroke="#181716" stroke-width="1.8" fill="none"/><path d="M30.5 38 h3 l-1.5 1.6z" fill="#b88a48"/></svg><span>By Kitten Paw ・ Published 2026-12-06</span></div>
+<img class="hero" src="/kittenpaw-blog/img/en/discord-update-failed-loop.webp" alt="Discord &quot;Update Failed&quot; Loop on Windows: How to Break It (4 Fixes)" width="1200" height="630">
+<p class="disc">This page contains affiliate links. As an Amazon Associate I earn from qualifying purchases.</p><div class="summary"><b>Quick answer: </b>Quick fix: end every Discord task in Task Manager (Ctrl + Shift + Esc), then right-click Discord and choose Run as administrator. If it still loops, delete the discord folder in %appdata% and the Discord folder in %localappdata%, then install a fresh copy from discord.com/download. Your servers and messages are stored online, so nothing is lost.</div>
+<nav class="toc"><b>In this guide</b><ol><li><a href="#s1">Why Discord gets stuck on &quot;Update Failed&quot;</a></li><li><a href="#s2">Fix 1: Quit Discord completely, then run it as administrator</a></li><li><a href="#s3">Fix 2: Let Discord past your antivirus</a></li><li><a href="#s4">Fix 3: Delete both Discord folders</a></li><li><a href="#s5">Fix 4: Reinstall from the official site</a></li><li><a href="#s6">If it still fails</a></li><li><a href="#s7">Frequently asked questions</a></li></ol></nav>
+<h2 id="s1">Why Discord gets stuck on &quot;Update Failed&quot;</h2>
+<p>Every time Discord opens on Windows, a small updater checks for a new version, downloads it and swaps in the new files. If it cannot write those files, it shows &quot;Update Failed&quot; and tries again, often in an endless loop. The usual reasons are an old Discord process still holding files open, missing permissions, a security program blocking the new update file, or a corrupted update cache left behind by an earlier failed attempt.</p>
+<p>None of the fixes below touch your account. Servers, DMs and settings synced to your account live on Discord&#x27;s servers. At worst you sign in again.</p>
+<h2 id="s2">Fix 1: Quit Discord completely, then run it as administrator</h2>
+<p>Closing the window does not close Discord, it keeps running in the system tray. A leftover process can lock the files the updater needs.</p>
+<ol>
+<li>Press Ctrl + Shift + Esc to open Task Manager</li>
+<li>On the Processes tab, select each Discord entry and click End task</li>
+<li>Right-click the Discord shortcut (desktop or Start menu)</li>
+<li>Choose Run as administrator and confirm the prompt</li>
+</ol>
+<p>Admin rights let the updater replace its own files even if folder permissions got scrambled. If it updates, you can open Discord normally from then on.</p>
+<h2 id="s3">Fix 2: Let Discord past your antivirus</h2>
+<p>Some security programs see a freshly downloaded executable and quarantine or lock it, which breaks the update halfway.</p>
+<ol>
+<li>Open your antivirus. On a PC with only Microsoft Defender, open Windows Security › Virus &amp; threat protection</li>
+<li>Check Protection history or the quarantine list for anything from Discord and restore or allow it</li>
+<li>Add an exclusion for Discord, or pause real-time protection for a minute</li>
+<li>Open Discord and let the update finish</li>
+<li>Turn protection back on right away</li>
+</ol>
+<p>If you use a VPN or a proxy, switch it off while Discord updates too. A blocked download looks the same as a failed one.</p>
+<h2 id="s4">Fix 3: Delete both Discord folders</h2>
+<p>This is the fix that breaks most loops. It clears the half-installed update so Discord can start clean.</p>
+<ol>
+<li>Quit Discord fully (Task Manager › End task on every Discord entry)</li>
+<li>Press Win + R, type %appdata% and press Enter</li>
+<li>Find the folder named discord and delete it</li>
+<li>Press Win + R again, type %localappdata% and press Enter</li>
+<li>Find the folder named Discord and delete it</li>
+</ol>
+<p>If Windows says a file is in use, a Discord process is still running. Go back to Task Manager, end it, and try again.</p>
+<h2 id="s5">Fix 4: Reinstall from the official site</h2>
+<p>With both folders gone, install a fresh copy:</p>
+<ol>
+<li>Open your browser and go to discord.com/download</li>
+<li>Click Download for Windows</li>
+<li>Run DiscordSetup.exe from your Downloads folder</li>
+<li>Sign in when the app opens</li>
+</ol>
+<p>A clean installer brings the current version with it, so it does not need the stuck updater at all.</p>
+<h2 id="s6">If it still fails</h2>
+<ul>
+<li>Restart the PC before installing, so nothing is left locking files</li>
+<li>Make sure the drive with your Windows user folder has free space</li>
+<li>As a temporary workaround, you can use Discord in your browser at discord.com/app while you sort out the desktop app</li>
+</ul>
+<h2 id="s7">Frequently asked questions</h2>
+<p>Q. Will deleting the Discord folders delete my messages or servers?</p>
+<p>A. No. Messages, servers and most settings are stored on Discord&#x27;s side. You only lose local things like cached images and you will need to sign in again.</p>
+<p>Q. Is it safe to turn off my antivirus?</p>
+<p>A. Only for a moment and only while Discord updates. Adding an exclusion for Discord is the safer option. Always turn protection back on afterwards.</p>
+<p>Q. Do I need to uninstall Discord from Settings › Apps first?</p>
+<p>A. You can, and it does no harm, but deleting the two folders and running the new installer is usually enough.</p>
+<p>Menus can differ slightly between iPhone models and iOS versions. If a setting is missing, check Apple Support for your model.</p>
+<h2>Gear that helps</h2><div class="items"><div class="item"><div><div class="n">USB gaming headset with mic</div><div class="s">Clear voice for Discord calls</div></div><a class="btn" href="https://www.amazon.com/s?k=usb+gaming+headset+with+mic&amp;tag=kittenpaw23-20" rel="nofollow sponsored noopener" target="_blank">View on Amazon</a></div><div class="item"><div><div class="n">Cat 6 Ethernet cable</div><div class="s">A steadier connection for downloads and voice</div></div><a class="btn" href="https://www.amazon.com/s?k=cat+6+ethernet+cable&amp;tag=kittenpaw23-20" rel="nofollow sponsored noopener" target="_blank">View on Amazon</a></div><div class="item"><div><div class="n">USB desktop microphone</div><div class="s">Upgrade your voice quality</div></div><a class="btn" href="https://www.amazon.com/s?k=usb+desktop+microphone&amp;tag=kittenpaw23-20" rel="nofollow sponsored noopener" target="_blank">View on Amazon</a></div></div>
+
+<div class="author"><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#181716"/><path d="M14 22 L18 8 L28 18 Z M50 22 L46 8 L36 18 Z" fill="#fff"/><ellipse cx="32" cy="36" rx="20" ry="17" fill="#fff"/><circle cx="25" cy="34" r="2.6" fill="#181716"/><circle cx="39" cy="34" r="2.6" fill="#181716"/><path d="M29 41 Q32 44 35 41" stroke="#181716" stroke-width="1.8" fill="none"/><path d="M30.5 38 h3 l-1.5 1.6z" fill="#b88a48"/></svg><div><b>Written by Kitten Paw</b><p>Runs Kitten Paw Tutorials and the Top5tech channel. Bilingual in English and Japanese, based in Tokyo for 16+ years. Every menu path here is checked against the official support pages before publishing.</p></div></div>
+<div class="related"><h2>More guides</h2><a class="card" href="/kittenpaw-blog/en/bf6-javelin-anticheat-error/"><span class="cat">Battlefield 6</span><h2>Battlefield 6 &quot;EA Javelin Anticheat Encountered an Error&quot; (94): How to Fix It on PC</h2></a><a class="card" href="/kittenpaw-blog/en/one-airpod-not-working/"><span class="cat">AirPods</span><h2>One AirPod Not Working? How to Fix No Sound in the Left or Right AirPod</h2></a><a class="card" href="/kittenpaw-blog/en/steam-disk-write-error/"><span class="cat">Steam</span><h2>Steam &quot;Disk Write Error&quot; When Installing or Updating: 4 Fixes That Work</h2></a></div></article></main>
+<footer><div class="in"><p>This page contains affiliate links. As an Amazon Associate I earn from qualifying purchases.</p><p><a href="/kittenpaw-blog/privacy/">Privacy policy (Japanese)</a></p><p>© 2026 Kitten Paw Tutorials</p></div></footer></body></html>
