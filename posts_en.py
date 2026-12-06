@@ -830,4 +830,48 @@ A. Usually not for 279, because it is a network error. Reinstall only if the app
         ("Wi-Fi 6 router", s("wifi 6 router"), "Replace an old, unstable router"),
         ("Gaming headset with mic", s("gaming headset with mic"), "Hear and talk to friends in game")]),
 
+dict(slug="iphone-hotspot-not-working", cat="iPhone", date="2026-12-06",
+ title="iPhone Personal Hotspot Not Working? 4 Fixes When Devices Can't Connect",
+ desc="Your laptop, tablet or console can't see or join your iPhone's Personal Hotspot? Turn on Allow Others to Join, enable Maximize Compatibility, restart both devices and update iOS, then reset network settings.",
+ summary="Quick fix: open Settings › Personal Hotspot, turn on Allow Others to Join and stay on that screen while the other device connects. On iPhone 12 and later, also turn on Maximize Compatibility so older devices can see the 2.4 GHz network. Still failing? Restart both devices, update iOS, and as a last resort use General › Transfer or Reset iPhone › Reset › Reset Network Settings.",
+ body="""## Before you start
+Personal Hotspot shares your iPhone's mobile data with other devices over Wi-Fi, Bluetooth or USB. It needs two things to be true: your carrier plan must include hotspot (tethering), and the iPhone must have a working mobile data connection. If Safari on the iPhone can't load pages over mobile data, fix that first, because the hotspot has nothing to share.
+## Fix 1: Turn on Allow Others to Join
+1. Open Settings › Personal Hotspot (or Settings › Mobile/Cellular › Personal Hotspot)
+2. Turn on Allow Others to Join
+3. Note the Wi-Fi Password on this screen
+4. Keep this screen open while the other device searches for the network
+The hotspot shows up on other devices with your iPhone's name, which you can check in Settings › General › About › Name. If Personal Hotspot is missing from Settings entirely, your carrier may not have enabled it on your plan.
+## Fix 2: Turn on Maximize Compatibility
+On iPhone 12 and later, the hotspot uses 5 GHz Wi-Fi by default where supported. Older laptops, some Windows PCs, consoles and cars can only see 2.4 GHz networks.
+1. Open Settings › Personal Hotspot
+2. Turn on Maximize Compatibility
+3. Search for the network again on the other device
+This can make the connection slightly slower, but it is often the difference between \"not visible\" and \"connected\".
+## Fix 3: Restart both devices and update iOS
+1. Turn off Personal Hotspot, restart the iPhone and restart the device you are connecting
+2. Install any update in Settings › General › Software Update
+3. If prompted with a carrier settings update (Settings › General › About shows it), install it
+4. On the other device, forget the old hotspot network and join it again with the password
+## Fix 4: Reset Network Settings
+This clears network configuration that may be corrupted.
+1. Open Settings › General › Transfer or Reset iPhone
+2. Tap Reset › Reset Network Settings and enter your passcode
+3. After the iPhone restarts, turn on Personal Hotspot again
+This also removes saved Wi-Fi networks and passwords, VPN and APN settings, so you will need to rejoin Wi-Fi networks afterwards. Your photos, apps and data are not affected.
+## Other ways to connect
+- USB: connect the iPhone to a Mac or PC with a cable, tap Trust on the iPhone, and choose the iPhone as the network on the computer (Windows needs the Apple Devices app or iTunes installed)
+- Family Sharing: family members can join your hotspot automatically, set under Settings › Personal Hotspot › Family Sharing
+- Bluetooth: pair the devices first, then connect through the Bluetooth network option on the computer
+## Frequently asked questions
+Q. The hotspot keeps turning off. Why?
+A. iPhone turns the hotspot off after a while with no devices connected, and Low Power Mode can also turn it off. Turn off Low Power Mode in Settings › Battery while you share data.
+Q. Devices connect but have no internet.
+A. Check that mobile data works on the iPhone itself and that your plan includes hotspot data. Some plans block or slow tethering after a limit.
+Q. Will Reset Network Settings delete anything important?
+A. It removes saved Wi-Fi networks, Bluetooth pairings and VPN settings, not personal data.""",
+ items=[("USB-C to Lightning / USB-C cable", s("mfi certified usb c iphone cable"), "Share internet over USB when Wi-Fi fails"),
+        ("Portable charger 10000mAh", s("portable charger 10000mah"), "Hotspot drains the battery fast"),
+        ("Car phone mount", s("car phone mount"), "Keep the iPhone visible while it shares data")]),
+
 ]
