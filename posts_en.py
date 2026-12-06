@@ -286,4 +286,53 @@ A. Excluding only the Steam folder is a common fix, but it means files there are
         ("External SSD 1TB", s("portable ssd 1tb"), "Back up your Steam library before moving drives"),
         ("Cat 6 Ethernet cable", s("cat 6 ethernet cable"), "Steadier downloads than Wi-Fi")]),
 
+dict(slug="iphone-stuck-on-apple-logo", cat="iPhone", date="2026-12-06",
+ title="iPhone Stuck on the Apple Logo? How to Fix It Without Losing Your Data",
+ desc="iPhone frozen on the Apple logo or restarting in a loop? Force restart first, then connect to a Mac (Finder) or Windows PC (Apple Devices app), enter recovery mode and choose Update so iOS is reinstalled and your data stays.",
+ summary="Quick fix: force restart (press and release Volume Up, press and release Volume Down, then hold the Side button until the Apple logo appears). If it stays stuck, connect it to a computer, put it in recovery mode with the same buttons (keep holding Side until you see a computer and cable), and choose Update, not Restore.",
+ body="""## Why an iPhone gets stuck on the logo
+The Apple logo is the boot screen. If the iPhone stays there for a long time, or shows the logo, goes black and starts over, iOS is failing to finish loading. Common triggers are an update that was interrupted, a nearly full storage, or a glitch during a restart. In most cases the hardware is fine and iOS just needs a clean start or a fresh install.
+The good news: Apple's own fix reinstalls iOS without wiping your photos, messages or apps. You only lose data if you pick Restore instead of Update, so read step 4 carefully.
+## Step 1: Force restart the iPhone
+A force restart cuts the frozen boot and starts it again from scratch. These buttons work on iPhone 8 and later, including iPhone SE (2nd generation and later):
+1. Press and quickly release the Volume Up button
+2. Press and quickly release the Volume Down button
+3. Press and hold the Side button
+4. Let go when the Apple logo appears
+If the iPhone starts normally, you are done. If it comes back to the logo and freezes again, carry on.
+## Step 2: Connect the iPhone to a computer
+You need a computer to reinstall iOS.
+- Mac with macOS Catalina or later: open Finder
+- Mac with macOS Mojave or earlier: open iTunes
+- Windows PC: open the Apple Devices app (or iTunes if you do not have Apple Devices)
+Plug the iPhone in with a USB cable. Keep it connected for the rest of the steps.
+## Step 3: Put the iPhone in recovery mode
+Recovery mode is a special state that lets the computer repair iOS even though the iPhone cannot boot.
+1. With the iPhone connected, press and quickly release Volume Up
+2. Press and quickly release Volume Down
+3. Press and hold the Side button
+4. Keep holding when the Apple logo appears. Do not let go yet
+5. Release the Side button when the recovery mode screen appears (it shows a computer and a cable)
+If you let go at the logo, you just did a normal force restart. Try again and keep holding a little longer.
+## Step 4: Choose Update, not Restore
+Find your iPhone in Finder or the Apple Devices app. A message appears saying there is a problem with the iPhone and offering two buttons.
+1. Click Update
+2. Wait while the computer downloads iOS and installs it. Your content and settings are kept
+3. If the download takes more than 15 minutes, the iPhone leaves recovery mode on its own. Let the download finish, then repeat step 3 to enter recovery mode again and click Update
+Restore erases the iPhone and installs iOS from scratch. Use it only if Update fails more than once, and ideally only if you have an iCloud or computer backup to restore afterwards.
+## When none of this works
+- Try a different USB cable and a different USB port on the computer, ideally one directly on the computer, not a hub
+- Make sure your Mac is up to date, or that the Apple Devices app or iTunes is updated on Windows
+- If the iPhone will not enter recovery mode at all, or Update and Restore both fail, contact Apple Support or book a repair
+## Frequently asked questions
+Q. Will Update delete my photos and messages?
+A. No. Update reinstalls iOS and keeps your data. Only Restore erases the iPhone.
+Q. How long should I wait on the Apple logo before trying these steps?
+A. A normal restart takes under a minute, and an iOS update can sit on the logo with a progress bar for longer. If there is no progress bar and nothing changes for several minutes, start with the force restart.
+Q. My iPhone shows the logo, then turns off, then shows it again. Is that the same problem?
+A. Yes, a boot loop is the same issue. The same steps apply: force restart first, then recovery mode and Update.""",
+ items=[("USB-C to Lightning / USB-C cable (MFi certified)", s("mfi certified usb c iphone cable"), "A reliable cable for recovery mode"),
+        ("20W USB-C wall charger", s("usb c wall charger 20w"), "Keep the iPhone charged while it updates"),
+        ("External SSD for backups", s("portable ssd 1tb"), "Back up your iPhone to your computer first")]),
+
 ]
