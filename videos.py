@@ -42,4 +42,5 @@ PENDING_EN = {
     "directx-12-not-supported": "-7884022160045620121",
     "face-id-not-working": "-4616656447886638614",
     "valorant-van-1067": "-5443252933643058592",
+    "chrome-aw-snap-status-access-violation": "-5307489214758305140",
 }
