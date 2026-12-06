@@ -2,8 +2,8 @@ import os, html, json, shutil, sys
 from posts import POSTS
 SITE = "Kitten Paw Tutorials"
 TAGLINE = "ゲーム・ガジェットのエラーと使い方を、わかりやすく解説"
-BASE = os.environ.get("BASE", "https://kilillan.github.io/kittenpaw-blog")
-PREFIX = os.environ.get("PREFIX", "/kittenpaw-blog")
+BASE = os.environ.get("BASE", "https://kittenpawtutorials.com")
+PREFIX = os.environ.get("PREFIX", "")
 YT = "https://www.youtube.com/channel/UCmqBViCbHVO3VVQsvNC_8jw"
 OUT = "site"
 CATS = ["GTA6", "PS5", "Switch", "iPhone", "LINE", "Ray-Ban Meta", "Windows"]
