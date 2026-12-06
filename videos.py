@@ -27,6 +27,7 @@ PENDING = {
     "iphone-charge-not-working": "7662191134379232345",
     "win11-wifi-not-connecting": "-5138457499938044903",
     "switch-tv-not-showing": "-6026738311611137352",
+    "line-notification-not-coming": "-3992710946157081421",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
