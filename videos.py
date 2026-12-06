@@ -24,6 +24,7 @@ PENDING = {
     "ps5-ce-100028-1": "5920114379092282051",
     "ps5-ce-108255-1": "416705612825900",
     "ps5-controller-not-connecting": "3037671662497713879",
+    "iphone-charge-not-working": "7662191134379232345",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
