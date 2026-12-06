@@ -33,4 +33,5 @@ PENDING_EN = {
     "steam-disk-write-error": "6940291834625933939",
     "iphone-stuck-on-apple-logo": "-5213141611081873232",
     "discord-update-failed-loop": "1372049319619608648",
+    "windows-11-mic-not-working": "5679081035077927805",
 }
