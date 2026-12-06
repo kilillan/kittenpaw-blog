@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="iphone-safari-tricks", cat="iPhone", date="2026-12-06",
+dict(slug="iphone-safari-tricks", cat="iPhone", date="2026-12-06", yt="eoFqWdvUE0o",
  title="5 iPhone Safari Tricks That Save Time: Pin Tabs, Groups, Reopen, Close All and Hide Distractions",
  desc="Five Safari tricks for iPhone with exact steps: Pin Tab, Tab Groups, reopening closed tabs, Close All Tabs and Hide Distracting Items.",
  summary="In Safari on iPhone, touch and hold a tab to Pin Tab or Move Tab into a new Tab Group, touch and hold New Tab to reopen recently closed tabs, touch and hold Done to Close All Tabs, and use the Page Menu to Hide Distracting Items.",
