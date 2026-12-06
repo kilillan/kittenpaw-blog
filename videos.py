@@ -44,4 +44,5 @@ PENDING_EN = {
     "face-id-not-working": "-4616656447886638614",
     "valorant-van-1067": "-5443252933643058592",
     "chrome-aw-snap-status-access-violation": "-5307489214758305140",
+    "roblox-error-code-279": "-1735769572545902762",
 }
