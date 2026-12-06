@@ -45,4 +45,5 @@ PENDING_EN = {
     "valorant-van-1067": "-5443252933643058592",
     "chrome-aw-snap-status-access-violation": "-5307489214758305140",
     "roblox-error-code-279": "-1735769572545902762",
+    "iphone-hotspot-not-working": "5907523090124721641",
 }
