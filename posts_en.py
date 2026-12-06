@@ -334,7 +334,7 @@ A. Yes, a boot loop is the same issue. The same steps apply: force restart first
  items=[("USB-C to Lightning / USB-C cable (MFi certified)", s("mfi certified usb c iphone cable"), "A reliable cable for recovery mode"),
         ("20W USB-C wall charger", s("usb c wall charger 20w"), "Keep the iPhone charged while it updates"),
         ("External SSD for backups", s("portable ssd 1tb"), "Back up your iPhone to your computer first")]),
-dict(slug="galaxy-secret-settings", cat="Samsung", date="2026-12-06",
+dict(slug="galaxy-secret-settings", cat="Samsung", date="2026-12-06", yt="BTcSSeEaBAU",
  title="5 Secret Samsung Galaxy Tricks Hiding in Settings (Exact Menu Paths)",
  desc="Five lesser-known Samsung Galaxy features with exact menu paths: double tap to turn off the screen, Notification history, Separate app sound, Dual Messenger and Maintenance mode.",
  summary="Double tap to lock (Settings › Advanced features › Motions and gestures), recover cleared alerts with Notification history, send one app to a Bluetooth speaker with Separate app sound, run a second chat account with Dual Messenger, and turn on Maintenance mode in Settings › Device care before a repair.",
