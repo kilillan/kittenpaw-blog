@@ -544,4 +544,54 @@ A. People often type it with one zero missing. The real code is 0xc000007b and t
         ("USB flash drive 64GB", s("usb flash drive 64gb"), "Keep installers and a Windows recovery drive handy"),
         ("External SSD for backups", s("portable ssd 1tb"), "Back up saves before reinstalling")]),
 
+dict(slug="xbox-controller-not-connecting-pc", cat="Xbox controller", date="2026-12-06",
+ title="Xbox Controller Not Connecting to PC? 4 Fixes for USB and Bluetooth (Windows 11)",
+ desc="Xbox Wireless Controller won't connect or keeps disconnecting on Windows? Plug in with a data USB-C cable, remove and re-pair it over Bluetooth, update the firmware in the Xbox Accessories app, and check batteries and interference.",
+ summary="Quick fix: connect the controller with a USB-C cable that carries data, which needs no pairing. For wireless, go to Settings › Bluetooth & devices, remove the old Xbox Wireless Controller, then Add device › Bluetooth and hold the controller's Pair button until the Xbox button flashes fast. If it still drops, update its firmware in the Xbox Accessories app and put in fresh batteries.",
+ body="""## First, which connection are you using?
+An Xbox Wireless Controller can talk to a Windows PC three ways: a USB cable, Bluetooth, or the Xbox Wireless Adapter (a small USB dongle). Bluetooth is the one that causes most problems, because Windows keeps an old pairing record that can block a new connection. The steps below start with the method that always works and then fix Bluetooth.
+## Fix 1: Plug it in with a USB-C cable
+A cable skips Bluetooth entirely and Windows installs the controller automatically.
+1. Use a USB-C cable that supports data (some cheap cables only charge, and the PC will not see the controller)
+2. Plug it into a USB port on the PC itself rather than a hub or keyboard
+3. Press the Xbox button. It should light up steadily within a few seconds
+Older Xbox One controllers use micro-USB instead of USB-C. The same rule applies: it must be a data cable.
+## Fix 2: Remove the old pairing and pair again over Bluetooth
+1. Open Settings (Win + I) › Bluetooth & devices
+2. Make sure Bluetooth is turned on
+3. If Xbox Wireless Controller is listed, select the three-dot menu next to it › Remove device
+4. Select Add device › Bluetooth
+5. Turn the controller on with the Xbox button
+6. Press and hold the small Pair button on the top edge, near the USB port, until the Xbox button flashes quickly
+7. Select Xbox Wireless Controller in the list on the PC
+When it is connected, the Xbox button stays lit. Only controllers with Bluetooth support can pair this way (Xbox Series X|S controllers and the later Xbox One model). If your controller is missing from the list, it may be an early Xbox One model that needs a cable or the Xbox Wireless Adapter.
+## Fix 3: Update the controller firmware
+Old firmware is a common reason for pairing failures and random disconnects.
+1. Install the Xbox Accessories app from the Microsoft Store
+2. Connect the controller to the PC with a USB cable
+3. Open the app and select your controller
+4. Select the three-dot menu (...) › Firmware version
+5. If an update is offered, select Update now and keep the cable connected until it finishes
+After the update, repeat Fix 2 to pair it again over Bluetooth.
+## Fix 4: Fresh batteries and a clear signal
+Low power makes the controller drop off even when everything else is set up correctly.
+- Put in fresh AA batteries or charge the rechargeable pack
+- Sit within a few meters of the PC, with nothing metal in between
+- Move it away from Wi-Fi routers, microwaves and USB 3 hubs or drives, which can interfere with 2.4 GHz signals
+- Disconnect other Bluetooth devices you are not using
+## Still not working?
+- Restart the PC with the controller turned off, then try Fix 2 again
+- Check Device Manager for a yellow warning on the Bluetooth adapter and update its driver
+- Try the controller on another device (a phone or console) to rule out a hardware fault
+## Frequently asked questions
+Q. How many Xbox controllers can I connect over Bluetooth?
+A. Microsoft recommends one Bluetooth controller at a time. For several controllers, use USB cables or the Xbox Wireless Adapter.
+Q. Do I need the Xbox Wireless Adapter?
+A. Not if your PC has Bluetooth and your controller supports it. The adapter is useful for older controllers, several controllers at once, or headsets that plug into the controller.
+Q. The controller connects but games do not react.
+A. Make sure no other gamepad software is running, and in Steam check Settings › Controller so that Steam Input is set up the way the game expects.""",
+ items=[("USB-C data cable, 3 m", s("usb c data cable 10ft"), "Play wired with no pairing at all"),
+        ("Rechargeable AA batteries", s("rechargeable aa batteries"), "Stop low-power disconnects"),
+        ("Xbox Wireless Adapter for Windows", s("xbox wireless adapter for windows"), "For several controllers or older models")]),
+
 ]
