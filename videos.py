@@ -39,4 +39,5 @@ PENDING_EN = {
     "0xc000007b-unable-to-start-correctly": "5164439178562258263",
     "xbox-controller-not-connecting-pc": "8134801805573310566",
     "directx-12-not-supported": "-7884022160045620121",
+    "face-id-not-working": "-4616656447886638614",
 }
