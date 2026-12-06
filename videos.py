@@ -15,13 +15,13 @@ VIDEOS = {
     "gta6-ce-109573-5": "_KH3tqnYi-o",
     "gta6-ce-107928-7": "0HyZ4eB6d80",
     "gta6-ce-100096-6": "CMlK8h6cr1w",
+    "ps5-ce-100028-1": "vwY35Tn-0gw",
+    "ps5-nw-102261-2": "salEf74iNpQ",
 }
 
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
 PENDING = {
     "gta6-ssd-osusume": "-6346835893294772768",
-    "ps5-nw-102261-2": "4077206858076341468",
-    "ps5-ce-100028-1": "5920114379092282051",
     "ps5-ce-108255-1": "416705612825900",
     "ps5-controller-not-connecting": "3037671662497713879",
     "iphone-charge-not-working": "7662191134379232345",
