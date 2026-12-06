@@ -334,5 +334,59 @@ A. Yes, a boot loop is the same issue. The same steps apply: force restart first
  items=[("USB-C to Lightning / USB-C cable (MFi certified)", s("mfi certified usb c iphone cable"), "A reliable cable for recovery mode"),
         ("20W USB-C wall charger", s("usb c wall charger 20w"), "Keep the iPhone charged while it updates"),
         ("External SSD for backups", s("portable ssd 1tb"), "Back up your iPhone to your computer first")]),
-
+dict(slug="galaxy-secret-settings", cat="Samsung", date="2026-12-06",
+ title="5 Secret Samsung Galaxy Tricks Hiding in Settings (Exact Menu Paths)",
+ desc="Five lesser-known Samsung Galaxy features with exact menu paths: double tap to turn off the screen, Notification history, Separate app sound, Dual Messenger and Maintenance mode.",
+ summary="Double tap to lock (Settings › Advanced features › Motions and gestures), recover cleared alerts with Notification history, send one app to a Bluetooth speaker with Separate app sound, run a second chat account with Dual Messenger, and turn on Maintenance mode in Settings › Device care before a repair.",
+ body="""## What this guide covers
+Samsung tucks some very practical tools several menus deep. None of the five below needs an extra download from a third party, and each takes about a minute to set up. The wording of menus can differ by model, carrier and One UI version, so if a label does not match, use the search icon at the top of Settings.
+## Lock your screen with two taps
+Why it matters: you can switch the screen off without reaching for the side button, which is handy when the phone is lying flat on a desk.
+1. Open Settings and tap Advanced features
+2. Tap Motions and gestures
+3. Turn on Double tap to turn off screen
+4. Double tap an empty space on the Home screen or Lock screen
+Availability varies by model and software version.
+## Get back a notification you swiped away
+Why it matters: a delivery update or a one-line message is easy to clear by accident. Notification history gives you a list to check.
+1. Open Settings and tap Notifications
+2. Tap Advanced settings
+3. Tap Notification history
+4. Turn on the switch at the top of the page
+If the list is empty, check back after new notifications arrive. Turn it on now rather than after you have lost something.
+## Send one app to a Bluetooth speaker
+Why it matters: music can play out loud on a speaker while other sounds, such as a game, stay on the phone.
+1. Connect your Bluetooth speaker or headset first
+2. Open Settings and tap Sounds and vibration
+3. Tap Separate app sound
+4. Tap Turn on now (on some versions this is a simple switch)
+5. Choose the app and the audio device
+The feature only works when the device you pick here is different from the phone's main audio output.
+## Run a second account of a chat app
+Why it matters: you can keep work and personal accounts of a supported messaging app on one phone.
+1. Open Settings and tap Advanced features
+2. Tap Dual Messenger
+3. Turn on the switch next to the app you want to copy
+4. Tap Install, then Confirm if asked
+The new icon carries a small Dual Messenger mark so you can tell the two apart. Only apps listed on that screen can be copied. You can also choose Use separate contacts list on the same page.
+## Lock away your data before a repair
+Why it matters: Maintenance mode creates a separate space with only the preinstalled apps, so whoever tests your phone cannot browse your photos, messages or accounts.
+1. Back up anything important first
+2. Open Settings and tap Device care (on some phones it is called Battery and device care)
+3. Tap Maintenance mode
+4. Tap Turn on and follow the prompts
+To leave it, go back to Maintenance mode (or tap the Maintenance mode notification), tap Exit, then restart and unlock the phone as prompted.
+- Samsung lists One UI 5 or higher as a requirement
+- A screen lock must be set up
+- Some free storage is needed, so clear space if the phone is nearly full
+## Frequently asked questions
+Q. I cannot find Maintenance mode. Where is it?
+A. Look under Device care or Battery and device care in Settings, and check that your phone is up to date. Samsung also offers it in the Samsung Members app, under the Support tab.
+Q. Why is my messaging app missing from Dual Messenger?
+A. Only supported messaging apps that are installed on your phone appear in that list.
+Q. Separate app sound is on, but everything still plays from one place. Why?
+A. Check that a Bluetooth device is connected, and that the audio device chosen for Separate app sound is not the same one the rest of the phone is using.""",
+ items=[("Portable Bluetooth speaker", s("portable bluetooth speaker"), "A second output for Separate app sound"),
+        ("Samsung Galaxy phone case", s("samsung galaxy phone case"), "Protects the phone between repairs"),
+        ("Samsung Galaxy screen protector", s("samsung galaxy screen protector"), "Cheaper to replace than a screen")]),
 ]
