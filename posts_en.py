@@ -786,4 +786,48 @@ A. Usually not. It is a crash code. If the problem started after installing new 
         ("USB flash drive 64GB", s("usb flash drive 64gb"), "Back up bookmarks and files"),
         ("Laptop cooling pad", s("laptop cooling pad"), "Keeps an overworked laptop stable")]),
 
+dict(slug="roblox-error-code-279", cat="Roblox", date="2026-12-06",
+ title="Roblox Error Code 279 (Failed to Connect to the Game): 4 Fixes on Windows",
+ desc="Roblox disconnects with Error Code 279, \"Failed to connect to the Game (ID = 17)\"? Check your connection and drop any VPN, allow Roblox through Windows Firewall, switch to the app or another browser without add-ons, and open the UDP ports Roblox uses.",
+ summary="Quick fix: restart your router and PC, use a wired connection if possible, and turn off any VPN or proxy. Then allow Roblox through Windows Firewall (Windows Security › Firewall & network protection › Allow an app through firewall › tick Roblox for Private and Public). If it persists, join from the Roblox app or another browser with ad-blockers off, and make sure your router allows UDP ports 49152 to 65535.",
+ body="""## What error 279 means
+Error Code 279 appears as \"Disconnected: Failed to connect to the Game. (ID = 17: Connection attempt failed.)\" It means your PC never got a reply from the game server it tried to join. Most of the time that is because something on your side, such as a slow or unstable connection, a firewall, a VPN or a browser add-on, blocks the connection. Occasionally the specific game server is down.
+Quick test first: try joining two or three different popular experiences. If only one game fails, the problem is likely that game's server and waiting is the fix. If every game fails, work through the steps below.
+## Fix 1: Check your connection
+1. Restart your router and modem: unplug them for 30 seconds, plug them back in and wait for the lights to settle
+2. Restart the PC
+3. Use an Ethernet cable if you can. Wi-Fi drops are a common cause of failed joins
+4. Turn off any VPN, proxy or \"gaming booster\" app and try again
+If other people in your home are streaming or downloading heavily, pause that while you test.
+## Fix 2: Allow Roblox through Windows Firewall
+1. Open Windows Security (search for it in Start)
+2. Select Firewall & network protection
+3. Select Allow an app through firewall
+4. Click Change settings
+5. Find Roblox (Roblox Player or RobloxPlayerBeta) in the list and tick both Private and Public. If it is missing, use Allow another app and browse to the Roblox player
+6. Click OK and try joining again
+If you use a third-party antivirus or firewall, add Roblox to its allowed list as well.
+## Fix 3: Switch to the app or a different browser
+Browser add-ons, especially ad-blockers and privacy extensions, can interfere with the connection when you launch a game from the website.
+1. Turn off ad-blocker and privacy add-ons and try again
+2. Try a different, up-to-date browser
+3. Or launch games from the Roblox app instead of the website
+## Fix 4: Allow the Roblox UDP ports on your router
+Roblox game traffic uses a range of UDP ports. Some routers or network setups block them.
+1. Open your router's admin page (usually printed on the router label)
+2. Look for Port forwarding, Firewall or Gaming settings
+3. Allow UDP ports 49152 to 65535 for your PC
+4. Save and restart the router
+On school, work or public Wi-Fi you cannot change these settings, and the network may block Roblox on purpose. Try a different network instead.
+## Frequently asked questions
+Q. Is error 279 a ban?
+A. No. It is a connection error. Bans show a separate message.
+Q. Error 279 only happens in one game. What can I do?
+A. That game's server may be overloaded or down, or the game itself has a problem. Try again later or join a different server of the same game.
+Q. Do I need to reinstall Roblox?
+A. Usually not for 279, because it is a network error. Reinstall only if the app also shows other errors or crashes.""",
+ items=[("Cat 6 Ethernet cable", s("cat 6 ethernet cable"), "A wired connection for steadier joins"),
+        ("Wi-Fi 6 router", s("wifi 6 router"), "Replace an old, unstable router"),
+        ("Gaming headset with mic", s("gaming headset with mic"), "Hear and talk to friends in game")]),
+
 ]
