@@ -441,4 +441,54 @@ A. You can, and it does no harm, but deleting the two folders and running the ne
         ("Cat 6 Ethernet cable", s("cat 6 ethernet cable"), "A steadier connection for downloads and voice"),
         ("USB desktop microphone", s("usb desktop microphone"), "Upgrade your voice quality")]),
 
+dict(slug="windows-11-mic-not-working", cat="Windows", date="2026-12-06",
+ title="Microphone Not Working on Windows 11? Check These 4 Settings in Order",
+ desc="Windows 11 mic not picking up any sound? Turn on microphone access in Privacy & security, choose the right input device, raise the input volume, then update or reinstall the driver in Device Manager. Exact Windows 11 menu paths.",
+ summary="Quick fix: Settings › Privacy & security › Microphone and turn on Microphone access, Let apps access your microphone and Let desktop apps access your microphone. Then in Settings › System › Sound › Input, pick the mic you actually use and make sure its input volume is not at zero. If it still hears nothing, update or reinstall the driver in Device Manager.",
+ body="""## Start with a quick test
+Before changing anything, find out whether Windows hears the mic at all. Open Settings › System › Sound, scroll to Input, select your microphone and look at the Test your microphone bar while you talk. If the bar moves, Windows is fine and the problem is inside one app (see the last section). If it stays flat, work through the four checks below.
+## 1. Allow microphone access in Privacy & security
+Windows 11 can block the microphone for every app at once, and this switch is often turned off by a privacy tool or a major update.
+1. Open Settings (Win + I)
+2. Select Privacy & security
+3. Under App permissions, select Microphone
+4. Turn on Microphone access
+5. Turn on Let apps access your microphone, and check the list of apps below it
+6. Turn on Let desktop apps access your microphone
+The last switch matters for programs installed outside the Microsoft Store, which includes Discord, Zoom, Steam and most games. It is the one people miss.
+## 2. Choose the right input device
+Windows uses one input device as the default. If you have a webcam, a headset and a USB mic, it may be listening to the wrong one.
+1. Open Settings › System › Sound
+2. Scroll to Input
+3. Under Choose a device for speaking or recording, select the microphone you want to use
+4. Talk and watch the test bar
+Unplug and replug USB microphones and headsets before this step, and try another USB port if the mic does not appear in the list at all.
+## 3. Raise the input volume
+A mic with its input volume at zero is technically working, it just sends silence.
+1. In Settings › System › Sound, under Input, select your microphone to open its properties
+2. Drag Input volume up (somewhere between 70 and 100 is typical)
+3. Click Start test under Test your microphone, speak for a few seconds and check the result
+Also look for a physical mute switch or a mute button on the headset cable. Many headsets have one and it overrides every setting in Windows.
+## 4. Update or reinstall the microphone driver
+If Windows sees the mic but still hears nothing, the driver may be broken.
+1. Right-click the Start button and choose Device Manager
+2. Expand Audio inputs and outputs
+3. Right-click your microphone and choose Update driver › Search automatically for drivers
+4. If that does not help, right-click it again, choose Uninstall device, then restart the PC
+Windows reinstalls the device automatically during the restart. For a USB headset or a laptop's built-in mic, the manufacturer's support site may also offer a newer audio driver.
+## Windows hears you, but one app does not
+- Open the app's own audio or voice settings and pick the same input device there. Discord, Zoom, Teams and OBS all have their own input selector
+- Check the app is allowed in Settings › Privacy & security › Microphone
+- Restart the app after changing the device, some only check for microphones when they start
+## Frequently asked questions
+Q. My microphone worked yesterday. Why did it stop?
+A. Windows updates and new devices can change the default input device or reset privacy switches. Steps 1 and 2 fix most of these cases.
+Q. Is there a built-in troubleshooter?
+A. Yes. In Windows 11 you can open the Get Help app and search for the audio or recording troubleshooter. It checks many of the same settings automatically.
+Q. My Bluetooth headset mic sounds terrible or does not work.
+A. Bluetooth headsets switch to a lower-quality hands-free mode when the mic is in use. In Sound settings, choose the headset entry that is labelled as hands-free or headset as the input device, or use a wired or USB mic for better quality.""",
+ items=[("USB desktop microphone", s("usb desktop microphone"), "Plug-and-play mic that Windows picks up instantly"),
+        ("USB headset with mic", s("usb headset with microphone"), "Cheaper than Bluetooth for clear calls"),
+        ("Microphone pop filter", s("microphone pop filter"), "Cleaner voice on calls and streams")]),
+
 ]
