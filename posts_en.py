@@ -491,4 +491,57 @@ A. Bluetooth headsets switch to a lower-quality hands-free mode when the mic is 
         ("USB headset with mic", s("usb headset with microphone"), "Cheaper than Bluetooth for clear calls"),
         ("Microphone pop filter", s("microphone pop filter"), "Cleaner voice on calls and streams")]),
 
+dict(slug="0xc000007b-unable-to-start-correctly", cat="Windows", date="2026-12-06",
+ title="Fix \"The Application Was Unable to Start Correctly (0xc000007b)\" on Windows 10 and 11",
+ desc="A game or app won't open and shows error 0xc000007b? Restart and run it as administrator, install both the x64 and x86 Visual C++ Redistributables, add the DirectX End-User Runtime, then verify the game files and run sfc /scannow.",
+ summary="Quick fix: install the latest Microsoft Visual C++ Redistributable in BOTH versions, x64 and x86, then restart. Error 0xc000007b usually means a 64-bit program tried to load a 32-bit DLL (or the reverse). If it persists, run Microsoft's DirectX End-User Runtime Web Installer, verify the game's files, and run sfc /scannow in an admin terminal.",
+ body="""## What 0xc000007b actually means
+The full message is \"The application was unable to start correctly (0xc000007b). Click OK to close the application.\" Windows reports it when a program loads a library (a DLL) that does not match it. The classic case is a 64-bit game picking up a 32-bit copy of a runtime file, or the other way round. Missing or damaged runtime files cause the same code.
+That is why the fixes below focus on reinstalling the shared runtimes properly, not on hunting down one DLL. Work through them in order and test the game after each one.
+## Fix 1: Restart the PC and run the program as administrator
+A pending update or a file still locked by another process can trigger the error, and a restart clears both.
+1. Restart Windows (Start › Power › Restart, not Shut down, which may use Fast Startup)
+2. Right-click the game or app's shortcut or .exe
+3. Choose Run as administrator and confirm
+If that works, you can make it permanent: right-click the .exe › Properties › Compatibility › tick Run this program as an administrator.
+## Fix 2: Install both Visual C++ Redistributables, x64 and x86
+This is the fix that solves 0xc000007b most often. Many PCs have only one architecture installed, or a damaged install.
+1. Search for \"latest supported Visual C++ Redistributable downloads\" and open the Microsoft Learn page
+2. Download the X64 installer (vc_redist.x64.exe) and run it
+3. Download the X86 installer (vc_redist.x86.exe) and run it too, even on a 64-bit PC
+4. If an installer offers Repair, choose Repair
+5. Restart the PC
+Why both? A 64-bit Windows runs 32-bit and 64-bit programs side by side, and each needs its own runtime. A game may also use a 32-bit launcher with a 64-bit main program.
+## Fix 3: Install the DirectX End-User Runtime
+Windows 10 and 11 include DirectX 12, but not the older optional DirectX 9, 10 and 11 helper files (like d3dx9_43.dll) that many games still use.
+1. Search for \"DirectX End-User Runtime Web Installer\" and open the Microsoft Download Center page
+2. Download dxwebsetup.exe and run it. Untick any optional extra software it offers
+3. Let it finish, then restart
+It only adds the missing files and does not replace your DirectX 12.
+## Fix 4: Repair the game and Windows system files
+If one specific file is damaged, a repair puts back a clean copy.
+Repair the game:
+- Steam: Library › right-click the game › Properties › Installed Files › Verify integrity of game files
+- EA app: Library › the game › Manage › Repair
+- Xbox app: the game › three-dot menu › Manage › Files › Verify and repair
+Repair Windows:
+1. Right-click Start and choose Terminal (Admin)
+2. Run sfc /scannow and wait for it to finish
+3. If it reports files it could not fix, run DISM /Online /Cleanup-Image /RestoreHealth, then sfc /scannow again
+4. Restart
+If nothing helps, uninstall the game, restart, and install it again.
+## Things to avoid
+- Do not download single DLL files from \"DLL download\" websites. They are often the wrong version or architecture, which can cause this exact error, and some are unsafe
+- Do not copy DLLs from the 64-bit System32 folder into SysWOW64 or the other way round
+## Frequently asked questions
+Q. I am on 64-bit Windows. Do I really need the x86 Visual C++ package?
+A. Yes. 32-bit programs and launchers still need the x86 runtime even on 64-bit Windows. Installing both is the recommended setup.
+Q. The error started after a Windows update. What should I try first?
+A. Restart once more, then reinstall both Visual C++ Redistributables (Fix 2). Updates sometimes leave a runtime half-replaced.
+Q. Is 0xc00007b the same error?
+A. People often type it with one zero missing. The real code is 0xc000007b and the fixes are the same.""",
+ items=[("NVMe SSD 1TB", s("nvme ssd 1tb"), "A clean, fast drive for reinstalling games"),
+        ("USB flash drive 64GB", s("usb flash drive 64gb"), "Keep installers and a Windows recovery drive handy"),
+        ("External SSD for backups", s("portable ssd 1tb"), "Back up saves before reinstalling")]),
+
 ]
