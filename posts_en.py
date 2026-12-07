@@ -5,6 +5,61 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="iphone-photos-tricks", cat="iPhone", date="2026-12-07",
+ title="5 iPhone Photos Tricks You Probably Missed: Merge Duplicates, Copy Edits, Lift Subjects, Hide and Recover",
+ desc="Five iPhone Photos tricks with exact steps: merge duplicates, copy and paste edits, lift a subject, hide a photo behind Face ID, and recover deleted photos within 30 days.",
+ summary="In the Photos app on iPhone, open Collections › Utilities › Duplicates to merge doubles, use More › Copy Edits and Paste Edits to reuse a look, touch and hold a subject to lift it, touch and hold a photo and tap Hide to lock it in the Hidden album, and open Utilities › Recently Deleted to recover photos within 30 days.",
+ body="""## What this guide covers
+Photos hides a lot of its best tools behind a long press or a small menu. These five are all built in, so there is nothing to install. Steps follow Apple's own support pages and iPhone User Guide, and button positions can shift a little between iOS versions.
+## Merge duplicates into one
+Why it matters: double shots waste storage and clutter your library, and Merge combines them in a couple of taps.
+1. Open the Photos app
+2. Tap Collections, scroll down and tap Utilities
+3. Tap Duplicates
+4. Tap Merge next to a set, then tap Merge and the number of items shown
+The Duplicates collection only appears when your library actually contains duplicate photos or videos.
+## Copy the edits from one photo to others
+Why it matters: you tune one photo until it looks right, then give a whole batch the same look without repeating every slider.
+1. Open the photo or video that has the edits
+2. Tap the More button, then tap Copy Edits
+3. Turn off any edits you do not want to copy, then tap Copy
+4. Go back to your library, tap Select, and tap the photos you want to change
+5. Tap the More button, then tap Paste Edits
+Apple notes that Photos automatically adjusts white balance and exposure on the pasted photos so they look more similar.
+## Lift the subject out of a photo
+Why it matters: you get a clean cutout you can drop into a message or note, with no editing app.
+1. Open a photo in Photos, Messages or Safari
+2. Touch and hold the subject. A shiny white outline may appear
+3. Let go to see options such as Copy, Add Sticker and Share (in Safari you see Copy Subject)
+Apple lists this for iPhone XS, iPhone XR and later with iOS 16 or later. Apple also says a lifted subject cannot be pasted onto another photo, but it works in apps such as Messages, Mail and Notes.
+## Hide a photo behind Face ID
+Why it matters: private shots stay out of your main grid and out of the way when you hand someone your phone.
+1. Open Photos and touch and hold the photo or video
+2. Tap Hide, then confirm
+3. To see it later, tap Collections, scroll to Utilities and tap Hidden
+4. Tap View Album, then use Face ID or Touch ID to unlock the Hidden album
+Since iOS 16 the Hidden album is locked by default. If you would rather not show the album at all, open Settings › Apps › Photos and turn off Show Hidden Album.
+## Get deleted photos back
+Why it matters: a slip of the thumb is not permanent, but the clock is running.
+1. Open Photos, then tap Collections and scroll to Utilities
+2. Tap Recently Deleted, then tap View Album and unlock it with Face ID or Touch ID
+3. Tap the photo or video, then tap Recover
+4. For several items, tap Select, pick them, tap the More button, then tap Recover
+Items stay in Recently Deleted for 30 days. After that they are permanently deleted and cannot be brought back.
+## Good to know
+- Menu names can differ slightly by iOS version and region
+- Merge, Hide and Recover each ask you to confirm, so you will not change anything by accident
+- Hidden and Recently Deleted are locked albums, so you will need Face ID or Touch ID to open them
+## Frequently asked questions
+Q. Why do I not see a Duplicates album?
+A. It only shows up when Photos finds duplicate photos or videos in your library.
+Q. Can I paste a lifted subject onto another photo?
+A. Apple says no. You can copy it into apps such as Messages, Mail and Notes, or share it as a sticker.
+Q. How long do deleted photos stay recoverable?
+A. 30 days in the Recently Deleted album, then they are permanently deleted.""",
+ items=[("Phone stand for desk", s("adjustable phone stand desk"), "Easier photo sorting at a desk"),
+        ("MagSafe power bank", s("magsafe power bank"), "Keep charging while you edit"),
+        ("Matte iPhone screen protector", s("matte iphone screen protector"), "Less glare when editing photos")]),
 dict(slug="iphone-safari-tricks", cat="iPhone", date="2026-12-06", yt="eoFqWdvUE0o",
  title="5 iPhone Safari Tricks That Save Time: Pin Tabs, Groups, Reopen, Close All and Hide Distractions",
  desc="Five Safari tricks for iPhone with exact steps: Pin Tab, Tab Groups, reopening closed tabs, Close All Tabs and Hide Distracting Items.",
