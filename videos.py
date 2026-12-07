@@ -17,12 +17,12 @@ VIDEOS = {
     "gta6-ce-100096-6": "CMlK8h6cr1w",
     "ps5-ce-100028-1": "vwY35Tn-0gw",
     "ps5-nw-102261-2": "salEf74iNpQ",
+    "ps5-ce-108255-1": "MPjNnf7T52I",
 }
 
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
 PENDING = {
     "gta6-ssd-osusume": "-6346835893294772768",
-    "ps5-ce-108255-1": "416705612825900",
     "ps5-controller-not-connecting": "3037671662497713879",
     "iphone-charge-not-working": "7662191134379232345",
     "win11-wifi-not-connecting": "-5138457499938044903",
@@ -33,8 +33,6 @@ PENDING = {
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
 PENDING_EN = {
-    "bf6-javelin-anticheat-error": "6544986125125370075",
-    "one-airpod-not-working": "-4169979434370708835",
     "steam-disk-write-error": "6940291834625933939",
     "iphone-stuck-on-apple-logo": "-5213141611081873232",
     "discord-update-failed-loop": "1372049319619608648",
