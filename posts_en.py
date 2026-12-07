@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="pixel-hidden-features", cat="Pixel", date="2026-12-07",
+dict(slug="pixel-hidden-features", cat="Pixel", date="2026-12-07", yt="EwZgcTjr6IQ",
  title="5 Google Pixel Settings Most Owners Never Open: Quick Tap, Live Caption, Flip to Shhh and More",
  desc="Five Pixel features with exact menu paths: Notification history, Flip to Shhh, the double press power button shortcut, Live Caption and Quick Tap, with model notes and FAQs.",
  summary="On a Pixel, turn on Settings › Notifications › Notification history to find dismissed alerts for 24 hours, Settings › System › Gestures › Flip to Shhh to silence the phone face down, Double press power button for Camera or Wallet, Settings › Accessibility › Live Caption for automatic captions, and Settings › System › Gestures › Quick tap to trigger an action by tapping the back of the phone.",
