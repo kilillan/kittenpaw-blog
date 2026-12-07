@@ -5,6 +5,58 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="pixel-hidden-features", cat="Pixel", date="2026-12-07",
+ title="5 Google Pixel Settings Most Owners Never Open: Quick Tap, Live Caption, Flip to Shhh and More",
+ desc="Five Pixel features with exact menu paths: Notification history, Flip to Shhh, the double press power button shortcut, Live Caption and Quick Tap, with model notes and FAQs.",
+ summary="On a Pixel, turn on Settings › Notifications › Notification history to find dismissed alerts for 24 hours, Settings › System › Gestures › Flip to Shhh to silence the phone face down, Double press power button for Camera or Wallet, Settings › Accessibility › Live Caption for automatic captions, and Settings › System › Gestures › Quick tap to trigger an action by tapping the back of the phone.",
+ body="""## Start here: five switches that change how a Pixel feels
+Pixel phones ship with a pile of small shortcuts that never announce themselves. None of these need an app, and each takes under a minute to turn on. Every path below comes from Google's own Pixel Phone Help and Android accessibility pages. Menu wording can shift a little by model and Android version.
+## Quick Tap: the back of your phone becomes a button
+Why it matters: two light taps on the back can take a screenshot, play or pause media, show notifications or open an app, even when your hands are full.
+1. Open Settings, then tap System
+2. Tap Gestures, then tap Quick tap
+3. Turn on Use Quick tap
+4. Choose an action. For Open app, tap the Settings icon next to it and pick an app
+Google says Quick Tap only works on Pixel 4a (5G) and later phones.
+## Live Caption: captions for nearly any sound
+Why it matters: videos, podcasts and voice messages get captions on your screen, which helps in quiet rooms and noisy ones.
+1. Press a volume button
+2. Under the volume controls, tap More, then tap Live Caption, then tap Done
+3. Or go to Settings › Accessibility › Live Caption and switch it on
+The first time, you may need Wi-Fi to download the language pack. Google says Live Caption does not use mobile data or an internet connection once set up, and that it turns off automatically in battery saver mode. If you see no Live Caption option, check with your phone manufacturer.
+## Double press the power button for Camera or Wallet
+Why it matters: you can reach the camera or your wallet from any screen without hunting for an icon.
+1. Open Settings › System › Gestures
+2. Tap Double press power button
+3. Turn on Use double press
+4. Select a shortcut. Camera is the default, and Wallet is the other option
+## Flip to Shhh: face down, phone quiet
+Why it matters: laying the phone on a table screen down silences it by turning on Do Not Disturb, with no menus in the middle of a meal or a meeting.
+1. Open Settings › System › Gestures
+2. Tap Flip to Shhh
+3. Turn on Use flip to Shhh
+Google lists Flip to Shhh for Pixel 4a and later, including Pixel Fold. If you ever miss calls, this is the same screen where you can turn it off.
+## Notification history: rescue the alert you swiped away
+Why it matters: closing a notification by mistake does not have to mean losing it.
+1. Open Settings › Notifications › Notification history
+2. Turn on Use notification history
+3. To read it later, swipe down from the top, scroll to the bottom of the notification list and tap History, or return to the same Settings screen
+Once on, your phone keeps a list of notifications you dismissed in the last 24 hours. It only starts collecting after you turn it on, so switch it on now. Tap an item in the list to open the app it came from.
+## Good to know
+- Menus can vary slightly by Pixel model and Android version
+- Quick Tap needs Pixel 4a (5G) or later, and Flip to Shhh needs Pixel 4a or later
+- Live Caption works on other Android phones too, but the wording of the menu can differ by manufacturer
+- Gestures live together under Settings › System › Gestures, so you can set up three of these in one visit
+## Frequently asked questions
+Q. Why is Quick Tap missing on my Pixel?
+A. Google says it only works on Pixel 4a (5G) and later. Open Settings › System › Gestures and check whether Quick tap is listed.
+Q. Does Live Caption need internet?
+A. Not after the first setup. Google says it does not use mobile data or an internet connection, though the first language download needs Wi-Fi.
+Q. How far back does Notification history go?
+A. 24 hours of dismissed notifications, and only from the moment you turn it on.""",
+ items=[("Pixel phone case", s("google pixel phone case"), "Protects the back where you use Quick Tap"),
+        ("USB-C fast charger", s("usb c fast charger pixel"), "Keep your Pixel topped up"),
+        ("Pixel screen protector", s("google pixel screen protector"), "Scratch protection for everyday use")]),
 dict(slug="iphone-photos-tricks", cat="iPhone", date="2026-12-07", yt="BVS7jzd8MU4",
  title="5 iPhone Photos Tricks You Probably Missed: Merge Duplicates, Copy Edits, Lift Subjects, Hide and Recover",
  desc="Five iPhone Photos tricks with exact steps: merge duplicates, copy and paste edits, lift a subject, hide a photo behind Face ID, and recover deleted photos within 30 days.",
