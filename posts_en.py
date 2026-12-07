@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="iphone-photos-tricks", cat="iPhone", date="2026-12-07",
+dict(slug="iphone-photos-tricks", cat="iPhone", date="2026-12-07", yt="BVS7jzd8MU4",
  title="5 iPhone Photos Tricks You Probably Missed: Merge Duplicates, Copy Edits, Lift Subjects, Hide and Recover",
  desc="Five iPhone Photos tricks with exact steps: merge duplicates, copy and paste edits, lift a subject, hide a photo behind Face ID, and recover deleted photos within 30 days.",
  summary="In the Photos app on iPhone, open Collections › Utilities › Duplicates to merge doubles, use More › Copy Edits and Paste Edits to reuse a look, touch and hold a subject to lift it, touch and hold a photo and tap Hide to lock it in the Hidden album, and open Utilities › Recently Deleted to recover photos within 30 days.",
