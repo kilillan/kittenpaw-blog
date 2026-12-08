@@ -5,6 +5,60 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="iphone-messages-tricks", cat="iPhone", date="2026-12-08",
+ title="5 iPhone Messages Tricks for Texting Regrets: Send Later, Undo Send, Edit, Recover and Polls",
+ desc="How to schedule, unsend, edit and recover texts on iPhone, plus run a group poll in Messages. Exact steps, time limits, iMessage requirements and FAQs.",
+ summary="In Messages, tap the Add (+) button for Send Later or Polls. Touch and hold a message you sent to find Undo Send (2 minutes) or Edit (15 minutes). To get deleted texts back, tap the Filter button in the conversation list, then Recently Deleted.",
+ body="""## Check your bubble first
+Several of these only work over iMessage, Apple's own messaging service, which usually shows your sent messages in blue. You cannot edit or unsend SMS, MMS or RCS messages, and Apple describes Send Later and Polls as iMessage features too. The steps below follow Apple's iPhone User Guide. The tricks are ordered by what you are trying to do, not by the countdown in the video.
+## Before you send: put it on a timer
+Why it matters: you can write the birthday message or the work reminder when you think of it, and have it arrive at a sensible time.
+1. Open Messages and go to a conversation
+2. Tap the Add button (+), then tap Send Later
+3. Tap the time and choose when it should go
+4. Type your message, then tap the Send button
+You can schedule up to 14 days ahead. Apple says the message is delivered even if your devices are offline at that moment. To cancel, touch and hold the scheduled bubble and tap Delete. You need to be online to change or cancel it.
+## Just after you send: take it back
+Why it matters: this is the fix for a message that went to the wrong chat.
+1. Touch and hold the message bubble
+2. Tap Undo Send
+You have 2 minutes. A note saying you unsent a message appears for both of you. If the other person's device runs software older than iOS 16, iPadOS 16.1 or macOS 13, they may still see the original.
+## A few minutes later: fix the typo
+Why it matters: one clean message reads better than a string of corrections with asterisks.
+1. Touch and hold the message bubble
+2. Tap Edit
+3. Make the change, then tap the Send Edit button
+You can edit a message up to five times within 15 minutes of sending it. People on older software receive the new version as a follow-up message that starts with "Edited to".
+## Days later: rescue a deleted conversation
+Why it matters: a swipe too far does not have to cost you an address or a confirmation code you meant to keep.
+1. Open Messages and stay on the conversation list
+2. Tap the Filter button, then tap Recently Deleted
+3. Select the conversations you want back, then tap Recover
+4. Tap Recover Messages
+Deleted messages can be recovered for up to 30 days. Messages removed with Undo Send cannot be brought back this way.
+## In group chats: ask once with a poll
+Why it matters: everyone taps an option and you skip thirty replies about where to eat.
+1. Open the group conversation
+2. Tap the Add button (+), then tap Polls
+3. Tap each row to type an option (up to 12)
+4. Tap the Send button
+Polls need iMessage on iOS 26, iPadOS 26, macOS 26 or later. People in the chat can add their own choices, and you can touch and hold the poll and tap Poll Details to see who picked what.
+## Time limits at a glance
+- Undo Send: 2 minutes
+- Edit: 15 minutes, up to five changes
+- Send Later: up to 14 days ahead
+- Recover deleted messages: up to 30 days
+- Group polls: up to 12 options
+## Frequently asked questions
+Q. Why do I not see Undo Send or Edit?
+A. Either the time window has passed or the message was sent as SMS, MMS or RCS rather than iMessage.
+Q. Will the other person know a message was scheduled?
+A. No. Apple says recipients are not told, and they can be using any device.
+Q. Can other people tell that I edited a text?
+A. Yes. Edited messages are marked as edited, so treat it as a typo fix rather than a secret rewrite.""",
+ items=[("Adjustable phone stand for desk", s("adjustable phone stand desk"), "Reply and schedule without picking the phone up"),
+        ("Bluetooth keyboard for iPhone", s("bluetooth keyboard for iphone"), "Faster typing for long messages"),
+        ("Phone grip ring with MagSafe", s("phone grip ring magsafe"), "Steadier one-handed texting")]),
 dict(slug="iphone-call-features", cat="iPhone", date="2026-12-08", yt="fsKjMA2bQIY",
  title="5 iPhone Call Features Worth Setting Up: Hold Assist, Call Screening, Recording, Live Voicemail and Filtering",
  desc="Exact steps for five iPhone Phone app features: Unknown Callers filtering, Live Voicemail, Call Recording, Call Screening and Hold Assist, with model and region limits and FAQs.",
