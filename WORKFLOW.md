@@ -28,6 +28,8 @@
 - 記事を直したら `updated="YYYY-MM-DD"` を付ける。サイトマップの lastmod に反映される。
 - 動画がある記事には VideoObject の構造化データが自動で付く。
 - 同じ型の記事を量産しない。見出しの構成や切り口を記事ごとに変える。
+- エラーコード・エラー文の記事（2026-12-08 追加）：正確なエラーコード（例：CE-108255-1、0xc000007b）か、画面に出るエラー文そのままを、タイトル・desc・summary（結論ボックス）の最初の文に必ず入れる。summary は「CE-xxxxxx-xが出たら、まず…」のようにコードから書き始める。
+- Error-code posts, English too (added 2026-12-08): the exact error code or on-screen error message must appear in the title, the desc and the first sentence of the summary, e.g. "Quick fix for error 0xc000007b: ...".
 
 # English guides for Top5tech (2026-12-05 added)
 
