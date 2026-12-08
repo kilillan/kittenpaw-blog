@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="iphone-messages-tricks", cat="iPhone", date="2026-12-08",
+dict(slug="iphone-messages-tricks", cat="iPhone", date="2026-12-08", yt="sBajRji3sEk",
  title="5 iPhone Messages Tricks for Texting Regrets: Send Later, Undo Send, Edit, Recover and Polls",
  desc="How to schedule, unsend, edit and recover texts on iPhone, plus run a group poll in Messages. Exact steps, time limits, iMessage requirements and FAQs.",
  summary="In Messages, tap the Add (+) button for Send Later or Polls. Touch and hold a message you sent to find Undo Send (2 minutes) or Edit (15 minutes). To get deleted texts back, tap the Filter button in the conversation list, then Recently Deleted.",
