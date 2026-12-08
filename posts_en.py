@@ -5,6 +5,61 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="iphone-call-features", cat="iPhone", date="2026-12-08",
+ title="5 iPhone Call Features Worth Setting Up: Hold Assist, Call Screening, Recording, Live Voicemail and Filtering",
+ desc="Exact steps for five iPhone Phone app features: Unknown Callers filtering, Live Voicemail, Call Recording, Call Screening and Hold Assist, with model and region limits and FAQs.",
+ summary="For unknown numbers, go to Settings › Apps › Phone and turn on Unknown Callers under Call Filtering, or set Screen Unknown Callers to Ask Reason for Calling. Turn on Live Voicemail in the same place. During a call, tap More, then Call Recording to record, or Hold Assist to have your iPhone wait on hold for you.",
+ body="""## Your Phone app does more than ring
+The calls that waste time tend to be the same ones: strangers, long hold queues and details you forget to write down. The iPhone has a tool for each. Three are settings you switch on once, ahead of time, and two are buttons you press mid-call. Every step here comes from Apple's support pages. Apple limits several of these by country, region or language, so if you cannot find one, that is the first thing to check.
+## Set once: before the phone rings
+All three of these live in Settings › Apps › Phone.
+## Make unknown callers say why they are calling
+Why it matters: you find out who it is before you decide to pick up.
+1. Open Settings, tap Apps, then tap Phone
+2. Scroll to Screen Unknown Callers
+3. Select Ask Reason for Calling
+The other choices are Never, which lets unsaved numbers ring as usual, and Silence, which sends them to voicemail. Add important numbers to Contacts so they ring normally. Apple notes that calls are not screened while you are roaming, and that calling emergency services turns call screening off for 24 hours.
+## Move strangers into their own list
+Why it matters: missed calls from numbers you do not know stop cluttering the ones that matter.
+1. Open Settings › Apps › Phone
+2. Scroll down to Call Filtering
+3. Turn on Unknown Callers
+Missed calls and voicemails from unknown numbers go to an Unknown Callers list. To see it, open the Phone app, tap the Filter button, then tap Unknown Callers.
+## Read a voicemail while it is being left
+Why it matters: you can tell an urgent message from a sales pitch and answer only the first kind.
+1. Open Settings › Apps › Phone
+2. Turn on Live Voicemail
+While someone is leaving a message, they cannot hear you and you cannot hear them unless you choose to answer. Live Voicemail is not available in all countries, regions or languages.
+## Press during the call
+The next two need no setup first. Both are behind the More button on the call screen.
+## Record the conversation into Notes
+Why it matters: addresses, booking numbers and instructions are saved instead of half remembered.
+1. While on a call, tap the More button
+2. Tap Call Recording
+3. Tap the Stop button, or hang up, to finish
+4. Find the recording later in the Notes app, in the Call Recordings folder
+Both sides hear an audio notice that the call is being recorded. Ask for the other person's agreement and check the rules where you live. Apple does not offer call recording in every country or region (the European Union is among the exclusions), and transcripts are limited to certain languages and regions.
+## Let Hold Assist wait in the queue
+Why it matters: you can put the phone down and get on with your day instead of listening to hold music.
+1. During the call, tap the More button
+2. Tap Hold Assist, or accept the prompt if your iPhone detects that you are on hold
+3. Make sure your phone is set to ring, then step away
+4. When an agent is available, tap to rejoin the call
+Apple lists Hold Assist for iPhone 12, iPhone SE (3rd generation) and later, and says it is not available in all countries or regions.
+## Which one should you start with?
+- Lots of spam or cold calls: Call Screening, or Unknown Callers filtering if you would rather not interact at all
+- Waiting on important callbacks from new numbers: keep screening on Never, or save the numbers to Contacts first
+- Frequent customer service calls: remember the More button, where Hold Assist and Call Recording both sit
+## Frequently asked questions
+Q. Does Hold Assist record my call?
+A. No. Apple says the call is not recorded. Any transcript of what you missed is processed on your iPhone and is not stored by Apple.
+Q. Will the other person know I am recording?
+A. Yes. Both call participants hear an audio notice that the call is being recorded.
+Q. Why did a delivery driver's call not ring?
+A. If Screen Unknown Callers is set to Silence, unsaved numbers go to voicemail. Switch to Never or Ask Reason for Calling when you are expecting a call.""",
+ items=[("Wireless headset with microphone", s("bluetooth headset with microphone for calls"), "Clearer calls with both hands free"),
+        ("Desk phone stand", s("adjustable phone stand desk"), "Keep the screen in view while you hold"),
+        ("MagSafe charging stand", s("magsafe charging stand iphone"), "Stay charged through a long queue")]),
 dict(slug="pixel-hidden-features", cat="Pixel", date="2026-12-07", yt="EwZgcTjr6IQ",
  title="5 Google Pixel Settings Most Owners Never Open: Quick Tap, Live Caption, Flip to Shhh and More",
  desc="Five Pixel features with exact menu paths: Notification history, Flip to Shhh, the double press power button shortcut, Live Caption and Quick Tap, with model notes and FAQs.",
