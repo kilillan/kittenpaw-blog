@@ -448,7 +448,7 @@ A. If it charges but never plays sound after all of these steps, contact Apple S
  items=[("AirPods cleaning kit", s("airpods cleaning kit"), "Clear wax from the speaker mesh safely"),
         ("USB-C wall charger", s("usb c wall charger 20w"), "Make sure the case actually charges"),
         ("Replacement silicone ear tips", s("replacement ear tips for airpods pro"), "Fresh tips for AirPods Pro")]),
-dict(slug="steam-disk-write-error", cat="Steam", date="2026-12-06",
+dict(slug="steam-disk-write-error", yt="OOccDRKBs8E", cat="Steam", date="2026-12-06",
  title="Steam \"Disk Write Error\" When Installing or Updating: 4 Fixes That Work",
  desc="Steam says \"An error occurred while updating (disk write error)\"? Clear the download cache, repair the library folder, verify the game files, then give Steam admin rights and an antivirus exclusion. Exact menu paths for the current Steam client on Windows.",
  summary="Quick fix for the Steam Disk Write Error: Steam › Settings › Downloads › Clear Download Cache. If the error comes back, go to Settings › Storage, pick the drive, open the three-dot menu and choose Repair Folder. Then verify the game's files, and as a last step run Steam as administrator and add the Steam folder to your antivirus exclusions.",
@@ -498,7 +498,7 @@ A. Excluding only the Steam folder is a common fix, but it means files there are
         ("External SSD 1TB", s("portable ssd 1tb"), "Back up your Steam library before moving drives"),
         ("Cat 6 Ethernet cable", s("cat 6 ethernet cable"), "Steadier downloads than Wi-Fi")]),
 
-dict(slug="iphone-stuck-on-apple-logo", cat="iPhone", date="2026-12-06",
+dict(slug="iphone-stuck-on-apple-logo", yt="oR6I1rae39U", cat="iPhone", date="2026-12-06",
  title="iPhone Stuck on the Apple Logo? How to Fix It Without Losing Your Data",
  desc="iPhone frozen on the Apple logo or restarting in a loop? Force restart first, then connect to a Mac (Finder) or Windows PC (Apple Devices app), enter recovery mode and choose Update so iOS is reinstalled and your data stays.",
  summary="Quick fix: force restart (press and release Volume Up, press and release Volume Down, then hold the Side button until the Apple logo appears). If it stays stuck, connect it to a computer, put it in recovery mode with the same buttons (keep holding Side until you see a computer and cable), and choose Update, not Restore.",
