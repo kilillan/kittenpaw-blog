@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="apple-watch-hidden-tricks", cat="Apple Watch", date="2026-12-09",
+dict(slug="apple-watch-hidden-tricks", cat="Apple Watch", date="2026-12-09", yt="Vdl77dtsx6I",
  title="5 Apple Watch Tricks Worth Learning: Double Tap, Wrist Flick, Cover to Mute, Taptic Time and Ping iPhone",
  desc="How to answer calls with Double Tap, dismiss alerts with a Wrist Flick, mute with your palm, feel the time and make a lost iPhone flash. Exact watchOS 27 steps and FAQs.",
  summary="Pinch your index finger and thumb twice to answer a call (Settings › Tap Gestures). Turn your wrist over and back to dismiss an alert, or cover the screen for 3 seconds to mute it (Settings › Gestures). Press the side button and touch and hold Ping iPhone to make your phone beep and flash. Turn on Taptic Time in Settings › Clock.",
