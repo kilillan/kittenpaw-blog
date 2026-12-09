@@ -5,6 +5,53 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="apple-watch-hidden-tricks", cat="Apple Watch", date="2026-12-09",
+ title="5 Apple Watch Tricks Worth Learning: Double Tap, Wrist Flick, Cover to Mute, Taptic Time and Ping iPhone",
+ desc="How to answer calls with Double Tap, dismiss alerts with a Wrist Flick, mute with your palm, feel the time and make a lost iPhone flash. Exact watchOS 27 steps and FAQs.",
+ summary="Pinch your index finger and thumb twice to answer a call (Settings › Tap Gestures). Turn your wrist over and back to dismiss an alert, or cover the screen for 3 seconds to mute it (Settings › Gestures). Press the side button and touch and hold Ping iPhone to make your phone beep and flash. Turn on Taptic Time in Settings › Clock.",
+ body="""## What your watch can do when your hands are busy
+Most of these save you from poking at a small screen: with a bag in one hand, a pan on the stove or a dark bedroom around you. The steps follow Apple's Apple Watch User Guide for watchOS 27, which runs on Series 9 and later, SE 3, and Ultra 2 and later. Older software may use different menu names.
+## Answer a call with two quick pinches
+Why it matters: you can pick up while your other hand is full.
+1. Raise your wrist so the display is awake
+2. Tap your index finger and thumb together twice
+3. To check the options, open Settings on the watch and tap Tap Gestures
+The same gesture can reply to a message, and open and scroll the Smart Stack. Under Playback you can choose Play/Pause or Skip. It does not work in Low Power Mode, during Sleep Focus, while the watch is locked or with your wrist down. It is also unavailable with accessibility features that use hand gestures, or on a watch set up for a family member.
+## Shake off a notification without touching it
+Why it matters: one movement clears the alert and puts the watch face back.
+1. When an alert appears, turn your wrist over, then back
+2. To turn it on or off, open Settings on the watch and tap Gestures
+3. Use the Wrist Flick switch
+Apple says the gesture is on by default.
+## Hush a ringing watch with your palm
+Why it matters: it is the fastest way to stop a timer or a call from making noise in a quiet room.
+1. Rest your palm on the display
+2. Hold it there for at least 3 seconds, until you feel a tap
+3. If nothing happens, go to Settings, tap Gestures and make sure Cover to Mute is on
+Cover to Mute is on by default. It does not silence wake-up alarms. For a longer quiet spell, use Silent Mode or Do Not Disturb in Control Center.
+## Find your iPhone in the dark
+Why it matters: a flash is easier to spot than a sound coming from under a blanket.
+1. Press the side button to open Control Center
+2. Tap the Ping iPhone button to play a sound
+3. Touch and hold that button instead and the iPhone flashes as well
+Apple Watch Series 9 or Ultra 2 and later paired with iPhone 15 or later (not iPhone 16e or 17e) can also show the direction and distance, called Precision Finding. It is not available in every country or region. If the phone is out of range, use Find Devices on iCloud.com.
+## Read the time through your skin
+Why it matters: you can check the time in a meeting or a cinema without lighting up the screen.
+1. Open Settings on the watch and tap Clock
+2. Scroll down and tap Taptic Time
+3. Turn it on and pick Digits, Terse or Morse Code
+4. On the watch face, touch and hold with two fingers
+Digits uses long taps for tens and short taps for ones. Terse is quicker but only accurate to the quarter hour. If Taptic Time is greyed out, the watch may be set to always speak the time: in Settings, tap Clock and turn on Control With Silent Mode under Speak Time.
+## Frequently asked questions
+Q. Why does the double tap icon shake?
+A. Apple says that means Double Tap is not available for that screen or third-party app.
+Q. Does Cover to Mute hang up the call?
+A. It is a mute for the alert sound. Apple describes it as silencing alerts such as an incoming call or an expired timer.
+Q. Can I change these from my iPhone?
+A. Some of them. In the Apple Watch app, tap My Watch, then Gestures and Double Tap, or Clock and Taptic Time.""",
+ items=[("Apple Watch screen protector", s("apple watch screen protector"), "Covers the glass you will be touching and covering"),
+        ("Apple Watch sport band", s("apple watch sport band"), "A snug fit keeps the watch steady for wrist gestures"),
+        ("Apple Watch charging stand", s("apple watch charging stand"), "A fixed spot to charge overnight")]),
 dict(slug="iphone-messages-tricks", cat="iPhone", date="2026-12-08", yt="sBajRji3sEk",
  title="5 iPhone Messages Tricks for Texting Regrets: Send Later, Undo Send, Edit, Recover and Polls",
  desc="How to schedule, unsend, edit and recover texts on iPhone, plus run a group poll in Messages. Exact steps, time limits, iMessage requirements and FAQs.",
