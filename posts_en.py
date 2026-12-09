@@ -702,7 +702,7 @@ A. Check that a Bluetooth device is connected, and that the audio device chosen 
  items=[("Portable Bluetooth speaker", s("portable bluetooth speaker"), "A second output for Separate app sound"),
         ("Samsung Galaxy phone case", s("samsung galaxy phone case"), "Protects the phone between repairs"),
         ("Samsung Galaxy screen protector", s("samsung galaxy screen protector"), "Cheaper to replace than a screen")]),
-dict(slug="discord-update-failed-loop", cat="Discord", date="2026-12-06",
+dict(slug="discord-update-failed-loop", cat="Discord", date="2026-12-06", yt="LB962ORAr9I",
  title="Discord \"Update Failed\" Loop on Windows: How to Break It (4 Fixes)",
  desc="Discord keeps saying Update Failed and retrying forever? Fully quit and run it as administrator, let it past your antivirus, delete the discord folders in %appdata% and %localappdata%, then reinstall from the official site.",
  summary="Quick fix for the Discord \"Update Failed\" loop: end every Discord task in Task Manager (Ctrl + Shift + Esc), then right-click Discord and choose Run as administrator. If it still loops, delete the discord folder in %appdata% and the Discord folder in %localappdata%, then install a fresh copy from discord.com/download. Your servers and messages are stored online, so nothing is lost.",
@@ -754,7 +754,7 @@ A. You can, and it does no harm, but deleting the two folders and running the ne
         ("Cat 6 Ethernet cable", s("cat 6 ethernet cable"), "A steadier connection for downloads and voice"),
         ("USB desktop microphone", s("usb desktop microphone"), "Upgrade your voice quality")]),
 
-dict(slug="windows-11-mic-not-working", cat="Windows", date="2026-12-06",
+dict(slug="windows-11-mic-not-working", cat="Windows", date="2026-12-06", yt="0uK3zvtY_1A",
  title="Microphone Not Working on Windows 11? Check These 4 Settings in Order",
  desc="Windows 11 mic not picking up any sound? Turn on microphone access in Privacy & security, choose the right input device, raise the input volume, then update or reinstall the driver in Device Manager. Exact Windows 11 menu paths.",
  summary="Quick fix: Settings › Privacy & security › Microphone and turn on Microphone access, Let apps access your microphone and Let desktop apps access your microphone. Then in Settings › System › Sound › Input, pick the mic you actually use and make sure its input volume is not at zero. If it still hears nothing, update or reinstall the driver in Device Manager.",
