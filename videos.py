@@ -29,6 +29,7 @@ PENDING = {
     "switch-tv-not-showing": "-6026738311611137352",
     "line-notification-not-coming": "-3992710946157081421",
     "iphone-storage-full": "-3842582552845595142",
+    "iphone-update-cannot-verify": "-7784180957261379583",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
