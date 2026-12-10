@@ -47,7 +47,7 @@ def page(title, desc, body, path, canonical_type="website", extra_head="", image
     return f"""<!DOCTYPE html><html lang="ja"><head><script async src="https://www.googletagmanager.com/gtag/js?id=G-FDHPT87BGP"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-FDHPT87BGP');</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{url}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="{canonical_type}"><meta property="og:url" content="{url}"><meta property="og:image" content="{img}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{img}">
-<link rel="stylesheet" href="{PREFIX}/style.css">{extra_head}</head><body>
+<link rel="icon" href="{PREFIX}/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="{PREFIX}/favicon.svg"><link rel="apple-touch-icon" href="{PREFIX}/apple-touch-icon.png"><link rel="stylesheet" href="{PREFIX}/style.css">{extra_head}</head><body>
 <header><div class="in"><div><a class="logo" href="{PREFIX}/">Kitten Paw <span>Tutorials</span></a><p class="tag">{e(TAGLINE)}</p></div><nav>{nav}</nav></div></header>
 <main>{body}</main>
 <footer><div class="in"><p>{e(AMZNOTE)}</p><p><a href="{PREFIX}/about/">このサイトについて</a> ・ <a href="{PREFIX}/privacy/">プライバシーポリシー</a> ・ <a href="{YT}" rel="noopener">YouTubeチャンネル</a> ・ <a href="{PREFIX}/en/">English</a></p><p>© 2026 {e(SITE)}</p></div></footer></body></html>"""
