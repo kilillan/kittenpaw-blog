@@ -857,7 +857,7 @@ A. Bluetooth headsets switch to a lower-quality hands-free mode when the mic is 
         ("USB headset with mic", s("usb headset with microphone"), "Cheaper than Bluetooth for clear calls"),
         ("Microphone pop filter", s("microphone pop filter"), "Cleaner voice on calls and streams")]),
 
-dict(slug="0xc000007b-unable-to-start-correctly", long=True, cat="Windows", date="2026-12-06",
+dict(slug="0xc000007b-unable-to-start-correctly", long=True, yt="rYeqDN_-spw", cat="Windows", date="2026-12-06",
  title="Fix \"The Application Was Unable to Start Correctly (0xc000007b)\" on Windows 10 and 11",
  desc="A game or app won't open and shows error 0xc000007b? Restart and run it as administrator, install both the x64 and x86 Visual C++ Redistributables, add the DirectX End-User Runtime, then verify the game files and run sfc /scannow.",
  summary="Quick fix for error 0xc000007b: install the latest Microsoft Visual C++ Redistributable in BOTH versions, x64 and x86, then restart. Error 0xc000007b usually means a 64-bit program tried to load a 32-bit DLL (or the reverse). If it persists, run Microsoft's DirectX End-User Runtime Web Installer, verify the game's files, and run sfc /scannow in an admin terminal.",
@@ -910,7 +910,7 @@ A. People often type it with one zero missing. The real code is 0xc000007b and t
         ("USB flash drive 64GB", s("usb flash drive 64gb"), "Keep installers and a Windows recovery drive handy"),
         ("External SSD for backups", s("portable ssd 1tb"), "Back up saves before reinstalling")]),
 
-dict(slug="xbox-controller-not-connecting-pc", long=True, cat="Xbox controller", date="2026-12-06",
+dict(slug="xbox-controller-not-connecting-pc", long=True, yt="qxreSnrCnu8", cat="Xbox controller", date="2026-12-06",
  title="Xbox Controller Not Connecting to PC? 4 Fixes for USB and Bluetooth (Windows 11)",
  desc="Xbox Wireless Controller won't connect or keeps disconnecting on Windows? Plug in with a data USB-C cable, remove and re-pair it over Bluetooth, update the firmware in the Xbox Accessories app, and check batteries and interference.",
  summary="Quick fix: connect the controller with a USB-C cable that carries data, which needs no pairing. For wireless, go to Settings › Bluetooth & devices, remove the old Xbox Wireless Controller, then Add device › Bluetooth and hold the controller's Pair button until the Xbox button flashes fast. If it still drops, update its firmware in the Xbox Accessories app and put in fresh batteries.",

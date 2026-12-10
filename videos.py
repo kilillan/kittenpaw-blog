@@ -20,12 +20,12 @@ VIDEOS = {
     "ps5-ce-108255-1": "MPjNnf7T52I",
     "ps5-controller-not-connecting": "MR0gM9QIu8w",
     "iphone-charge-not-working": "bPGWzsPRixg",
+    "win11-wifi-not-connecting": "QUOZhcdSCGE",
 }
 
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
 PENDING = {
     "gta6-ssd-osusume": "-6346835893294772768",
-    "win11-wifi-not-connecting": "-5138457499938044903",
     "switch-tv-not-showing": "-6026738311611137352",
     "line-notification-not-coming": "-3992710946157081421",
     "iphone-storage-full": "-3842582552845595142",
@@ -33,8 +33,6 @@ PENDING = {
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
 PENDING_EN = {
-    "0xc000007b-unable-to-start-correctly": "5164439178562258263",
-    "xbox-controller-not-connecting-pc": "8134801805573310566",
     "directx-12-not-supported": "-7884022160045620121",
     "face-id-not-working": "-4616656447886638614",
     "valorant-van-1067": "-5443252933643058592",
