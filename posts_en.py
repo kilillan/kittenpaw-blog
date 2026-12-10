@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="iphone-notes-tricks", cat="iPhone", date="2026-12-10",
+dict(slug="iphone-notes-tricks", cat="iPhone", date="2026-12-10", yt="vMCHIFbWfqA",
  title="iPhone Notes Tricks: Live Transcripts, Locked Notes, Sums That Solve, Document Scans and Quick Notes",
  desc="Five things the iPhone Notes app already does: transcribe a recording, lock a private note, solve a typed sum, scan paper to PDF and save a Quick Note from the Share button. Exact steps and FAQs.",
  summary="In a note, tap the Attachments button to record audio with a live transcript (iPhone 12 or later, supported languages) or to scan paper into a PDF. Type a sum with an equals sign to solve it. Tap the Note Actions button, then Lock, to protect a note. In other apps, tap Share, then New Quick Note.",
