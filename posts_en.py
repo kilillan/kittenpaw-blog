@@ -5,6 +5,55 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="iphone-control-center-tricks", cat="iPhone", date="2026-12-11",
+ title="iPhone Control Center Tricks: Dimmable Flashlight, Screen Recording With Sound, Resizable Controls and More",
+ desc="Five Control Center tricks most iPhone owners miss: dim the flashlight, record the screen with the microphone on, resize controls, add your own section and open Camera shortcuts. Exact steps and FAQs.",
+ summary="Open Control Center, tap Flashlight and drag the Brightness button to dim it. Touch and hold Screen Recording, turn on Microphone, then tap Start Recording. Tap the Add button at the top left to resize, add or rearrange controls.",
+ body="""## Quick tour before the tricks
+Every trick below starts in Control Center. On an iPhone with Face ID, swipe down from the top-right corner. On an iPhone with a Home button, swipe up from the bottom edge. Steps follow Apple's iPhone User Guide for iOS 27. Older iOS versions can look a little different.
+## Tweak 1: Can I make the flashlight dimmer?
+Why it matters: a full-power beam is great in the garage and painful at bedtime.
+1. Open Control Center
+2. Tap the Flashlight button to turn it on
+3. On the flashlight image that appears, drag the Brightness button up or down
+Tap the Flashlight button again to turn it off.
+## Tweak 2: How do I record my screen and my voice?
+Why it matters: a short video is often easier than explaining a setting in a message.
+1. Check that Screen Recording is in Control Center. If it is not, add it (see Tweak 4)
+2. Open Control Center, then touch and hold the Screen Recording button
+3. Tap Microphone to turn it on
+4. Tap Start Recording and wait for the three-second countdown
+5. Swipe up to close Control Center and do what you want to record
+To stop, tap the red circle (iPhones with Dynamic Island) or the red timer at the top left (other models), then tap Stop. Recordings are saved to your photo library. Open Photos, tap Collections, scroll to Media Types and tap Screen Recordings.
+## Tweak 3: Can I make a control bigger?
+Why it matters: the controls you use most are easier to hit when they are larger.
+1. Open Control Center and tap the Add button at the top left
+2. Drag the handle at the lower right of a control
+3. Swipe up from the bottom center to finish
+In the same edit mode you can drag a control to a new spot, tap the Remove button at its upper left, or tap Add a Control at the bottom to open the controls gallery.
+## Tweak 4: How do I build my own section?
+Why it matters: keeping your favorites together saves you from swiping through pages.
+1. Open Control Center and tap the Add button
+2. Tap the bottommost small circle on the right edge
+3. Tap Add a Control
+4. Pick a control from the gallery
+You can also drag a control off the bottom of the page to start a new section.
+## Tweak 5: What happens when I touch and hold the Camera control?
+Why it matters: you jump straight to the mode you want instead of opening the app first.
+1. Open Control Center
+2. Touch and hold the Camera control
+3. Choose Selfie, Video or Photo
+## Frequently asked questions
+Q. I cannot find Screen Recording. Where did it go?
+A. If you do not see it, add it to Control Center. Tap the Add button at the top left, tap Add a Control, then pick Screen Recording.
+Q. Why does my recording come out blank in some apps?
+A. Apple says some apps may not allow recording of their content. You also cannot record the screen and use screen mirroring at the same time.
+Q. Can I open Control Center from inside an app?
+A. There is a setting for it. Go to Settings, then Control Center, and check Access Within Apps. Turn it off if you keep opening it by accident.""",
+ items=[("MagSafe stand for bedside", s("magsafe charging stand iphone"), "A stable place for the dimmed flashlight and phone at night"),
+        ("USB-C lavalier microphone", s("usb c lavalier microphone for iphone"), "Cleaner voice for screen recordings"),
+        ("Adjustable phone stand", s("adjustable phone stand desk"), "Hands-free viewing while you record")]),
+
 dict(slug="iphone-notes-tricks", cat="iPhone", date="2026-12-10", yt="vMCHIFbWfqA",
  title="iPhone Notes Tricks: Live Transcripts, Locked Notes, Sums That Solve, Document Scans and Quick Notes",
  desc="Five things the iPhone Notes app already does: transcribe a recording, lock a private note, solve a typed sum, scan paper to PDF and save a Quick Note from the Share button. Exact steps and FAQs.",
