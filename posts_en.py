@@ -857,7 +857,7 @@ A. Bluetooth headsets switch to a lower-quality hands-free mode when the mic is 
         ("USB headset with mic", s("usb headset with microphone"), "Cheaper than Bluetooth for clear calls"),
         ("Microphone pop filter", s("microphone pop filter"), "Cleaner voice on calls and streams")]),
 
-dict(slug="0xc000007b-unable-to-start-correctly", cat="Windows", date="2026-12-06",
+dict(slug="0xc000007b-unable-to-start-correctly", long=True, cat="Windows", date="2026-12-06",
  title="Fix \"The Application Was Unable to Start Correctly (0xc000007b)\" on Windows 10 and 11",
  desc="A game or app won't open and shows error 0xc000007b? Restart and run it as administrator, install both the x64 and x86 Visual C++ Redistributables, add the DirectX End-User Runtime, then verify the game files and run sfc /scannow.",
  summary="Quick fix for error 0xc000007b: install the latest Microsoft Visual C++ Redistributable in BOTH versions, x64 and x86, then restart. Error 0xc000007b usually means a 64-bit program tried to load a 32-bit DLL (or the reverse). If it persists, run Microsoft's DirectX End-User Runtime Web Installer, verify the game's files, and run sfc /scannow in an admin terminal.",
@@ -910,7 +910,7 @@ A. People often type it with one zero missing. The real code is 0xc000007b and t
         ("USB flash drive 64GB", s("usb flash drive 64gb"), "Keep installers and a Windows recovery drive handy"),
         ("External SSD for backups", s("portable ssd 1tb"), "Back up saves before reinstalling")]),
 
-dict(slug="xbox-controller-not-connecting-pc", cat="Xbox controller", date="2026-12-06",
+dict(slug="xbox-controller-not-connecting-pc", long=True, cat="Xbox controller", date="2026-12-06",
  title="Xbox Controller Not Connecting to PC? 4 Fixes for USB and Bluetooth (Windows 11)",
  desc="Xbox Wireless Controller won't connect or keeps disconnecting on Windows? Plug in with a data USB-C cable, remove and re-pair it over Bluetooth, update the firmware in the Xbox Accessories app, and check batteries and interference.",
  summary="Quick fix: connect the controller with a USB-C cable that carries data, which needs no pairing. For wireless, go to Settings › Bluetooth & devices, remove the old Xbox Wireless Controller, then Add device › Bluetooth and hold the controller's Pair button until the Xbox button flashes fast. If it still drops, update its firmware in the Xbox Accessories app and put in fresh batteries.",
@@ -960,7 +960,7 @@ A. Make sure no other gamepad software is running, and in Steam check Settings �
         ("Rechargeable AA batteries", s("rechargeable aa batteries"), "Stop low-power disconnects"),
         ("Xbox Wireless Adapter for Windows", s("xbox wireless adapter for windows"), "For several controllers or older models")]),
 
-dict(slug="directx-12-not-supported", cat="Windows", date="2026-12-06",
+dict(slug="directx-12-not-supported", long=True, cat="Windows", date="2026-12-06",
  title="\"DirectX 12 Is Not Supported on Your System\": How to Fix It on Windows 11 and 10",
  desc="A game refuses to start with \"DirectX 12 is not supported on your system\"? Update the graphics driver from NVIDIA, AMD or Intel, force the game onto your dedicated GPU, install all Windows updates, then check Feature Levels in dxdiag.",
  summary="Quick fix for \"DirectX 12 is not supported on your system\": install the latest graphics driver from NVIDIA, AMD or Intel and restart. On laptops, set the game to High performance in Settings › System › Display › Graphics so it runs on the dedicated GPU. Then install all Windows updates. If dxdiag shows no Feature Level of 12_0 or higher, the graphics card itself is too old for DirectX 12.",
@@ -1006,7 +1006,7 @@ A. Some newer games need extra features such as DirectX 12 Ultimate or a minimum
         ("Laptop cooling pad", s("laptop cooling pad gaming"), "Keeps the dedicated GPU from throttling"),
         ("DisplayPort cable", s("displayport cable 1.4"), "Plug the monitor into the graphics card, not the motherboard")]),
 
-dict(slug="face-id-not-working", cat="iPhone", date="2026-12-06",
+dict(slug="face-id-not-working", long=True, cat="iPhone", date="2026-12-06",
  title="Face ID Not Working on iPhone? 4 Fixes Before You Book a Repair",
  desc="Face ID won't unlock your iPhone or says it is not available? Update iOS, check the switches in Settings › Face ID & Passcode, clear and clean the TrueDepth camera, then reset Face ID and set it up again.",
  summary="Quick fix: install any iOS update in Settings › General › Software Update. Then open Settings › Face ID & Passcode and make sure iPhone Unlock (and Face ID with a Mask, if you need it) is on. Remove anything covering the top of the screen and wipe the camera. If it still fails, choose Reset Face ID and set it up again.",
@@ -1053,7 +1053,7 @@ A. Yes. It uses infrared light, so it works in low light. Bright direct sunlight
         ("Microfiber cleaning cloths", s("microfiber cleaning cloth screen"), "Clean the camera area without scratches"),
         ("Slim iPhone case", s("slim iphone case"), "Keeps the top edge clear")]),
 
-dict(slug="valorant-van-1067", cat="VALORANT", date="2026-12-06",
+dict(slug="valorant-van-1067", long=True, cat="VALORANT", date="2026-12-06",
  title="VALORANT VAN 1067 on Windows 11: Turn On TPM 2.0 and Secure Boot (and 3 More Fixes)",
  desc="VALORANT says VAN 1067, \"This build of Vanguard requires TPM version 2.0 and secure boot to be enabled\"? Restart the PC, enable Secure Boot and TPM 2.0 in the BIOS, set the vgc service to Automatic, then reinstall Riot Vanguard.",
  summary="Quick fix for VAN 1067: restart the PC (Restart, not Shut down) so Riot Vanguard loads at boot. On Windows 11, VAN 1067 means Vanguard needs TPM 2.0 and Secure Boot: check them with msinfo32 and tpm.msc, and switch on whichever is off in your BIOS/UEFI. If it persists, set the vgc service to Automatic in services.msc and reinstall Riot Vanguard.",
@@ -1104,7 +1104,7 @@ A. The TPM 2.0 and Secure Boot requirement behind VAN 1067 applies to Windows 11
         ("Large mouse pad", s("large gaming mouse pad"), "Room for low-sensitivity aim"),
         ("Wired gaming headset with mic", s("wired gaming headset with mic"), "Hear footsteps clearly")]),
 
-dict(slug="chrome-aw-snap-status-access-violation", cat="Chrome", date="2026-12-06",
+dict(slug="chrome-aw-snap-status-access-violation", long=True, cat="Chrome", date="2026-12-06",
  title="Chrome \"Aw, Snap!\" and STATUS_ACCESS_VIOLATION: 4 Fixes That Stop the Crashes",
  desc="Chrome pages crash with \"Aw, Snap! Something went wrong\" or error code STATUS_ACCESS_VIOLATION? Reload and close tabs, test in Incognito to find a bad extension, update Chrome, clear the cache, then try a new profile.",
  summary="Quick fix for Aw, Snap! and STATUS_ACCESS_VIOLATION: reload the page, close tabs you don't need and fully quit and reopen Chrome. If it keeps happening, open the page in an Incognito window: if it works there, turn off extensions one by one in Menu › Extensions › Manage Extensions. Then update Chrome in Menu › Help › About Google Chrome, clear cached images and files (Ctrl + Shift + Delete), and try a new Chrome profile.",
@@ -1152,7 +1152,7 @@ A. Usually not. It is a crash code. If the problem started after installing new 
         ("USB flash drive 64GB", s("usb flash drive 64gb"), "Back up bookmarks and files"),
         ("Laptop cooling pad", s("laptop cooling pad"), "Keeps an overworked laptop stable")]),
 
-dict(slug="roblox-error-code-279", cat="Roblox", date="2026-12-06",
+dict(slug="roblox-error-code-279", long=True, cat="Roblox", date="2026-12-06",
  title="Roblox Error Code 279 (Failed to Connect to the Game): 4 Fixes on Windows",
  desc="Roblox disconnects with Error Code 279, \"Failed to connect to the Game (ID = 17)\"? Check your connection and drop any VPN, allow Roblox through Windows Firewall, switch to the app or another browser without add-ons, and open the UDP ports Roblox uses.",
  summary="Quick fix for Roblox Error Code 279: restart your router and PC, use a wired connection if possible, and turn off any VPN or proxy. Then allow Roblox through Windows Firewall (Windows Security › Firewall & network protection › Allow an app through firewall › tick Roblox for Private and Public). If it persists, join from the Roblox app or another browser with ad-blockers off, and make sure your router allows UDP ports 49152 to 65535.",
@@ -1196,7 +1196,7 @@ A. Usually not for 279, because it is a network error. Reinstall only if the app
         ("Wi-Fi 6 router", s("wifi 6 router"), "Replace an old, unstable router"),
         ("Gaming headset with mic", s("gaming headset with mic"), "Hear and talk to friends in game")]),
 
-dict(slug="iphone-hotspot-not-working", cat="iPhone", date="2026-12-06",
+dict(slug="iphone-hotspot-not-working", long=True, cat="iPhone", date="2026-12-06",
  title="iPhone Personal Hotspot Not Working? 4 Fixes When Devices Can't Connect",
  desc="Your laptop, tablet or console can't see or join your iPhone's Personal Hotspot? Turn on Allow Others to Join, enable Maximize Compatibility, restart both devices and update iOS, then reset network settings.",
  summary="Quick fix: open Settings › Personal Hotspot, turn on Allow Others to Join and stay on that screen while the other device connects. On iPhone 12 and later, also turn on Maximize Compatibility so older devices can see the 2.4 GHz network. Still failing? Restart both devices, update iOS, and as a last resort use General › Transfer or Reset iPhone › Reset › Reset Network Settings.",

@@ -58,13 +58,13 @@ def build(OUT, BASE, PREFIX, write, render, avatar, AUTHOR):
     lm = {}
     for p in posts:
         sv = hero_svg(p); render(sv, os.path.join(d, p["slug"] + ".webp")); render(sv, os.path.join(d, p["slug"] + ".jpg"), 85)
-        path = f"/en/{p['slug']}/"; upd = p.get("updated", p["date"]); himg = f"{BASE}/img/en/{p['slug']}.jpg"; v = p.get("yt")
-        ylink = f"https://www.youtube.com/shorts/{v}" if v else ""
+        path = f"/en/{p['slug']}/"; upd = p.get("updated", p["date"]); himg = f"{BASE}/img/en/{p['slug']}.jpg"; v = p.get("yt"); long = bool(p.get("long"))
+        ylink = (f"https://www.youtube.com/watch?v={v}" if long else f"https://www.youtube.com/shorts/{v}") if v else ""
         ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "inLanguage": "en", "headline": p["title"], "image": [himg], "datePublished": p["date"], "dateModified": upd,
                          "description": p["desc"], "author": {"@type": "Person", "name": AUTHOR, "description": bio}, "publisher": {"@type": "Organization", "name": SITE, "url": BASE + "/en/"}})
         vid = vld = ""
         if v:
-            vid = f'<div class="vid" style="aspect-ratio:9/16;max-width:360px;margin:18px auto"><iframe src="https://www.youtube.com/embed/{v}" title="{e(p["title"])}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
+            vid = ('<p class="vidcue">▶ Prefer to watch? ' + ("The fix takes under a minute." if long else "See all 5 in under a minute.") + '</p>') + f'<div class="vid"{"" if long else " style=" + chr(34) + "aspect-ratio:9/16;max-width:270px;margin:12px auto 18px" + chr(34)}><iframe src="https://www.youtube.com/embed/{v}" title="{e(p["title"])}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
             vld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "VideoObject", "name": p["title"], "description": p["desc"], "thumbnailUrl": [f"https://i.ytimg.com/vi/{v}/hqdefault.jpg"],
                   "uploadDate": p["date"] + "T00:00:00+09:00", "embedUrl": f"https://www.youtube.com/embed/{v}", "contentUrl": ylink}) + "</script>"
         hs = [l[3:] for l in p["body"].strip().split("\n") if l.startswith("## ")]
@@ -76,13 +76,13 @@ def build(OUT, BASE, PREFIX, write, render, avatar, AUTHOR):
         body = f"""<article><p class="crumb"><a href="{PREFIX}/en/">English guides</a> › {e(p["cat"])}</p>
 <span class="cat">{e(p["cat"])}</span><h1>{e(p["title"])}</h1>
 <div class="byline">{avatar(28)}<span>By {AUTHOR} ・ Published {p["date"]}{updl}</span></div>
-<img class="hero" src="{PREFIX}/img/en/{p["slug"]}.webp" alt="{e(p["title"])}" width="1200" height="630">
+{vid or f'<img class="hero" src="{PREFIX}/img/en/{p["slug"]}.webp" alt="{e(p["title"])}" width="1200" height="630">'}
 <p class="disc">{e(DISC)}</p><div class="summary"><b>Quick answer: </b>{e(p["summary"])}</div>
-{vid}{toc}
+{toc}
 {md(p["body"])}
 <p>Menus can differ slightly between iPhone models and iOS versions. If a setting is missing, check Apple Support for your model.</p>
 <h2>Gear that helps</h2><div class="items">{items}</div>
-{('<a class="yt" href="' + ylink + '" rel="noopener" target="_blank">▶ Watch the Short and comment</a>') if ylink else ""}
+{('<a class="yt" href="' + ylink + '" rel="noopener" target="_blank">▶ ' + ("Watch on YouTube and comment" if long else "Watch the Short and comment") + '</a>') if ylink else ""}
 <div class="author">{avatar(56)}<div><b>Written by {AUTHOR}</b><p>{e(bio)}</p></div></div>
 {relh}</article>"""
         write(path, page(BASE, PREFIX, f'{p["title"]} | {SITE}', p["desc"], body, path, "article", f'<script type="application/ld+json">{ld}</script>{vld}', himg))

@@ -27,6 +27,7 @@ article h2{font-size:20px;border-left:6px solid #b88a48;padding-left:12px;margin
 .items{display:grid;gap:12px;margin:18px 0}.item{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid #d6cec2;border-radius:14px;padding:14px 16px;background:#fffdf9}
 .item .n{font-weight:700}.item .s{font-size:13px;color:#8a8275}.btn{flex-shrink:0;background:#ff9900;color:#181716;font-weight:800;text-decoration:none;border-radius:24px;padding:9px 18px;font-size:14px}
 .vid{position:relative;aspect-ratio:16/9;margin:18px 0;border-radius:14px;overflow:hidden;background:#000}.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vidcue{margin:14px 0 -8px;font-weight:800;color:#9a6b2f;font-size:15px}.vidcue+.vid{margin-top:12px}
 .yt{display:inline-block;margin-top:24px;background:#e2403a;color:#fff;text-decoration:none;font-weight:800;border-radius:24px;padding:10px 20px}
 footer{background:#181716;color:#aaa;font-size:13px;padding:24px 0;margin-top:30px}footer a{color:#ddd}
 .hero{display:block;width:100%;height:auto;border-radius:14px;margin:14px 0 6px;aspect-ratio:1200/630}
@@ -141,10 +142,9 @@ for p in posts:
     body = f"""<article><p class="crumb"><a href="{PREFIX}/">ホーム</a> › <a href="{PREFIX}/category/{CSLUG[p["cat"]]}/">{e(p["cat"])}</a></p>
 <span class="cat">{e(p["cat"])}</span><h1>{e(p["title"])}</h1>
 <div class="byline">{avatar(28)}<span>書いた人：<a href="{PREFIX}/about/">{AUTHOR}</a> ・ 公開：{p["date"]}{updline}</span></div>
-<img class="hero" src="{PREFIX}/img/{p["slug"]}.webp" alt="{e(p["title"])}" width="1200" height="630">
+{('<p class="vidcue">▶ 動画なら1分以内で解決できます</p>' + video_html(p)) if v else f'<img class="hero" src="{PREFIX}/img/{p["slug"]}.webp" alt="{e(p["title"])}" width="1200" height="630">'}
 <p class="disc">{e(DISCLOSE)}</p><div class="summary"><b>{sl}：</b>{e(p["summary"])}</div>
 {tested}
-{video_html(p)}
 {toc(p["body"])}
 {steps_fig(p) if (IMG[p["slug"]]["steps"] or (0, 0, 0))[2] == -1 else ""}
 {md(p["body"], steps_fig(p), (IMG[p["slug"]]["steps"] or (0, 0, 0))[2])}
