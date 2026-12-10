@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="iphone-control-center-tricks", cat="iPhone", date="2026-12-11",
+dict(slug="iphone-control-center-tricks", cat="iPhone", date="2026-12-11", yt="H7y7N84V3sE",
  title="iPhone Control Center Tricks: Dimmable Flashlight, Screen Recording With Sound, Resizable Controls and More",
  desc="Five Control Center tricks most iPhone owners miss: dim the flashlight, record the screen with the microphone on, resize controls, add your own section and open Camera shortcuts. Exact steps and FAQs.",
  summary="Open Control Center, tap Flashlight and drag the Brightness button to dim it. Touch and hold Screen Recording, turn on Microphone, then tap Start Recording. Tap the Add button at the top left to resize, add or rearrange controls.",
