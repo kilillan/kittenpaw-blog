@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="iphone-storage-full", cat="iPhone", date="2026-12-10",
+dict(slug="iphone-storage-full", cat="iPhone", date="2026-12-10", yt="oQE-gjHzCJc",
  title="iPhone Storage Almost Full? 5 Settings to Change Before You Give Up Your Favorite Photos",
  desc="Free up iPhone storage on iOS 27: Optimize iPhone Storage, empty Recently Deleted, offload unused apps, limit how long Messages are kept and shoot in High Efficiency. Exact menu paths and FAQs.",
  summary="Open Settings › General › iPhone Storage to see what is using the space. Then empty Recently Deleted in Photos, turn on Offload Unused Apps (Settings › Apps › App Store) and, if you have enough iCloud space, use Optimize iPhone Storage for photos. Keep Messages and High Efficiency help stop the space filling up again.",
