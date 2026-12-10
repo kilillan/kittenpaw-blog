@@ -5,6 +5,59 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="iphone-storage-full", cat="iPhone", date="2026-12-10",
+ title="iPhone Storage Almost Full? 5 Settings to Change Before You Give Up Your Favorite Photos",
+ desc="Free up iPhone storage on iOS 27: Optimize iPhone Storage, empty Recently Deleted, offload unused apps, limit how long Messages are kept and shoot in High Efficiency. Exact menu paths and FAQs.",
+ summary="Open Settings › General › iPhone Storage to see what is using the space. Then empty Recently Deleted in Photos, turn on Offload Unused Apps (Settings › Apps › App Store) and, if you have enough iCloud space, use Optimize iPhone Storage for photos. Keep Messages and High Efficiency help stop the space filling up again.",
+ body="""## Start by looking at what is using the space
+Before changing anything, open Settings, tap General, then tap iPhone Storage. You get a bar showing the categories, a list of apps with how much each one uses, and sometimes recommendations (tap Show All to see them). Whatever sits at the top of that list tells you which of the fixes below will matter most to you. These steps follow Apple's current support pages for iOS 27, and menu names can differ on older software.
+## Photo library too big: keep smaller copies on the phone
+Why it matters: your full-resolution originals move to iCloud and the iPhone keeps space-saving versions when needed.
+1. Open Settings and tap your name
+2. Tap iCloud, then Photos
+3. Turn on Sync this iPhone
+4. Tap iPhone Storage
+5. Make sure Optimize iPhone Storage is selected
+The catch is iCloud space. You get 5 GB free, which a large library will outgrow, so you may need an iCloud+ plan. If you prefer every original on the phone, choose Download and Keep Originals instead.
+## Deleted photos are still waiting in a folder
+Why it matters: a deleted photo or video stays in Recently Deleted for 30 days before it is permanently removed.
+1. Open Photos and tap Collections
+2. Swipe up and, under Utilities, tap Recently Deleted
+3. Tap View Album and unlock with Face ID or Touch ID
+4. Tap Select, pick the items, tap the More button, then Delete (or Delete All) and confirm
+You cannot get an item back after this, so scroll through the album first. With iCloud Photos on, the change applies to your other devices too.
+## Apps you have not opened in months
+Why it matters: offloading frees the space the app itself uses but keeps its documents and data.
+1. Open Settings and tap Apps
+2. Tap App Store
+3. Turn on Offload Unused Apps
+An offloaded app keeps its Home Screen icon with a small cloud symbol. Tap it to download the app again, as long as it is still available in the App Store. To offload just one app, open Settings, General, iPhone Storage, tap the app and choose to offload it there.
+## Years of videos sitting in group chats
+Why it matters: attachments in old conversations take up room long after you stopped caring about them.
+1. Open Settings and tap Apps
+2. Tap Messages
+3. Scroll down and tap Keep Messages
+4. Choose 30 days or a year instead of Forever
+Read this twice: messages and attachments older than the period you pick are removed. If you use Messages in iCloud, they disappear from your other devices as well. Save anything you want to keep first. If you would rather delete by hand, open a conversation, touch and hold a message or attachment, tap More, select what you want gone and tap Delete.
+## Make the next photos and videos lighter
+Why it matters: High Efficiency uses the HEIF and HEVC formats, which take less storage space than JPEG and H.264.
+1. Open Settings and tap Camera
+2. Tap Formats
+3. Choose High Efficiency
+It is available on iPhone 7 and later and may already be selected on yours. Pick Most Compatible only if another device or app cannot open your files.
+## Which one should you try first?
+If Photos is the biggest bar, clear Recently Deleted and then look at Optimize iPhone Storage. If apps lead the list, turn on offloading. If Messages is unexpectedly large, review old chats before setting a time limit.
+## Frequently asked questions
+Q. Will offloading an app delete my saved files in it?
+A. No. Apple says offloading frees the storage used by the app but keeps its documents and data. Deleting the app is different: that removes the app and its related data.
+Q. If I delete a photo on my iPhone, is it only gone from the phone?
+A. Not if iCloud Photos is on. Deleting it removes it from the devices signed in with the same Apple Account.
+Q. Does Optimize iPhone Storage mean I lose photo quality?
+A. The full-resolution versions are stored in iCloud. The phone holds space-saving copies when needed.""",
+ items=[("USB-C flash drive for iPhone", s("usb c flash drive for iphone"), "Move big videos off the phone before deleting them"),
+        ("Portable SSD with USB-C", s("portable ssd usb c iphone"), "Keep a second copy of your photo library"),
+        ("USB-C SD card reader", s("usb c sd card reader iphone"), "Copy camera files without filling the phone")]),
+
 dict(slug="apple-watch-hidden-tricks", cat="Apple Watch", date="2026-12-09", yt="Vdl77dtsx6I",
  title="5 Apple Watch Tricks Worth Learning: Double Tap, Wrist Flick, Cover to Mute, Taptic Time and Ping iPhone",
  desc="How to answer calls with Double Tap, dismiss alerts with a Wrist Flick, mute with your palm, feel the time and make a lost iPhone flash. Exact watchOS 27 steps and FAQs.",
