@@ -5,6 +5,58 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="iphone-notes-tricks", cat="iPhone", date="2026-12-10",
+ title="iPhone Notes Tricks: Live Transcripts, Locked Notes, Sums That Solve, Document Scans and Quick Notes",
+ desc="Five things the iPhone Notes app already does: transcribe a recording, lock a private note, solve a typed sum, scan paper to PDF and save a Quick Note from the Share button. Exact steps and FAQs.",
+ summary="In a note, tap the Attachments button to record audio with a live transcript (iPhone 12 or later, supported languages) or to scan paper into a PDF. Type a sum with an equals sign to solve it. Tap the Note Actions button, then Lock, to protect a note. In other apps, tap Share, then New Quick Note.",
+ body="""## The app you already use for shopping lists does more
+Notes is on every iPhone, and several of its most useful tools sit behind two small buttons: Attachments inside a note, and Note Actions at the top. The steps below follow Apple's iPhone User Guide for iOS 27. Older versions can look different, and some features depend on your language, country or region.
+## Can my iPhone type out what I am saying?
+Handy for: lectures, interviews and ideas you have on a walk.
+1. Open Notes and open a note, or start a new one
+2. Tap the Attachments button
+3. Tap Record Audio
+4. Tap Record
+5. Tap Transcription to read the words as they are captured
+6. When you have finished, tap Pause, then Done
+You need an iPhone 12 or later, with the device language set to English, Spanish, Portuguese, Italian, French, German, Japanese, Korean or Chinese (Simplified or Traditional). Afterwards you can tap any line of the transcript to play the audio from that point. Ask for permission before you record other people, because recording rules differ from place to place.
+## How do I keep one note private?
+Handy for: gift lists, door codes for the family cabin and anything you do not want read over your shoulder.
+1. Set the method once: open Settings, tap Apps, then Notes, then Password
+2. Choose Use Device Passcode or Use Custom Password, and turn on Face ID or Touch ID if you like
+3. Open the note in Notes
+4. Tap the Note Actions button, then Lock
+If you pick a custom password, store it somewhere safe. Apple cannot recover notes if you forget it and cannot unlock them another way.
+## Will Notes do the math for me?
+Handy for: splitting a bill or adding up a budget without leaving your list.
+1. Open a note
+2. Type a sum and finish it with an equals sign, for example 48 × 3 =
+3. If the answer does not appear by itself, tap the equals sign, then tap Solve
+Dotted red lines mean part of the sum could not be read or solved, so tap them for details. You can also write the sum by hand with the Markup button.
+## Do I need a scanner for one sheet of paper?
+Handy for: receipts, signed forms and school letters.
+1. Open a note and tap the Attachments button
+2. Tap Scan Documents
+3. Hold the iPhone over the page and keep still while it captures
+4. Add more pages if you need them, then tap Done
+The scan is saved in the note as a PDF. If you only want the words, choose Scan Text instead, select what you need and tap Insert. Text scanning works in supported languages.
+## What is the fastest way to save something I just found?
+Handy for: a recipe, an article or an address you will want later.
+1. In the app you are using, tap the Share button
+2. Tap New Quick Note
+3. Add a few words about why you saved it
+The Quick Note is kept in Notes, so you can come back and tidy it up when you have time.
+## Frequently asked questions
+Q. Why can I not lock this note?
+A. Some notes cannot be locked, including Quick Notes, notes shared through iCloud, notes with tags and notes that hold audio, video, PDF or file attachments. That includes a note with a scanned PDF or a recording in it. Locking works for notes stored on the iPhone or in iCloud.
+Q. I do not see the Transcription button. What is wrong?
+A. Apple says it is missing when the iPhone does not meet the requirements or does not detect a supported language. Check that you have an iPhone 12 or later and look at your device language.
+Q. Can Notes summarize a recording?
+A. Yes, with Apple Intelligence on iOS 27 or later, on iPhone 15 Pro, iPhone 15 Pro Max, or iPhone 16 or later. Open the recording and tap Summary. Availability depends on language and region.""",
+ items=[("USB-C lavalier microphone", s("usb c lavalier microphone for iphone"), "Clearer audio for recordings you want transcribed"),
+        ("Bluetooth keyboard for iPhone", s("bluetooth keyboard for iphone"), "Type longer notes comfortably"),
+        ("Adjustable phone stand", s("adjustable phone stand desk"), "Keeps the phone steady on the desk while it records")]),
+
 dict(slug="iphone-storage-full", cat="iPhone", date="2026-12-10", yt="oQE-gjHzCJc",
  title="iPhone Storage Almost Full? 5 Settings to Change Before You Give Up Your Favorite Photos",
  desc="Free up iPhone storage on iOS 27: Optimize iPhone Storage, empty Recently Deleted, offload unused apps, limit how long Messages are kept and shoot in High Efficiency. Exact menu paths and FAQs.",
