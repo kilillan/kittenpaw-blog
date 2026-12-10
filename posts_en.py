@@ -650,7 +650,9 @@ A. Yes. Games that need it just will not start until you install it again, which
 Q. I bought Battlefield 6 on Steam. Do I still need the EA app?
 A. Yes. The EA app runs alongside Steam for EA games, and EA's steps tell Steam players to run the EA app as administrator too.
 Q. Will turning on Secure Boot delete anything?
-A. Enabling Secure Boot does not erase your files, but it only works when Windows was installed in UEFI mode. If msinfo32 shows BIOS Mode as Legacy, read your PC maker's instructions before changing anything.""",
+A. Enabling Secure Boot does not erase your files, but it only works when Windows was installed in UEFI mode. If msinfo32 shows BIOS Mode as Legacy, read your PC maker's instructions before changing anything.
+Q. What if it says EA Javelin Anticheat is missing or not installed correctly?
+A. That wording usually means the anticheat files are not properly installed for the game. Go straight to Fix 2: run EAAntiCheat.Installer.exe as administrator, choose Uninstall and then Install, and restart your PC.""",
  items=[("PCIe 4.0 NVMe SSD 2TB", s("pcie 4.0 nvme ssd 2tb"), "Room for big shooters like Battlefield 6"),
         ("Cat 6 Ethernet cable", s("cat 6 ethernet cable"), "A steadier connection than Wi-Fi for online matches"),
         ("Wired gaming headset with mic", s("wired gaming headset with mic"), "Hear footsteps and talk to your squad")]),
@@ -748,7 +750,11 @@ A. No. Both only reset temporary download data and folder permissions. Installed
 Q. The error only happens on one drive. What does that tell me?
 A. The problem is with that library folder or drive. Run Repair Folder on it, check its free space, and scan it for errors. As a workaround, you can install the game to a different library drive from the install dialog.
 Q. Is it safe to keep Steam excluded from antivirus scans?
-A. Excluding only the Steam folder is a common fix, but it means files there are not scanned in real time. If you prefer, remove the exclusion after the update finishes and run a manual scan.""",
+A. Excluding only the Steam folder is a common fix, but it means files there are not scanned in real time. If you prefer, remove the exclusion after the update finishes and run a manual scan.
+Q. Does the fix change for one game, such as Dota 2 or Geometry Dash?
+A. No. The disk write error comes from Steam's downloader, not from the game, so the same four fixes apply to any game in your library.
+Q. Do these steps work on a Steam Deck?
+A. This guide covers Steam on Windows. The Steam Deck uses different menus, so follow Valve's Steam Deck support pages for that device.""",
  items=[("NVMe SSD 1TB for a fresh game library", s("nvme ssd 1tb"), "Give big games a fast drive with room to update"),
         ("External SSD 1TB", s("portable ssd 1tb"), "Back up your Steam library before moving drives"),
         ("Cat 6 Ethernet cable", s("cat 6 ethernet cable"), "Steadier downloads than Wi-Fi")]),

@@ -40,3 +40,19 @@
 - English only, amazon.com links with tag=kittenpaw23-20 (helper `s()` in posts_en.py). Never put Japanese chrome or amazon.co.jp links on /en/ pages.
 - Content: every menu path verified against the official support page, one short "why" per tip, numbered steps, model/version notes, and a "Frequently asked questions" section. Vary headings and angle between posts.
 - Build: `python3 gen.py && rm -rf docs && cp -r site docs && rm -rf site`, then commit and push to main.
+
+# Search and layout rules (2026-12-11 added)
+
+The page shell, CSS, tags in `<head>` and structured data now live in `theme.py`; search settings live in `seo.py`. `gen.py` is still the only command to run, and the build steps above are unchanged.
+
+- **Never change a published slug.** The URL is what Google has indexed.
+- **Search title (English):** add `seo_title="..."` to the EN_POSTS entry (or a line in `SEO_TITLES` in `seo.py`). 60 characters or less, main keyword or exact error text first, no site name. The H1 on the page stays the full `title`. If neither is set, the build shortens the title at the colon.
+- **Descriptions:** put the answer in the first sentence. The build cuts the meta description at a sentence end (about 158 characters in English, 120 in Japanese), so a long `desc` is fine but the first sentence must stand alone.
+- **FAQ:** keep the `## よくある質問` / `## Frequently asked questions` section with lines that start `Q. ` and `A. `. The build turns two or more pairs into FAQ structured data and styles them. Each answer on one line.
+- **English topics:** every English post is filed under a topic page at `/en/topics/<slug>/` from its `cat` (rules in `seo.py`, `hub_of`). A new `cat` that matches no rule lands in "More": add a keyword to `_RULES` when that happens.
+- **Japanese categories:** a new category needs an entry in `CATS` and `CSLUG` in `gen.py`, and a title and intro in `CAT_META` in `seo.py`.
+- **Related posts** are picked by topic and shared title words, so name the product or error code in the title.
+- **Header image (English):** the headline is the title before the colon (or the question mark); the rest goes underneath in small type. Keep the part before the colon under about 55 characters.
+- List pages use small thumbnails (`<slug>-s.webp`) that the build makes on its own.
+- Also built on every run: `/all/` and `/en/all/` (every post), `/feed.xml` and `/en/feed.xml`, `/en/about/`, `/en/privacy/`, `404.html`, and the sitemap.
+- The operator's real name still never appears on the site or in this repo.

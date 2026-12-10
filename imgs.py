@@ -166,6 +166,10 @@ def render(svg, out, quality=82):
     subprocess.run(["convert", png, "-quality", str(quality), out], check=True)
     os.remove(src); os.remove(png)
 
+def small(src, out, width=480):
+    """一覧ページ用の小さい画像（<slug>-s.webp）。大きい画像をそのまま一覧に並べると重いので。"""
+    subprocess.run(["convert", src, "-resize", f"{width}x", "-quality", "78", out], check=True)
+
 def build(posts, outdir):
     """outdir/img/ に <slug>.webp（アイキャッチ）、<slug>.jpg（SNS用）、<slug>-steps.webp（手順図）を作る。
     戻り値: {slug: {"hero": bool, "steps": [見出し, 手順数] or None}}"""
@@ -173,6 +177,7 @@ def build(posts, outdir):
     for p in posts:
         hs = hero_svg(p)
         render(hs, os.path.join(d, p["slug"] + ".webp")); render(hs, os.path.join(d, p["slug"] + ".jpg"), 85)
+        small(os.path.join(d, p["slug"] + ".webp"), os.path.join(d, p["slug"] + "-s.webp"))
         ss = steps_svg(p)
         if ss: render(ss, os.path.join(d, p["slug"] + "-steps.webp"))
         info[p["slug"]] = {"steps": pick(p) if ss else None}
