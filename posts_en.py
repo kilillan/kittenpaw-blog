@@ -5,6 +5,53 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="iphone-home-screen-tricks", cat="iPhone", date="2026-12-11",
+ title="iPhone Home Screen Tricks: Hide Pages, Resize Widgets, Tint Icons and Keep New Apps Out of the Way",
+ desc="Five Home Screen tricks most iPhone owners miss: remove an app without deleting it, hide whole pages, resize a widget, send new downloads to App Library only and tint every icon. Exact steps and FAQs.",
+ summary="Touch and hold an empty spot, tap the dots and tap the circle under a page to hide it. Touch and hold an app, then tap Remove App, then Remove from Home Screen to keep it in App Library. For new downloads, go to Settings, then Home Screen & App Library, then choose App Library Only.",
+ body="""## Your Home Screen is more flexible than it looks
+Most of us fill the Home Screen with apps and never tidy it again. A few touch-and-hold gestures and one Settings screen can make it calmer, faster to use and easier on the eyes. The steps below follow Apple's iPhone User Guide and Apple Support for iOS 27. Older versions can look a little different, and Apple notes that not every app offers every widget size.
+## Remove an app without deleting it
+Why it matters: removing an app from the Home Screen keeps it, and its data, on your iPhone. Deleting it does not.
+1. On the Home Screen, touch and hold the app
+2. Tap Remove App
+3. Tap Remove from Home Screen
+The app stays in App Library. To delete it for real, open App Library, tap the search field to open the list, touch and hold the app icon, tap Delete App, then tap Delete again to confirm.
+## Hide a whole page of apps
+Why it matters: a page you rarely open is clutter. Hiding it does not remove any app.
+1. Touch and hold an empty area on your Home Screen
+2. Tap the dots near the bottom of the screen
+3. Tap the circle under the page you want to hide
+4. Tap Done
+To bring the page back, repeat the same steps. Apps on a hidden page can still be found in App Library. You can also tap and hold a page in this view to reorder it.
+## Change the size of a widget
+Why it matters: a bigger widget shows more at a glance, a smaller one frees up room for icons.
+1. Touch and hold the widget
+2. Choose a widget size
+Not all apps offer every size, so you may see fewer choices for some widgets. To turn a widget back into an app icon, touch and hold it and tap the App Icon button.
+## Send new downloads to App Library only
+Why it matters: every new app you install no longer lands on your Home Screen.
+1. Open Settings
+2. Tap Home Screen & App Library
+3. Choose App Library Only (the other choice is Add to Home Screen)
+On the same screen you can choose whether notification badges show on apps in App Library.
+## Paint every icon one color
+Why it matters: a tinted Home Screen looks tidy and matches your wallpaper.
+1. Touch and hold an empty area of the Home Screen until the icons jiggle
+2. Tap Edit, then tap Customize
+3. Tap Tinted, then use the sliders to pick a color and saturation
+In the same Customize menu you can tap Dark, or tap the Large App Icon button for bigger icons. In large size the app names disappear. Tap Done when you are happy.
+## Frequently asked questions
+Q. Will I lose my app if I tap Remove from Home Screen?
+A. No. Apple says the app stays in App Library. Only Delete App removes it from the iPhone.
+Q. How do I get a hidden Home Screen page back?
+A. Touch and hold an empty area, tap the dots near the bottom, then tap the circle under the hidden page and tap Done.
+Q. Why does my widget only offer some sizes?
+A. Apple notes that not all apps offer every widget size. The sizes you see depend on the app that made the widget.""",
+ items=[("Adjustable phone stand", s("adjustable phone stand desk"), "Prop the iPhone up while you rearrange your Home Screen"),
+        ("MagSafe charging stand", s("magsafe charging stand iphone"), "A tidy nightstand spot for your freshly organized phone"),
+        ("Matte iPhone screen protector", s("matte iphone screen protector"), "Cuts glare so your new Home Screen colors read well")]),
+
 dict(slug="iphone-control-center-tricks", cat="iPhone", date="2026-12-11", yt="H7y7N84V3sE",
  title="iPhone Control Center Tricks: Dimmable Flashlight, Screen Recording With Sound, Resizable Controls and More",
  desc="Five Control Center tricks most iPhone owners miss: dim the flashlight, record the screen with the microphone on, resize controls, add your own section and open Camera shortcuts. Exact steps and FAQs.",
