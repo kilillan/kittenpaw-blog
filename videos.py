@@ -30,6 +30,7 @@ PENDING = {
     "line-notification-not-coming": "-3992710946157081421",
     "iphone-storage-full": "-3842582552845595142",
     "iphone-update-cannot-verify": "-7784180957261379583",
+    "mhwilds-switch2-storage": "-7711928928202110479",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
@@ -40,4 +41,5 @@ PENDING_EN = {
     "chrome-aw-snap-status-access-violation": "-5307489214758305140",
     "roblox-error-code-279": "-1735769572545902762",
     "iphone-hotspot-not-working": "5907523090124721641",
+    "r6-siege-error-49666": "-5346822833176099002",
 }
