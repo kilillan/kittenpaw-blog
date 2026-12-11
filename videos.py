@@ -21,22 +21,20 @@ VIDEOS = {
     "ps5-controller-not-connecting": "MR0gM9QIu8w",
     "iphone-charge-not-working": "bPGWzsPRixg",
     "win11-wifi-not-connecting": "QUOZhcdSCGE",
+    "iphone-update-cannot-verify": "_VSKBhCRu34",
+    "switch-tv-not-showing": "ogjRY5key1k",
 }
 
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
 PENDING = {
     "gta6-ssd-osusume": "-6346835893294772768",
-    "switch-tv-not-showing": "-6026738311611137352",
     "line-notification-not-coming": "-3992710946157081421",
     "iphone-storage-full": "-3842582552845595142",
-    "iphone-update-cannot-verify": "-7784180957261379583",
     "mhwilds-switch2-storage": "-7711928928202110479",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
 PENDING_EN = {
-    "directx-12-not-supported": "-7884022160045620121",
-    "face-id-not-working": "-4616656447886638614",
     "valorant-van-1067": "-5443252933643058592",
     "chrome-aw-snap-status-access-violation": "-5307489214758305140",
     "roblox-error-code-279": "-1735769572545902762",

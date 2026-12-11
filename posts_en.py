@@ -1165,7 +1165,7 @@ A. Make sure no other gamepad software is running, and in Steam check Settings �
         ("Rechargeable AA batteries", s("rechargeable aa batteries"), "Stop low-power disconnects"),
         ("Xbox Wireless Adapter for Windows", s("xbox wireless adapter for windows"), "For several controllers or older models")]),
 
-dict(slug="directx-12-not-supported", long=True, cat="Windows", date="2026-12-06",
+dict(slug="directx-12-not-supported", long=True, yt="weiOheHKBlI", cat="Windows", date="2026-12-06",
  title="\"DirectX 12 Is Not Supported on Your System\": How to Fix It on Windows 11 and 10",
  desc="A game refuses to start with \"DirectX 12 is not supported on your system\"? Update the graphics driver from NVIDIA, AMD or Intel, force the game onto your dedicated GPU, install all Windows updates, then check Feature Levels in dxdiag.",
  summary="Quick fix for \"DirectX 12 is not supported on your system\": install the latest graphics driver from NVIDIA, AMD or Intel and restart. On laptops, set the game to High performance in Settings › System › Display › Graphics so it runs on the dedicated GPU. Then install all Windows updates. If dxdiag shows no Feature Level of 12_0 or higher, the graphics card itself is too old for DirectX 12.",
@@ -1211,7 +1211,7 @@ A. Some newer games need extra features such as DirectX 12 Ultimate or a minimum
         ("Laptop cooling pad", s("laptop cooling pad gaming"), "Keeps the dedicated GPU from throttling"),
         ("DisplayPort cable", s("displayport cable 1.4"), "Plug the monitor into the graphics card, not the motherboard")]),
 
-dict(slug="face-id-not-working", long=True, cat="iPhone", date="2026-12-06",
+dict(slug="face-id-not-working", long=True, yt="TtUTzRoK4mo", cat="iPhone", date="2026-12-06",
  title="Face ID Not Working on iPhone? 4 Fixes Before You Book a Repair",
  desc="Face ID won't unlock your iPhone or says it is not available? Update iOS, check the switches in Settings › Face ID & Passcode, clear and clean the TrueDepth camera, then reset Face ID and set it up again.",
  summary="Quick fix: install any iOS update in Settings › General › Software Update. Then open Settings › Face ID & Passcode and make sure iPhone Unlock (and Face ID with a Mask, if you need it) is on. Remove anything covering the top of the screen and wipe the camera. If it still fails, choose Reset Face ID and set it up again.",
