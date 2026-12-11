@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="iphone-home-screen-tricks", cat="iPhone", date="2026-12-11",
+dict(slug="iphone-home-screen-tricks", cat="iPhone", date="2026-12-11", yt="UcfWc0bF6MI",
  title="iPhone Home Screen Tricks: Hide Pages, Resize Widgets, Tint Icons and Keep New Apps Out of the Way",
  desc="Five Home Screen tricks most iPhone owners miss: remove an app without deleting it, hide whole pages, resize a widget, send new downloads to App Library only and tint every icon. Exact steps and FAQs.",
  summary="Touch and hold an empty spot, tap the dots and tap the circle under a page to hide it. Touch and hold an app, then tap Remove App, then Remove from Home Screen to keep it in App Library. For new downloads, go to Settings, then Home Screen & App Library, then choose App Library Only.",
