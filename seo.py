@@ -48,7 +48,7 @@ _RULES = [
     ("iphone", ("iphone", "ios", "ipad")),
     ("apple-gear", ("airpods", "apple watch", "mac", "homepod", "apple tv")),
     ("android", ("android", "pixel", "samsung", "galaxy")),
-    ("pc-gaming", ("steam", "battlefield", "valorant", "roblox", "xbox", "playstation", "ps5", "fortnite", "minecraft", "epic games", "nvidia", "game", "gta", "call of duty", "apex", "league of legends", "switch")),
+    ("pc-gaming", ("steam", "battlefield", "valorant", "roblox", "xbox", "playstation", "ps5", "fortnite", "minecraft", "epic games", "nvidia", "game", "gta", "call of duty", "apex", "league of legends", "switch", "rainbow six")),
     ("windows-pc", ("windows", "chrome", "discord", "edge", "office", "outlook", "zoom", "teams", "pc", "wi-fi", "printer")),
 ]
 def hub_of(cat):

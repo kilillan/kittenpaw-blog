@@ -5,6 +5,57 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="r6-siege-error-49666", long=True, cat="Rainbow Six Siege", date="2026-12-14",
+ seo_title="Rainbow Six Siege Error 49666 (QB Anti-Cheat): How to Fix",
+ title="Rainbow Six Siege Error 49666: How to Fix the QB Anti-Cheat Launch Error on PC",
+ desc="Rainbow Six Siege Error 49666 (QB Anti-Cheat) is usually cleared by deleting the RainbowSix.exe copy inside the game's multiexe folder. If that fails, rename the r6s folder in %localappdata%\\Ubisoft, verify the game files, and run Ubisoft Support's basic checks.",
+ summary="Quick fix for Rainbow Six Siege Error 49666: close Siege, Ubisoft Connect and Steam, open the game's install folder, go into the multiexe folder and delete the RainbowSix.exe inside it (only that copy), then launch again. If the error stays, rename %localappdata%\\Ubisoft\\r6s to r6s_old, verify the game files, and make sure Steam, Ubisoft Connect and Siege sit on the same drive. Ubisoft has not released a permanent patch yet, so the error can return after you switch Ubisoft accounts.",
+ body="""## The message and when it shows up
+The full text on screen is a QB ANTI-CHEAT box that reads \"Error 49666: Something went wrong when trying to move the current executable before staging\". Siege closes before you reach the menu.
+QB is Ubisoft's own anti-cheat layer that runs next to BattlEye when Siege starts on PC. A wave of these errors began in mid November 2026, and most reports share one detail: the PC was used with more than one Ubisoft account. As of this writing Ubisoft has not published a permanent fix, so everything below is a workaround. The first one is the fix most players report as working.
+## Why deleting one file helps
+Siege keeps a second copy of its executable in a folder called multiexe inside the install folder. Player testing suggests that copy is tied to the account that played last. When a different account starts the game, Siege tries to move a new copy in, the old one is still sitting there, and the move fails. That failed move is exactly what the error text describes. Removing the leftover copy lets the game stage a fresh one.
+This explanation comes from player testing, not from Ubisoft, but it matches how the fix behaves.
+## Workaround 1: Delete the exe inside multiexe
+1. Close Rainbow Six Siege, Ubisoft Connect and Steam. Check the system tray near the clock and exit them there too
+2. Open the install folder. On Steam: Library › right-click Tom Clancy's Rainbow Six Siege › Properties › Installed Files › Browse
+3. On Ubisoft Connect the default location is C:\\Program Files (x86)\\Ubisoft\\Ubisoft Game Launcher\\games\\Tom Clancy's Rainbow Six Siege
+4. Open the folder named multiexe
+5. Delete the RainbowSix.exe file inside it
+6. Start Ubisoft Connect, then launch Siege
+Only delete the copy inside multiexe. Leave the main RainbowSix.exe in the install folder alone. If you remove the wrong file, Workaround 3 puts it back.
+## Workaround 2: Rename the r6s folder in AppData
+Siege stores its launch status file in your local AppData folder. Renaming the folder makes the game build a clean one.
+1. Close Siege, Ubisoft Connect and Steam
+2. Press Win + R, type %localappdata% and press Enter
+3. Open the Ubisoft folder
+4. Rename the folder r6s to r6s_old
+5. Launch Siege
+If the game starts normally, you can delete r6s_old later. If nothing changes, you can rename it back.
+## Workaround 3: Verify the game files
+Verifying rarely clears Error 49666 by itself, but it repairs anything that was removed or damaged along the way.
+- Steam: Library › right-click Siege › Properties › Installed Files › Verify integrity of game files
+- Ubisoft Connect: open Siege's game page › Properties › Verify files
+After it finishes, repeat Workaround 1 before you launch, because the stale copy in multiexe is not touched by verification.
+## Workaround 4: The checks Ubisoft Support asks for
+When players reported this code to Ubisoft Support, staff suggested these general checks:
+- Install Steam, Ubisoft Connect and Siege on the same drive, ideally the Windows drive
+- Turn off third-party antivirus briefly to test, then turn it back on
+- Try a clean boot so that background tools are not loaded
+- Run System File Checker: open Command Prompt as administrator and run sfc /scannow
+No player has reported these as a fix on their own, but Support will ask whether you tried them when you open a ticket.
+## If you share a PC or use two accounts
+The error tends to come back each time a different Ubisoft account launches Siege on the same Windows install. Until Ubisoft patches it, the practical routine is to repeat Workaround 1 after every account switch. Some players pair it with a change to the DataCenterHint line in GameSettings.ini, but reports say that only helped together with the multiexe step, and it can raise your ping, so it is not included here.
+## Frequently asked questions
+Q. Is Error 49666 a ban?
+A. No. It is a launch failure in the anti-cheat's staging step. A ban shows a different message and does not go away when you delete a file.
+Q. Will reinstalling Siege or BattlEye fix it?
+A. Players who tried both say it did not help, because the problem file is recreated by the launch process. Clearing the copy inside multiexe is faster and has the better track record.
+Q. Is it safe to delete RainbowSix.exe in multiexe?
+A. Yes, as long as it is the copy inside the multiexe folder. The game stages a new one on the next launch, and Verify files restores anything deleted by mistake.""",
+ items=[("1TB NVMe SSD", s("1tb nvme ssd m.2"), "Room to keep Steam, Ubisoft Connect and Siege on one fast drive"),
+        ("2.5 inch SATA SSD 1TB", s("2.5 inch sata ssd 1tb"), "Same-drive setup for PCs without an M.2 slot")]),
+
 dict(slug="iphone-home-screen-tricks", cat="iPhone", date="2026-12-11", yt="UcfWc0bF6MI",
  title="iPhone Home Screen Tricks: Hide Pages, Resize Widgets, Tint Icons and Keep New Apps Out of the Way",
  desc="Five Home Screen tricks most iPhone owners miss: remove an app without deleting it, hide whole pages, resize a widget, send new downloads to App Library only and tint every icon. Exact steps and FAQs.",

@@ -27,6 +27,7 @@ LABELS = {
     "line-notification-not-coming": ("通知が来ない", "LINEで確認する4つの設定"),
     "iphone-storage-full": ("ストレージ", "データを消さずに空きを作る"),
     "iphone-update-cannot-verify": ("検証できません", "iOSアップデートが進まない時"),
+    "mhwilds-switch2-storage": ("40GB以上", "ワイルズが入らない時の空け方"),
     "ps5-nw-102261-2": ("NW-102261-2", "サーバーに接続できない時の直し方"),
     "win11-update-error-0x800f0993": ("0x800f0993", "Windows 11 更新エラー"),
     "gta6-update-01-002-002": ("01.002.002", "アップデートの修正内容"),
