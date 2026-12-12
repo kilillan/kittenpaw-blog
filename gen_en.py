@@ -146,6 +146,7 @@ def build(OUT, BASE, PREFIX, write, imgs, AUTHOR, JA_SLUGS, ORG):
 <h2>Who writes it</h2><div class="author" style="margin-top:0">{avatar(64)}<div><b>{AUTHOR}</b><p>{e(BIO)}</p></div></div>
 <h2>How the guides are made</h2><p>Guides are written from the makers' official support information, and every menu path is checked against the official support page before publishing. Software changes, so a menu can move after a guide goes up. If something looks different on your device, check the official support page for your model.</p>
 <h2>Affiliate links</h2><p>{e(DISC)} Product links appear after the guide, never before the answer.</p>
+<h2>Our other project</h2><p>We also run <a href="https://englishjobsjapan.com/">English Jobs Japan</a>, a free board of non-teaching jobs in Japan you can do in English, with the Japanese level each job needs.</p>
 <h2>Contact</h2><p>For questions or corrections, leave a comment on the <a href="{YT}" rel="noopener">YouTube channel</a>.</p></article>"""
     write("/en/about/", page(brand("About"), "Who runs Kitten Paw Tutorials and how the guides are written and checked.", about, "/en/about/", narrow=True,
                              extra=ld({"@context": "https://schema.org", "@type": "AboutPage", "url": BASE + "/en/about/", "inLanguage": "en", "mainEntity": ORG}),

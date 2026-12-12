@@ -135,7 +135,8 @@ write("/all/", page(f"すべての記事 | {SITE}", f"{SITE}の全記事の一�
 
 about = f"""<article><h1>このサイトについて</h1><p>Kitten Paw Tutorialsは、ゲーム機・PC・ガジェットのエラーや使い方を、わかりやすく解説するサイトです。YouTubeチャンネル「Kitten Paw Tutorials」と連動して、動画の内容を記事でも確認できるようにしています。</p>
 <h2>運営者</h2><div class="author" style="margin-top:0">{avatar(64)}<div><b>{AUTHOR}</b><p>{e(AUTHOR_BIO)}</p></div></div>
-<h2>記事の作り方</h2><p>記事の内容は、各メーカーの公式サポート情報などをもとに作成していますが、最新の状況と異なる場合があります。お使いの機器の公式サポートもあわせてご確認ください。</p><p>{e(AMZNOTE)}</p></article>"""
+<h2>記事の作り方</h2><p>記事の内容は、各メーカーの公式サポート情報などをもとに作成していますが、最新の状況と異なる場合があります。お使いの機器の公式サポートもあわせてご確認ください。</p><p>{e(AMZNOTE)}</p>
+<h2>姉妹サイト</h2><p><a href="https://englishjobsjapan.com/">English Jobs Japan</a>：日本で英語を使って働ける求人（英語講師以外）を集めた無料の求人サイトです。求人ごとに必要な日本語レベルがわかります。</p></article>"""
 write("/about/", page(f"このサイトについて | {SITE}", "Kitten Paw Tutorialsの運営者と、記事の作り方について。", about, "/about/", narrow=True,
                       extra=ld({"@context": "https://schema.org", "@type": "AboutPage", "url": BASE + "/about/", "inLanguage": "ja", "mainEntity": ORG}),
                       alts=[("ja", BASE + "/about/"), ("en", BASE + "/en/about/")]))
