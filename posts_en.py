@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="iphone-camera-tricks", cat="iPhone", date="2026-12-12",
+dict(slug="iphone-camera-tricks", cat="iPhone", date="2026-12-12", yt="TseBKIP8gkU",
  seo_title="5 iPhone Camera Tricks: AE/AF Lock, Hidden Controls and More",
  title="iPhone Camera Tricks: Open It in One Swipe, Lock Focus, Fix Dark Photos and Film Without Switching Modes",
  desc="Five iPhone camera tricks that live inside the Camera app itself: swipe left on the Lock Screen to open it, swipe up for the hidden controls, touch and hold for AE/AF Lock, drag beside the focus box to brighten a shot, and hold the Shutter to record video. Steps and FAQs.",
