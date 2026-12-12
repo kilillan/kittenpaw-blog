@@ -1312,7 +1312,7 @@ A. Yes. It uses infrared light, so it works in low light. Bright direct sunlight
         ("Microfiber cleaning cloths", s("microfiber cleaning cloth screen"), "Clean the camera area without scratches"),
         ("Slim iPhone case", s("slim iphone case"), "Keeps the top edge clear")]),
 
-dict(slug="valorant-van-1067", long=True, cat="VALORANT", date="2026-12-06",
+dict(slug="valorant-van-1067", long=True, yt="KUP4wEJrHG8", cat="VALORANT", date="2026-12-06",
  title="VALORANT VAN 1067 on Windows 11: Turn On TPM 2.0 and Secure Boot (and 3 More Fixes)",
  desc="VALORANT says VAN 1067, \"This build of Vanguard requires TPM version 2.0 and secure boot to be enabled\"? Restart the PC, enable Secure Boot and TPM 2.0 in the BIOS, set the vgc service to Automatic, then reinstall Riot Vanguard.",
  summary="Quick fix for VAN 1067: restart the PC (Restart, not Shut down) so Riot Vanguard loads at boot. On Windows 11, VAN 1067 means Vanguard needs TPM 2.0 and Secure Boot: check them with msinfo32 and tpm.msc, and switch on whichever is off in your BIOS/UEFI. If it persists, set the vgc service to Automatic in services.msc and reinstall Riot Vanguard.",
@@ -1363,7 +1363,7 @@ A. The TPM 2.0 and Secure Boot requirement behind VAN 1067 applies to Windows 11
         ("Large mouse pad", s("large gaming mouse pad"), "Room for low-sensitivity aim"),
         ("Wired gaming headset with mic", s("wired gaming headset with mic"), "Hear footsteps clearly")]),
 
-dict(slug="chrome-aw-snap-status-access-violation", long=True, cat="Chrome", date="2026-12-06",
+dict(slug="chrome-aw-snap-status-access-violation", long=True, yt="DXI7C8qp4rs", cat="Chrome", date="2026-12-06",
  title="Chrome \"Aw, Snap!\" and STATUS_ACCESS_VIOLATION: 4 Fixes That Stop the Crashes",
  desc="Chrome pages crash with \"Aw, Snap! Something went wrong\" or error code STATUS_ACCESS_VIOLATION? Reload and close tabs, test in Incognito to find a bad extension, update Chrome, clear the cache, then try a new profile.",
  summary="Quick fix for Aw, Snap! and STATUS_ACCESS_VIOLATION: reload the page, close tabs you don't need and fully quit and reopen Chrome. If it keeps happening, open the page in an Incognito window: if it works there, turn off extensions one by one in Menu › Extensions › Manage Extensions. Then update Chrome in Menu › Help › About Google Chrome, clear cached images and files (Ctrl + Shift + Delete), and try a new Chrome profile.",
@@ -1499,7 +1499,7 @@ A. It removes saved Wi-Fi networks, Bluetooth pairings and VPN settings, not per
         ("Portable charger 10000mAh", s("portable charger 10000mah"), "Hotspot drains the battery fast"),
         ("Car phone mount", s("car phone mount"), "Keep the iPhone visible while it shares data")]),
 
-dict(slug="gta5-social-club-error-code-0", long=True, cat="GTA V", date="2026-12-12",
+dict(slug="gta5-social-club-error-code-0", long=True, yt="ym0swxcatlI", cat="GTA V", date="2026-12-12",
  title="GTA 5 \"Social Club Failed to Initialize. Error Code: 0\": 4 Fixes on PC",
  seo_title="GTA 5 Social Club Failed to Initialize Error Code 0: 4 Fixes",
  desc="GTA 5 on PC stops with \"Social Club failed to initialize. Error code: 0\"? Reinstall the Rockstar Games Launcher and Social Club, verify the game files, rename the Social Club folder in Documents, then run the launcher as administrator. Plus what the \"set your date to 2017\" trick really is.",
