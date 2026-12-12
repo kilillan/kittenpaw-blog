@@ -31,6 +31,7 @@ PENDING = {
     "line-notification-not-coming": "-3992710946157081421",
     "iphone-storage-full": "-3842582552845595142",
     "mhwilds-switch2-storage": "-7711928928202110479",
+    "windows11-bluetooth-call-kb5135566": "-5405107321425672515",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
@@ -40,4 +41,5 @@ PENDING_EN = {
     "roblox-error-code-279": "-1735769572545902762",
     "iphone-hotspot-not-working": "5907523090124721641",
     "r6-siege-error-49666": "-5346822833176099002",
+    "gta5-social-club-error-code-0": "7056659982271465911",
 }
