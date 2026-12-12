@@ -5,6 +5,60 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="iphone-camera-tricks", cat="iPhone", date="2026-12-12",
+ seo_title="5 iPhone Camera Tricks: AE/AF Lock, Hidden Controls and More",
+ title="iPhone Camera Tricks: Open It in One Swipe, Lock Focus, Fix Dark Photos and Film Without Switching Modes",
+ desc="Five iPhone camera tricks that live inside the Camera app itself: swipe left on the Lock Screen to open it, swipe up for the hidden controls, touch and hold for AE/AF Lock, drag beside the focus box to brighten a shot, and hold the Shutter to record video. Steps and FAQs.",
+ summary="To film without leaving Photo mode, touch and hold the Shutter button, then slide it onto the lock to keep recording hands free. To keep focus and brightness fixed, touch and hold your subject until you see AE/AF Lock. To open Camera fast, swipe left on the Lock Screen.",
+ body="""## Five gestures, no Settings needed
+The Camera app hides most of its best tools behind gestures: a swipe, a long press, a drag. None of the five below needs a trip to Settings, and each takes about a second once you know it. The steps follow Apple's iPhone User Guide for iOS 27 (the pages on taking photos, recording video and using the camera tools). Buttons can look a little different on older iOS versions.
+## Trick 5: open Camera with one swipe
+Why it matters: the moment is usually gone by the time you unlock, find the app and tap it.
+1. Wake your iPhone so you see the Lock Screen
+2. Swipe left
+Camera opens straight away, without unlocking first. On models with the Camera Control, you can also click it to open Camera.
+## Trick 4: pull out the hidden controls
+Why it matters: flash, exposure and the timer are not on the main camera screen, so many people never find them.
+1. Open Camera
+2. Swipe up from the camera modes at the bottom of the screen (or tap the Camera Controls button)
+3. Tap a control, such as Flash, Exposure or Timer
+4. For a group shot, tap Timer, choose 3, 5 or 10 seconds, then tap the Shutter button
+Tap the screen to close the controls. Flash switches between Auto, On and Off. Some controls only appear on certain models.
+## Trick 3: lock focus and exposure with AE/AF Lock
+Why it matters: the camera normally refocuses and changes brightness every time something moves. Locking it keeps your subject sharp while you reframe.
+1. Open Camera and point it at your subject
+2. Touch and hold the subject on the screen
+3. Let go when you see AE/AF Lock
+Focus and exposure now stay where you set them. Tap anywhere on the screen to unlock.
+## Trick 2: brighten or darken before you shoot
+Why it matters: fixing brightness before you take the photo looks better than rescuing it in editing afterwards.
+1. Tap the screen where you want the camera to focus
+2. Next to the focus area, drag up to make the shot brighter or down to make it darker
+For finer control, open the hidden controls from Trick 4, tap Exposure and drag the slider. Apple notes this exposure setting stays until the next time you open Camera. To keep it between sessions, go to Settings, then Camera, then Preserve Settings, and turn on Exposure Adjustment.
+## Trick 1: record video without leaving Photo mode
+Why it matters: switching to Video mode costs a couple of seconds, which is often the whole moment.
+1. In Photo mode, touch and hold the Shutter button. Recording starts
+2. To keep recording without holding, slide the Shutter button onto the lock, then let go
+3. While recording, tap the Shutter button to grab a still photo
+4. Stop the recording when you are done
+You can also press and hold the volume up or volume down button to start a video in Photo mode.
+## Quick reference
+- Open Camera fast: swipe left on the Lock Screen
+- Hidden controls: swipe up from the camera modes
+- AE/AF Lock: touch and hold the subject, tap to unlock
+- Brightness: tap to focus, then drag up or down next to the focus area
+- Instant video: touch and hold the Shutter button, slide onto the lock
+## Frequently asked questions
+Q. How do I turn off AE/AF Lock on iPhone?
+A. Tap anywhere on the camera screen. The lock is released and the camera goes back to adjusting focus and exposure on its own.
+Q. Why does my exposure adjustment reset?
+A. By default it only lasts until the next time you open Camera. Turn on Settings, then Camera, then Preserve Settings, then Exposure Adjustment to keep it.
+Q. Where is the timer in the iPhone Camera app?
+A. Swipe up from the camera modes, or tap the Camera Controls button, then tap Timer and choose 3, 5 or 10 seconds.""",
+ items=[("Phone tripod with Bluetooth remote", s("phone tripod bluetooth remote"), "Pairs well with the timer and AE/AF Lock for sharp, steady shots"),
+        ("Phone gimbal stabilizer", s("phone gimbal stabilizer iphone"), "Smooths out hand-held video when you film on the go"),
+        ("Microfiber lens cleaning cloths", s("microfiber lens cleaning cloth phone camera"), "A clean lens fixes more hazy photos than any setting")]),
+
 dict(slug="r6-siege-error-49666", long=True, cat="Rainbow Six Siege", date="2026-12-14",
  seo_title="Rainbow Six Siege Error 49666 (QB Anti-Cheat): How to Fix",
  title="Rainbow Six Siege Error 49666: How to Fix the QB Anti-Cheat Launch Error on PC",
