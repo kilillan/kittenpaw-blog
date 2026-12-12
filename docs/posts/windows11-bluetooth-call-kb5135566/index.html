@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>【Windows11】KB5135566の更新後にBluetooth通話ができない時の直し方｜修正版KB5143899の入れ方</title><meta name="description" content="Windows 11で2026年12月の更新（KB5135566）を入れたあと、Bluetoothのハンズフリー通話やスマートフォン連携の通話ができない時は、修正版のKB5143899をWindows Updateで入れると直ります。"><link rel="canonical" href="https://kittenpawtutorials.com/posts/windows11-bluetooth-call-kb5135566/"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta property="og:site_name" content="Kitten Paw Tutorials"><meta property="og:locale" content="ja_JP"><meta property="og:title" content="【Windows11】KB5135566の更新後にBluetooth通話ができない時の直し方｜修正版KB5143899の入れ方"><meta property="og:description" content="Windows 11で2026年12月の更新（KB5135566）を入れたあと、Bluetoothのハンズフリー通話やスマートフォン連携の通話ができない時は、修正版のKB5143899をWindows Updateで入れると直ります。"><meta property="og:type" content="article"><meta property="og:url" content="https://kittenpawtutorials.com/posts/windows11-bluetooth-call-kb5135566/"><meta property="og:image" content="https://kittenpawtutorials.com/img/windows11-bluetooth-call-kb5135566.jpg"><meta property="article:published_time" content="2026-12-12T00:00:00+09:00"><meta property="article:modified_time" content="2026-12-12T00:00:00+09:00"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://kittenpawtutorials.com/img/windows11-bluetooth-call-kb5135566.jpg">
+<meta name="theme-color" content="#181716"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="application/atom+xml" title="Kitten Paw Tutorials" href="/feed.xml"><link rel="stylesheet" href="/style.css?v=698d96d9"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "【Windows11】KB5135566の更新後にBluetooth通話ができない時の直し方｜修正版KB5143899の入れ方", "image": ["https://kittenpawtutorials.com/img/windows11-bluetooth-call-kb5135566.jpg"], "datePublished": "2026-12-12T00:00:00+09:00", "dateModified": "2026-12-12T00:00:00+09:00", "description": "Windows 11で2026年12月の更新（KB5135566）を入れたあと、Bluetoothのハンズフリー通話やスマートフォン連携の通話ができない時は、修正版のKB5143899をWindows Updateで入れると直ります。入れ方、ビルド番号での確認、更新が出てこない時の対処を解説。", "inLanguage": "ja", "mainEntityOfPage": "https://kittenpawtutorials.com/posts/windows11-bluetooth-call-kb5135566/", "articleSection": "Windows", "author": {"@type": "Person", "name": "Kitten Paw", "url": "https://kittenpawtutorials.com/about/", "description": "Kitten Paw Tutorials 運営。東京在住16年以上、日本語と英語のバイリンガル（JLPT N1）。ゲーム機・PC・ガジェットのトラブルを、日本語と英語の両方の情報で調べて、わかりやすく解説しています。"}, "publisher": {"@type": "Organization", "name": "Kitten Paw Tutorials", "url": "https://kittenpawtutorials.com/", "logo": {"@type": "ImageObject", "url": "https://kittenpawtutorials.com/apple-touch-icon.png", "width": 180, "height": 180}, "sameAs": ["https://www.youtube.com/channel/UCmqBViCbHVO3VVQsvNC_8jw"]}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://kittenpawtutorials.com/"}, {"@type": "ListItem", "position": 2, "name": "Windows", "item": "https://kittenpawtutorials.com/category/windows/"}, {"@type": "ListItem", "position": 3, "name": "【Windows11】KB5135566の更新後にBluetooth通話ができない時の直し方｜修正版KB5143899の入れ方", "item": "https://kittenpawtutorials.com/posts/windows11-bluetooth-call-kb5135566/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Bluetoothイヤホンの音が出ません。この不具合ですか？", "acceptedAnswer": {"@type": "Answer", "text": "ちがう可能性が高いです。マイクロソフトの説明では、Bluetoothスピーカーやヘッドホンは影響を受けません。設定 › システム › サウンド で、出力先が正しいか確認してください。"}}, {"@type": "Question", "name": "Windows 10 でも起きますか？", "acceptedAnswer": {"@type": "Answer", "text": "この記事の内容は Windows 11（24H2・25H2・26H2）向けです。マイクロソフトが案内している対象も Windows 11 です。"}}, {"@type": "Question", "name": "KB5143899 を入れると、ほかの不具合も直りますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。同じ12月の更新で報告されている「Autodesk Desktop Connector で同期したファイルが読めなくなる」問題は、KB5143899 でも未解決のままで、マイクロソフトが調査中です。"}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FDHPT87BGP"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FDHPT87BGP');</script></head><body>
+<header class="top"><div class="in" style="padding:0"><div class="bar"><a class="logo" href="/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#181716"/><path d="M14 22 L18 8 L28 18 Z M50 22 L46 8 L36 18 Z" fill="#fff"/><ellipse cx="32" cy="36" rx="20" ry="17" fill="#fff"/><circle cx="25" cy="34" r="2.6" fill="#181716"/><circle cx="39" cy="34" r="2.6" fill="#181716"/><path d="M29 41 Q32 44 35 41" stroke="#181716" stroke-width="1.8" fill="none"/><path d="M30.5 38 h3 l-1.5 1.6z" fill="#b88a48"/></svg><span>Kitten Paw <b>Tutorials</b></span></a><a class="lang" href="/en/" lang="en" hreflang="en">English</a></div><nav class="rail" aria-label="カテゴリ"><a href="/">新着</a><a href="/category/gta6/">GTA6</a><a href="/category/ps5/">PS5</a><a href="/category/switch/">Switch</a><a href="/category/iphone/">iPhone</a><a href="/category/line/">LINE</a><a href="/category/rayban-meta/">Ray-Ban Meta</a><a href="/category/windows/" aria-current="page">Windows</a></nav></div></header>
+<main class="narrow"><article><p class="crumb"><a href="/">ホーム</a> › <a href="/category/windows/">Windows</a></p>
+<a class="cat" href="/category/windows/">Windows</a><h1>【Windows11】KB5135566の更新後にBluetooth通話ができない時の直し方｜修正版KB5143899の入れ方</h1>
+<div class="byline"><svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#181716"/><path d="M14 22 L18 8 L28 18 Z M50 22 L46 8 L36 18 Z" fill="#fff"/><ellipse cx="32" cy="36" rx="20" ry="17" fill="#fff"/><circle cx="25" cy="34" r="2.6" fill="#181716"/><circle cx="39" cy="34" r="2.6" fill="#181716"/><path d="M29 41 Q32 44 35 41" stroke="#181716" stroke-width="1.8" fill="none"/><path d="M30.5 38 h3 l-1.5 1.6z" fill="#b88a48"/></svg><span>書いた人：<a href="/about/">Kitten Paw</a> ・ 公開：<time datetime="2026-12-12">2026-12-12</time></span></div>
+<img class="hero" src="/img/windows11-bluetooth-call-kb5135566.webp" alt="【Windows11】KB5135566の更新後にBluetooth通話ができない時の直し方｜修正版KB5143899の入れ方" width="1200" height="630" fetchpriority="high">
+<p class="disc">※本記事には広告（アフィリエイトリンク）が含まれます</p><div class="summary"><b>まずはここから：</b>KB5135566を入れたあとにBluetoothで通話できなくなったら、設定 › Windows Update › 更新プログラムのチェック で修正版のKB5143899を入れて再起動します。Win + R で winver を開き、OSビルドの末尾が .10253 以上なら修正済みです。更新が出てこない時は「更新の再開」を押してから、もう一度チェックしてください。</div>
+
+<nav class="toc" aria-label="この記事の内容"><b>この記事の内容</b><ol><li><a href="#s1">どんな症状か</a></li><li><a href="#s2">手順1：Windows Updateで修正版（KB5143899）を入れる</a></li><li><a href="#s3">手順2：ビルド番号で、入ったか確認する</a></li><li><a href="#s4">手順3：修正版が出てこない時</a></li><li><a href="#s5">手順4：通話できるか確認する</a></li><li><a href="#s6">やらないほうがいいこと</a></li><li><a href="#s7">よくある質問</a></li></ol></nav>
+
+<p>2026年12月8日（米国時間）に配信されたWindows 11の更新プログラム KB5135566 を入れたあと、「スマホはBluetoothでつながっているのに、パソコンから電話をかけられない・受けられない」という不具合が出ています。マイクロソフトはこの問題を認めていて、12月11日に修正版の KB5143899 を公開しました。つまり、やることは「修正版を入れる」だけです。</p>
+<h2 id="s1">どんな症状か</h2>
+<p>この不具合は、Bluetoothの「ハンズフリー通話」という機能だけに起きます。</p>
+<ul>
+<li>スマホとのペアリングや接続はできる</li>
+<li>「スマートフォン連携」アプリの通話タブで「モバイルデバイスに接続できませんでした」と出る、またはダイヤルパッドが使えない</li>
+<li>メッセージや通知は、ふつうに使える</li>
+<li>Bluetoothスピーカーやヘッドホンで音楽を聞く分には、影響がない</li>
+</ul>
+<p>対象は、Windows 11 のバージョン 24H2、25H2、26H2 です。</p>
+<h2 id="s2">手順1：Windows Updateで修正版（KB5143899）を入れる</h2>
+<figure><img src="/img/windows11-bluetooth-call-kb5135566-steps.webp" alt="図解：手順1：Windows Updateで修正版（KB5143899）を入れる：スタート › 設定 を開く → 左のメニューから「Windows Update」を選ぶ → 「更新プログラムのチェック」を押す → KB5143899 が表示されたら、ダウンロードしてインストールする → 「今すぐ再起動」を押して、パソコンを再起動する" width="1200" loading="lazy" decoding="async"><figcaption>図解：手順1：Windows Updateで修正版（KB5143899）を入れる</figcaption></figure>
+<ol>
+<li>スタート › 設定 を開く</li>
+<li>左のメニューから「Windows Update」を選ぶ</li>
+<li>「更新プログラムのチェック」を押す</li>
+<li>KB5143899 が表示されたら、ダウンロードしてインストールする</li>
+<li>「今すぐ再起動」を押して、パソコンを再起動する</li>
+</ol>
+<p>再起動しないと修正が有効になりません。作業中のファイルは、先に保存しておきましょう。</p>
+<h2 id="s3">手順2：ビルド番号で、入ったか確認する</h2>
+<ol>
+<li>キーボードの Windowsキー と R を同時に押す</li>
+<li>winver と入力して Enter</li>
+<li>「OS ビルド」の数字を見る</li>
+</ol>
+<p>修正版が入っていると、次のどれかになります。</p>
+<ul>
+<li>バージョン 26H2：26300.10253 以上</li>
+<li>バージョン 25H2：26200.10253 以上</li>
+<li>バージョン 24H2：26100.10253 以上</li>
+</ul>
+<p>ピリオドのあとの数字が 10253 より小さい（たとえば 10248）なら、まだ修正版が入っていません。</p>
+<h2 id="s4">手順3：修正版が出てこない時</h2>
+<ul>
+<li>Windows Updateの画面に「更新の再開」ボタンがある時は、更新が一時停止中です。ボタンを押してから、もう一度「更新プログラムのチェック」を押します</li>
+<li>ほかの更新がインストール待ちなら、先にそれを入れて再起動し、もう一度チェックします</li>
+<li>会社や学校のパソコンは、管理者が更新の時期を決めていることがあります。自分で入れられない時は、管理者に KB5143899 のことを伝えましょう</li>
+<li>バージョン 24H2 については、マイクロソフトの案内では Enterprise と Education が対象とされています。Home や Pro で 24H2 のままの人は、新しいバージョンへの更新が表示されていないかも確認してください</li>
+</ul>
+<h2 id="s5">手順4：通話できるか確認する</h2>
+<ol>
+<li>「スマートフォン連携」アプリを開く</li>
+<li>「通話」タブを開く</li>
+<li>ダイヤルパッドが使えるか、テストで発信できるかを確認する</li>
+</ol>
+<p>まだつながらない時は、パソコンとスマホの両方でBluetoothを一度オフにしてからオンに戻し、もう一度試してみてください。</p>
+<h2 id="s6">やらないほうがいいこと</h2>
+<p>「KB5135566 をアンインストールすれば直る」という情報もありますが、おすすめしません。KB5135566 はセキュリティ更新なので、消すとパソコンの守りが弱くなります。修正版の KB5143899 を入れるほうが安全で、確実です。</p>
+<h2 id="s7">よくある質問</h2>
+<h3 class="q"><span aria-hidden="true">Q</span>Bluetoothイヤホンの音が出ません。この不具合ですか？</h3>
+<p class="a">ちがう可能性が高いです。マイクロソフトの説明では、Bluetoothスピーカーやヘッドホンは影響を受けません。設定 › システム › サウンド で、出力先が正しいか確認してください。</p>
+<h3 class="q"><span aria-hidden="true">Q</span>Windows 10 でも起きますか？</h3>
+<p class="a">この記事の内容は Windows 11（24H2・25H2・26H2）向けです。マイクロソフトが案内している対象も Windows 11 です。</p>
+<h3 class="q"><span aria-hidden="true">Q</span>KB5143899 を入れると、ほかの不具合も直りますか？</h3>
+<p class="a">いいえ。同じ12月の更新で報告されている「Autodesk Desktop Connector で同期したファイルが読めなくなる」問題は、KB5143899 でも未解決のままで、マイクロソフトが調査中です。</p>
+<h2>おすすめアイテム</h2><div class="items"><div class="item"><div><div class="n">Bluetooth ヘッドセット（通話用マイク付き）</div><div class="s">パソコンでの通話が聞き取りやすく</div></div><a class="btn" href="https://www.amazon.co.jp/s?k=Bluetooth+%E3%83%98%E3%83%83%E3%83%89%E3%82%BB%E3%83%83%E3%83%88+%E3%83%9E%E3%82%A4%E3%82%AF%E4%BB%98%E3%81%8D+%E9%80%9A%E8%A9%B1&amp;tag=kittenpaw-22" rel="nofollow sponsored noopener" target="_blank">Amazonで見る</a></div><div class="item"><div><div class="n">Bluetooth 5.3 USBアダプター</div><div class="s">内蔵Bluetoothが不安定なPCに</div></div><a class="btn" href="https://www.amazon.co.jp/s?k=Bluetooth+5.3+USB+%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC&amp;tag=kittenpaw-22" rel="nofollow sponsored noopener" target="_blank">Amazonで見る</a></div><div class="item"><div><div class="n">USB-C ハブ</div><div class="s">有線ヘッドセットやマイクをつなぐ時に</div></div><a class="btn" href="https://www.amazon.co.jp/s?k=USB-C+%E3%83%8F%E3%83%96&amp;tag=kittenpaw-22" rel="nofollow sponsored noopener" target="_blank">Amazonで見る</a></div></div>
+<p>直らない場合や、どの方法で直ったかは、YouTubeのコメント欄で教えてください。</p>
+<a class="yt" href="https://www.youtube.com/channel/UCmqBViCbHVO3VVQsvNC_8jw" rel="noopener" target="_blank">▶ YouTubeで見る・コメントする</a>
+
+<div class="author"><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#181716"/><path d="M14 22 L18 8 L28 18 Z M50 22 L46 8 L36 18 Z" fill="#fff"/><ellipse cx="32" cy="36" rx="20" ry="17" fill="#fff"/><circle cx="25" cy="34" r="2.6" fill="#181716"/><circle cx="39" cy="34" r="2.6" fill="#181716"/><path d="M29 41 Q32 44 35 41" stroke="#181716" stroke-width="1.8" fill="none"/><path d="M30.5 38 h3 l-1.5 1.6z" fill="#b88a48"/></svg><div><b>この記事を書いた人：Kitten Paw</b><p>Kitten Paw Tutorials 運営。東京在住16年以上、日本語と英語のバイリンガル（JLPT N1）。ゲーム機・PC・ガジェットのトラブルを、日本語と英語の両方の情報で調べて、わかりやすく解説しています。</p></div></div>
+<div class="related"><h2>あわせて読みたい</h2><div class="grid"><a class="card" href="/posts/win11-wifi-not-connecting/" data-s="【windows11】wi-fiにつながらない・表示されない時の直し方｜ネットワークのリセット手順も windows windows 11でwi-fiにつながらない、wi-fiの一覧やアイコンが出ない時の直し方。機内モードの確認、ルーターの再起動、ネットワークのリセット、wi-fiドライバーの更新と再インストールを順番に解説。"><img class="thumb" src="/img/win11-wifi-not-connecting-s.webp" alt="" width="480" height="252" loading="lazy" decoding="async"><div class="cb"><span class="cat">Windows</span><time class="date" datetime="2026-12-06">2026-12-06</time><h3>【Windows11】Wi-Fiにつながらない・表示されない時の直し方｜ネットワークのリセット手順も</h3><p>Windows 11でWi-Fiにつながらない、Wi-Fiの一覧やアイコンが出ない時の直し方。機内モードの確認、ルーターの再起動、ネットワークのリセット、Wi-Fiドライバーの更新と再インストールを順番に解説。</p></div></a><a class="card" href="/posts/win11-update-error-0x800f0993/" data-s="【windows11】更新エラー 0x800f0993 / 0x800f0989 / 0x80070306 の直し方 windows windows 11の11月の更新が0x800f0993、0x800f0989、0x80070306で失敗する時の直し方。"><img class="thumb" src="/img/win11-update-error-0x800f0993-s.webp" alt="" width="480" height="252" loading="lazy" decoding="async"><div class="cb"><span class="cat">Windows</span><time class="date" datetime="2026-11-24">2026-11-24</time><h3>【Windows11】更新エラー 0x800f0993 / 0x800f0989 / 0x80070306 の直し方</h3><p>Windows 11の11月の更新が0x800f0993、0x800f0989、0x80070306で失敗する時の直し方。</p></div></a><a class="card" href="/posts/mhwilds-switch2-storage/" data-s="【モンハンワイルズ】switch 2で容量が足りない時の対処法｜40gb以上の空きを作る方法とmicrosd expressの選び方 switch モンハンワイルズのswitch 2版は、ダウンロードに40gb以上の空き容量が必要です。容量が足りない時は、データ管理で空きを確認し、遊んでいないソフトを整理、microsd expressカードを追加して本体のソフトを移します。パッケージ版（キーカード）でも同じ空きが必要な点も解説。"><img class="thumb" src="/img/mhwilds-switch2-storage-s.webp" alt="" width="480" height="252" loading="lazy" decoding="async"><div class="cb"><span class="cat">Switch</span><time class="date" datetime="2026-12-13">2026-12-13</time><h3>【モンハンワイルズ】Switch 2で容量が足りない時の対処法｜40GB以上の空きを作る方法とmicroSD Expressの選び方</h3><p>モンハンワイルズのSwitch 2版は、ダウンロードに40GB以上の空き容量が必要です。容量が足りない時は、データ管理で空きを確認し、遊んでいないソフトを整理、microSD Expressカードを追加して本体のソフトを移します。パッケージ版（キーカード）でも同じ空きが必要な点も解説。</p></div></a><a class="card" href="/posts/iphone-update-cannot-verify/" data-s="【iphone】「アップデートを検証できません」の直し方｜iosが入らない時に試す4つの手順 iphone iphoneで「アップデートを検証できません」と出てiosのアップデートが進まない時の直し方。回線の切り替え、ダウンロード済みアップデートの削除と再ダウンロード、空き容量と電源の確保、パソコン（finder／appleデバイス）からのアップデートを解説。"><img class="thumb" src="/img/iphone-update-cannot-verify-s.webp" alt="" width="480" height="252" loading="lazy" decoding="async"><div class="cb"><span class="cat">iPhone</span><time class="date" datetime="2026-12-11">2026-12-11</time><h3>【iPhone】「アップデートを検証できません」の直し方｜iOSが入らない時に試す4つの手順</h3><p>iPhoneで「アップデートを検証できません」と出てiOSのアップデートが進まない時の直し方。回線の切り替え、ダウンロード済みアップデートの削除と再ダウンロード、空き容量と電源の確保、パソコン（Finder／Appleデバイス）からのアップデートを解説。</p></div></a></div></div></article></main>
+<footer><div class="in"><p>Amazonのアソシエイトとして、Kitten Paw Tutorialsは適格販売により収入を得ています。</p><p><a href="/about/">このサイトについて</a> ・ <a href="/privacy/">プライバシーポリシー</a> ・ <a href="/all/">すべての記事</a> ・ <a href="https://www.youtube.com/channel/UCmqBViCbHVO3VVQsvNC_8jw" rel="noopener">YouTubeチャンネル</a> ・ <a href="/en/" lang="en" hreflang="en">English</a></p><p>© 2026 Kitten Paw Tutorials</p></div></footer></body></html>

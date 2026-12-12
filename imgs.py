@@ -24,6 +24,7 @@ LABELS = {
     "iphone-charge-not-working": ("充電できない", "80%で止まる原因と直し方"),
     "win11-wifi-not-connecting": ("Wi-Fi", "つながらない・表示されない時に"),
     "switch-tv-not-showing": ("テレビに映らない", "Switchのつなぐ順番と直し方"),
+    "windows11-bluetooth-call-kb5135566": ("Bluetooth通話ができない", "KB5135566の不具合と修正版"),
     "line-notification-not-coming": ("通知が来ない", "LINEで確認する4つの設定"),
     "iphone-storage-full": ("ストレージ", "データを消さずに空きを作る"),
     "iphone-update-cannot-verify": ("検証できません", "iOSアップデートが進まない時"),

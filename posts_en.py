@@ -1499,4 +1499,58 @@ A. It removes saved Wi-Fi networks, Bluetooth pairings and VPN settings, not per
         ("Portable charger 10000mAh", s("portable charger 10000mah"), "Hotspot drains the battery fast"),
         ("Car phone mount", s("car phone mount"), "Keep the iPhone visible while it shares data")]),
 
+dict(slug="gta5-social-club-error-code-0", long=True, cat="GTA V", date="2026-12-12",
+ title="GTA 5 \"Social Club Failed to Initialize. Error Code: 0\": 4 Fixes on PC",
+ seo_title="GTA 5 Social Club Failed to Initialize Error Code 0: 4 Fixes",
+ desc="GTA 5 on PC stops with \"Social Club failed to initialize. Error code: 0\"? Reinstall the Rockstar Games Launcher and Social Club, verify the game files, rename the Social Club folder in Documents, then run the launcher as administrator. Plus what the \"set your date to 2017\" trick really is.",
+ summary="Quick fix for \"Social Club failed to initialize. Error code: 0\": uninstall both Rockstar Games Launcher and Rockstar Games Social Club in Settings › Apps › Installed apps, then install the launcher again from rockstargames.com. If the error stays, verify the game files in Steam or Epic, rename Documents › Rockstar Games › Social Club to Social Club_old, and run the launcher as administrator with the Rockstar Games folders excluded in your antivirus.",
+ body="""## What the error is telling you
+GTA V on PC cannot start without Social Club, the Rockstar component that signs you in and checks that you own the game. Today it ships inside the Rockstar Games Launcher. \"Social Club failed to initialize. Error code: 0\" (some players see the wording \"failed to load due to an incomplete installation (code 0)\") means the game asked for Social Club and the copy on your PC did not start: files are missing, out of date, damaged or blocked.
+That is why the fixes below are all about getting a complete, current copy in place and letting it run.
+## Fix 1: Reinstall the Rockstar Games Launcher and Social Club
+This replaces every Social Club file in one go, so start here.
+1. Close GTA V, the Rockstar Games Launcher, and Steam or the Epic Games Launcher
+2. Open Settings › Apps › Installed apps
+3. Find Rockstar Games Launcher, open the three-dot menu and choose Uninstall. If the uninstaller offers to remove game data as well, leave that option unticked
+4. Do the same for Rockstar Games Social Club
+5. Restart the PC
+6. Download the Rockstar Games Launcher from rockstargames.com and install it
+7. Sign in, then start GTA V
+The launcher installs Social Club for you, so there is no separate download to hunt for. Only use Rockstar's own site: installers offered in video descriptions or \"fix packs\" are a common way to pick up malware.
+## Fix 2: Verify the game files
+If the game's own install is missing launcher components, verifying puts them back.
+1. Steam: open Library, right-click Grand Theft Auto V, choose Properties › Installed Files › Verify integrity of game files
+2. Epic Games Launcher: open Library, click the three dots on GTA V, choose Manage › Verify
+3. Rockstar Games Launcher: open Settings, pick Grand Theft Auto V under My installed games, and choose Verify integrity
+Let it finish, then launch the game from the same store you bought it on.
+## Fix 3: Rename the Social Club folder in Documents
+Social Club keeps local profile data in your Documents folder. If that data is damaged, a fresh folder gets you past it.
+1. Close everything from Rockstar (check the system tray too)
+2. Open File Explorer and go to Documents › Rockstar Games
+3. Right-click the Social Club folder and rename it to Social Club_old
+4. Start the launcher. It creates a new Social Club folder and asks you to sign in again
+Renaming keeps the old folder as a backup. Your GTA Online progress lives on Rockstar's servers, and Story Mode saves sit in a separate GTA V folder, so neither is touched by this step.
+## Fix 4: Run as administrator and allow it in your antivirus
+A file that Windows or your antivirus refuses to load looks exactly like a missing file to the game.
+1. Right-click the Rockstar Games Launcher shortcut and choose Run as administrator
+2. Open your antivirus settings and find Exclusions (in Windows Security: Virus & threat protection › Manage settings › Exclusions)
+3. Add the Rockstar Games folders in Program Files and Program Files (x86) as exclusions
+4. Start the game again
+## About the \"set your PC date to 2017\" trick
+Many recent videos and comments say that changing the Windows date to a day in 2017 gets past error code 0. Players do report that it works, but Rockstar has not confirmed it and has not explained why it would. A wrong system date also breaks things: websites show certificate warnings, launchers and cloud saves can refuse to sign in, and the error returns as soon as you put the date right.
+If you try it, treat it as a last resort to test whether the game starts, and set the date back afterwards (Settings › Time & language › Date & time › Set time automatically). A current, complete install of the launcher is the lasting fix.
+## Still getting error code 0?
+- Install pending Windows updates and restart
+- Check Rockstar's service status page in case the launcher services are down
+- Contact Rockstar Support and attach the launcher log from Documents › Rockstar Games › Launcher
+## Frequently asked questions
+Q. Will reinstalling the Rockstar Games Launcher delete GTA V?
+A. Uninstalling the launcher is separate from uninstalling the game. If the uninstaller offers to remove game data, leave it unticked, and the game files stay where they are.
+Q. Does error code 0 mean my account is banned?
+A. No. Code 0 is about Social Club not starting on your PC. A ban or suspension shows its own message after you sign in.
+Q. Is this the same as error code 1, 4 or 16?
+A. They are all Social Club start-up failures with slightly different causes, such as a missing file or a permissions problem. The same four fixes are the standard starting point for each of them.""",
+ items=[("1TB NVMe SSD", s("1tb nvme ssd"), "Room for a clean reinstall and faster loading"),
+        ("Xbox wireless controller for PC", s("xbox wireless controller pc"), "The easy way to drive and fly in GTA"),
+        ("Wired gaming headset with mic", s("wired gaming headset with mic"), "For GTA Online voice chat")]),
 ]
