@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="iphone-calculator-tricks", cat="iPhone", date="2026-12-13",
+dict(slug="iphone-calculator-tricks", cat="iPhone", date="2026-12-13", yt="6TJVAJuej_o",
  seo_title="5 iPhone Calculator Tricks Most People Miss (iOS 27)",
  title="iPhone Calculator Tricks: Delete One Digit, Copy the Answer, Add a Tip With %, Convert Units and Use Math Notes",
  desc="Five iPhone tricks hiding in the Calculator app: tap the Delete key to remove one digit, touch and hold the result to copy it, type 100 + 15% to add a tip, tap Change Mode then Convert for units and currency, and open Math Notes to solve sums as you type. Steps and FAQs.",
