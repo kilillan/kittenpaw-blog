@@ -5,6 +5,66 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="iphone-settings-to-change", cat="iPhone", date="2026-12-13",
+ seo_title="5 iPhone Settings You Should Change Today (iOS 27)",
+ title="iPhone Settings You Should Change: Stop Rating Pop-Ups, Hide Text Previews and Turn On Stolen Device Protection",
+ desc="Five iPhone settings worth changing today: turn off In-App Ratings & Reviews, turn off Shake to Undo, set Background App Refresh to Wi-Fi, set Show Previews to When Unlocked, and turn on Stolen Device Protection. Exact menu paths, what each one does, and FAQs.",
+ summary="The most important one is Stolen Device Protection: go to Settings, then Face ID & Passcode, enter your passcode, tap Stolen Device Protection and turn it on. For a quieter phone, turn off In-App Ratings & Reviews in Settings, Apps, App Store, and turn off Shake to Undo in Settings, Accessibility, Touch.",
+ body="""## The short version
+Most iPhone settings are fine as they come. These five are the ones worth a minute of your time, because each one removes a daily annoyance or closes a real gap. Every path below was checked against Apple's own support pages (the iPhone User Guide for iOS 27 and Apple's Stolen Device Protection article). Labels can differ slightly on older iOS versions.
+- In-App Ratings & Reviews: off
+- Shake to Undo: off
+- Background App Refresh: Wi-Fi
+- Show Previews: When Unlocked
+- Stolen Device Protection: on
+## 5. Stop apps asking you for a rating
+Why change it: the "Enjoying this app?" box always seems to appear in the middle of something. Apple's description of this switch is simply that it lets apps ask for your feedback, so turning it off tells apps not to.
+1. Open Settings
+2. Tap Apps
+3. Tap App Store
+4. Turn off In-App Ratings & Reviews
+You can still rate any app yourself from its App Store page whenever you like.
+## 4. Turn off Shake to Undo
+Why change it: a bump on the train or a quick jog with the phone in your hand can bring up an Undo Typing box you never asked for. Apple suggests turning the feature off if you tend to shake your iPhone by accident.
+1. Open Settings
+2. Tap Accessibility
+3. Tap Touch
+4. Turn off Shake to Undo
+You do not lose undo. Swipe left with three fingers to undo a text edit instead.
+## 3. Keep Background App Refresh on Wi-Fi
+Why change it: Background App Refresh lets suspended apps check for new content. Out of the box it can do that over cellular data too. Choosing Wi-Fi keeps the feature but stops it using your mobile data plan.
+1. Open Settings
+2. Tap General
+3. Tap Background App Refresh
+4. Tap Background App Refresh once more
+5. Choose Wi-Fi
+The same screen also lets you turn the feature off completely.
+## 2. Hide message previews on the Lock Screen
+Why change it: a notification preview can show the text of a message or an email to anyone who can see your screen, including one-time codes.
+1. Open Settings
+2. Tap Notifications
+3. Tap Show Previews
+4. Choose When Unlocked
+The three choices are Always, When Unlocked and Never. With When Unlocked you still see that something arrived, and the content appears once the iPhone is unlocked. To change it for one app only, tap the app in the Notifications list, then tap Show Previews. Apple notes that not all apps support notification previews.
+## 1. Turn on Stolen Device Protection
+Why change it: if someone learns your passcode and then takes your iPhone, the passcode alone would normally let them into a lot. With Stolen Device Protection on, when your iPhone is away from familiar locations, actions such as viewing saved passwords need Face ID or Touch ID with no passcode fallback. Bigger changes, such as changing your Apple Account password, also need a Security Delay: an hour's wait and then a second Face ID or Touch ID check.
+1. Open Settings
+2. Tap Face ID & Passcode (Touch ID & Passcode on models with a Home button)
+3. Enter your passcode
+4. Tap Stolen Device Protection
+5. Turn on Stolen Device Protection
+6. Choose Away from Familiar Locations, or Always if you want the extra checks everywhere
+What you need first, according to Apple: iOS 17.3 or later, two-factor authentication for your Apple Account, a device passcode, Face ID or Touch ID, Significant Locations, and Find My turned on. Apple says it might already be on by default, so this is a quick check for many people. It has to be turned on before the iPhone is lost or stolen.
+## Frequently asked questions
+Q. Does Stolen Device Protection stop Apple Pay from working with my passcode?
+A. No. Apple says you can still use your iPhone passcode for purchases made with Apple Pay. The stricter checks apply to actions such as viewing saved passwords, turning off Lost Mode and erasing the iPhone.
+Q. Will turning off Background App Refresh stop my notifications?
+A. Background App Refresh is about suspended apps checking for new content. Setting it to Wi-Fi keeps it working whenever you are on Wi-Fi, which is the gentler choice if you are unsure.
+Q. How do I undo typing on iPhone without Shake to Undo?
+A. Swipe left with three fingers to undo and swipe right with three fingers to redo.""",
+ items=[("Privacy screen protector for iPhone", s("iphone privacy screen protector"), "Keeps passcodes and messages hidden from the person next to you"),
+        ("Anti-theft phone lanyard tether", s("anti theft phone lanyard tether"), "A simple physical backup to Stolen Device Protection when you travel"),
+        ("Bluetooth item tracker for keys and bags", s("bluetooth item tracker for keys and bag"), "Handy for the things you carry that do not have Find My built in")]),
 dict(slug="iphone-camera-tricks", cat="iPhone", date="2026-12-12", yt="TseBKIP8gkU",
  seo_title="5 iPhone Camera Tricks: AE/AF Lock, Hidden Controls and More",
  title="iPhone Camera Tricks: Open It in One Swipe, Lock Focus, Fix Dark Photos and Film Without Switching Modes",
