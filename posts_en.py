@@ -5,6 +5,66 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="iphone-calculator-tricks", cat="iPhone", date="2026-12-13",
+ seo_title="5 iPhone Calculator Tricks Most People Miss (iOS 27)",
+ title="iPhone Calculator Tricks: Delete One Digit, Copy the Answer, Add a Tip With %, Convert Units and Use Math Notes",
+ desc="Five iPhone tricks hiding in the Calculator app: tap the Delete key to remove one digit, touch and hold the result to copy it, type 100 + 15% to add a tip, tap Change Mode then Convert for units and currency, and open Math Notes to solve sums as you type. Steps and FAQs.",
+ summary="Tap the Change Mode button in Calculator to find the two biggest tricks: Convert turns the calculator into a unit and currency converter, and Math Notes solves a sum as soon as you type an equals sign. To fix a typo, tap the Delete key instead of clearing everything, and to reuse an answer, touch and hold the result and tap Copy.",
+ body="""## Why the Calculator is worth a second look
+The iPhone Calculator looks like the simplest app on the phone, which is exactly why most people never poke around in it. These five tricks are all built in, need no setup, and were checked against Apple's iPhone User Guide pages for Calculator (the guide currently covers iOS 27, iOS 26 and iOS 18). Key names below are the ones Apple uses.
+- Delete key: removes the last digit
+- Touch and hold the result: Copy
+- 100 + 15% =: adds the percentage for you
+- Change Mode, then Convert: units and currency
+- Change Mode, then Math Notes: sums that solve themselves
+## 5. Fix a typo with the Delete key
+Why it helps: one wrong digit should not cost you the whole number.
+1. Open Calculator
+2. Type your number
+3. If the last digit is wrong, tap the Delete key
+4. Type the right digit and carry on
+Each tap removes one more digit. Apple's guide also notes two bigger erasers: the Clear (C) key removes the last number you entered, and the All Clear (AC) key removes the whole expression. Touching and holding the Delete key clears the expression too.
+## 4. Copy the answer without retyping it
+Why it helps: retyping a long result into a message or a banking app is where mistakes creep in.
+1. Enter your calculation
+2. Touch and hold the result in the display
+3. Tap Copy
+4. Switch to the other app and paste
+## 3. Add a tip or tax with the percent key
+Why it helps: the percent key works on the number before it, so you do not need to work out the percentage separately.
+1. Type the amount, for example 100
+2. Tap +
+3. Type the percentage, for example 15, then tap %
+4. Tap =
+Apple's own example is exactly this one: enter 100 + 15% = and the result is 115. There is a second half to the trick. The equals key applies the last operation again, so if you then enter 150 and tap =, you get 150 plus 15 percent, which is 172.5. That is handy when you are adding the same tax rate to several prices.
+## 2. Turn it into a unit and currency converter
+Why it helps: length, weight, currencies and more are built into the same app, so there is nothing to download.
+1. Open Calculator (the basic or the scientific calculator both work)
+2. Tap the Change Mode button
+3. Tap Convert
+4. Tap the Unit button and choose what to convert from and to. Swipe the categories at the top of the list to reach others such as Speed, Time and Weight
+5. Type a value in either field. The conversion updates as you type
+To flip the direction, tap the Swap Units button.
+## 1. Let Math Notes do the sum
+Why it helps: Math Notes is a notepad that understands maths, so you can see the whole sum, change one number and watch the answer update.
+1. Open Calculator
+2. Tap the Change Mode button
+3. Tap Math Notes
+4. Tap an existing note, or tap the New Note button
+5. Type a sum followed by an equals sign, for example (84 + 12) / 4 =
+The answer appears after the equals sign. If it does not, tap the More button, then Math Results, and check the setting: Insert Results fills answers in automatically, Suggest Results shows a Solve button to tap, and Off shows nothing. Math Notes can also convert inside a note. Apple's example is typing 50 m in feet followed by an equals sign.
+## The same menu also holds the scientific calculator
+The Change Mode button is where Scientific lives as well. Tap Change Mode, then Scientific, for memory keys, scientific notation, constants such as pi and more.
+## Frequently asked questions
+Q. Where is the Change Mode button on the iPhone Calculator?
+A. Change Mode is the name Apple gives to the button in Calculator that switches between the basic calculator, Scientific, Math Notes and Convert. Open Calculator, tap it, and pick the mode you want.
+Q. How do I delete one number on the iPhone Calculator?
+A. Tap the Delete key to remove the last digit you typed. The Clear (C) key removes the last number entered and the All Clear (AC) key removes the whole expression.
+Q. How do I add 15 percent to a number on iPhone?
+A. Type the number, tap +, type 15, tap % and then tap =. Entering 100 + 15% = gives 115.""",
+ items=[("Stylus pen for iPhone", s("stylus pen for iphone"), "Makes handwriting sums in Math Notes far easier than a fingertip"),
+        ("Adjustable phone stand for desk", s("adjustable phone stand for desk"), "Keeps the calculator upright next to your keyboard or paperwork"),
+        ("MagSafe wallet with stand", s("magsafe wallet stand"), "Props the iPhone up anywhere, handy when splitting a bill at the table")]),
 dict(slug="iphone-settings-to-change", cat="iPhone", date="2026-12-13", yt="zlM25dR-r1k",
  seo_title="5 iPhone Settings You Should Change Today (iOS 27)",
  title="iPhone Settings You Should Change: Stop Rating Pop-Ups, Hide Text Previews and Turn On Stolen Device Protection",
