@@ -1471,7 +1471,7 @@ A. Usually not. It is a crash code. If the problem started after installing new 
         ("USB flash drive 64GB", s("usb flash drive 64gb"), "Back up bookmarks and files"),
         ("Laptop cooling pad", s("laptop cooling pad"), "Keeps an overworked laptop stable")]),
 
-dict(slug="roblox-error-code-279", long=True, cat="Roblox", date="2026-12-06",
+dict(slug="roblox-error-code-279", yt="RiQ0of4cxnE", long=True, cat="Roblox", date="2026-12-06",
  title="Roblox Error Code 279 (Failed to Connect to the Game): 4 Fixes on Windows",
  desc="Roblox disconnects with Error Code 279, \"Failed to connect to the Game (ID = 17)\"? Check your connection and drop any VPN, allow Roblox through Windows Firewall, switch to the app or another browser without add-ons, and open the UDP ports Roblox uses.",
  summary="Quick fix for Roblox Error Code 279: restart your router and PC, use a wired connection if possible, and turn off any VPN or proxy. Then allow Roblox through Windows Firewall (Windows Security › Firewall & network protection › Allow an app through firewall › tick Roblox for Private and Public). If it persists, join from the Roblox app or another browser with ad-blockers off, and make sure your router allows UDP ports 49152 to 65535.",
@@ -1515,7 +1515,7 @@ A. Usually not for 279, because it is a network error. Reinstall only if the app
         ("Wi-Fi 6 router", s("wifi 6 router"), "Replace an old, unstable router"),
         ("Gaming headset with mic", s("gaming headset with mic"), "Hear and talk to friends in game")]),
 
-dict(slug="iphone-hotspot-not-working", long=True, cat="iPhone", date="2026-12-06",
+dict(slug="iphone-hotspot-not-working", yt="b4qt9qJXPho", long=True, cat="iPhone", date="2026-12-06",
  title="iPhone Personal Hotspot Not Working? 4 Fixes When Devices Can't Connect",
  desc="Your laptop, tablet or console can't see or join your iPhone's Personal Hotspot? Turn on Allow Others to Join, enable Maximize Compatibility, restart both devices and update iOS, then reset network settings.",
  summary="Quick fix: open Settings › Personal Hotspot, turn on Allow Others to Join and stay on that screen while the other device connects. On iPhone 12 and later, also turn on Maximize Compatibility so older devices can see the 2.4 GHz network. Still failing? Restart both devices, update iOS, and as a last resort use General › Transfer or Reset iPhone › Reset › Reset Network Settings.",

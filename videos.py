@@ -25,18 +25,16 @@ VIDEOS = {
     "switch-tv-not-showing": "ogjRY5key1k",
     "windows11-bluetooth-call-kb5135566": "YuSiPqFo_eI",
     "line-notification-not-coming": "tG0s6xaAzNg",
+    "mhwilds-switch2-storage": "mbsPUt6SvuY",
+    "iphone-storage-full": "GaygFPjL8wU",
 }
 
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
 PENDING = {
     "gta6-ssd-osusume": "-6346835893294772768",
-    "iphone-storage-full": "-3842582552845595142",
-    "mhwilds-switch2-storage": "-7711928928202110479",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
 PENDING_EN = {
-    "roblox-error-code-279": "-1735769572545902762",
-    "iphone-hotspot-not-working": "5907523090124721641",
     "r6-siege-error-49666": "-5346822833176099002",
 }
