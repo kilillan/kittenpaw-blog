@@ -5,6 +5,60 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="warframe-update-failed", long=True, cat="Warframe", date="2026-12-14",
+ seo_title="Warframe \"Update failed!\" on Tau: 4 Official Fixes",
+ title="Warframe \"Update failed!\": How to Fix the Tau Launcher Download Error on PC",
+ desc="Warframe \"Update failed!\" during the Tau download is mostly server load: Digital Extremes says to wait a couple of minutes and try again. If it keeps failing, run Verify and Optimize from the launcher's gear menu, allow Launcher.exe and Warframe.x64.exe through your antivirus, and turn off any VPN or proxy.",
+ summary="Quick fix for Warframe \"Update failed!\": wait a couple of minutes and let the launcher try the Tau download again, because Digital Extremes says its servers are overloaded since launch. If it still fails, click the gear in the top right of the launcher, run Verify, then Optimize. After that, add antivirus and firewall exceptions for Launcher.exe and Warframe.x64.exe, turn off any VPN or proxy, and power-cycle your modem and router.",
+ body="""## What \"Update failed!\" means
+The launcher shows \"Update failed!\" when it could not fetch some of the game's content files. A typical version of the box adds \"Some content updates could not be downloaded from our servers\" and says the update will be restarted shortly.
+It has been showing up a lot since the Tau update went live on all platforms around December 9 and 10, 2026. Digital Extremes posted a notice on the official forums the same day: the servers are \"working overtime\", and players who see the error should wait and try the download again after a couple of minutes. So for most people this week the cause is on the server side, not on the PC.
+That is why the order below matters. Start with the step that costs nothing, and only move on to the PC checks if the error is still there after a few attempts. Fixes 1 to 4 all come from Digital Extremes: the forum notice and the official \"Update failed!\" support article.
+## Fix 1: Give it a couple of minutes, then retry
+1. Leave the launcher open when the error appears. It normally restarts the update by itself
+2. If it does not, close the launcher, wait two or three minutes and open it again
+3. While it downloads, pause other downloads, uploads and video streams on your network
+4. If you can, plug the PC into the router with an Ethernet cable instead of using Wi-Fi
+The support article also suggests checking the official forums for known issues, because right after a big release the honest answer is sometimes to try again a little later.
+## Fix 2: Verify, then Optimize the download cache
+A file that arrived damaged can make every later attempt fail at the same spot. Verify checks the files you already have so the launcher can fetch good copies.
+1. Open the Warframe launcher
+2. Click the little gear in the upper right corner
+3. Click Verify and wait until the process is completed. It can take a while on a hard drive
+4. Click Optimize
+5. Click OK and let the launcher update again
+Steam players use the same launcher, so these steps are identical there: press Play in Steam, and the gear is in the launcher window that opens.
+## Fix 3: Let the launcher through your antivirus and firewall
+Security software sometimes blocks the launcher from writing new files or from reaching the content servers. Digital Extremes asks players to add exceptions for two files:
+- Launcher.exe
+- Warframe.x64.exe
+In Windows Security the place for this is Virus & threat protection › Manage settings › Exclusions › Add or remove exclusions. For Windows Firewall it is Firewall & network protection › Allow an app through firewall. If you use another antivirus, look for a section called exceptions, exclusions or allowed apps.
+## Fix 4: Turn off VPN and proxy, then restart your network gear
+1. Disconnect any VPN and close the VPN app
+2. Press the Windows key, type Internet Options and open it
+3. Go to the Connections tab and click LAN settings
+4. Untick \"Use automatic configuration script\" and \"Use a proxy server for your LAN\", then click OK
+5. Shut down the PC
+6. Unplug the modem and the router for 30 seconds
+7. Plug the modem in first, wait for its lights to settle, then the router, then start the PC
+A fresh connection clears the kind of half-open session that makes a large download stall.
+## If nothing has worked
+The support article has one more suggestion: a clean boot, which starts Windows without third-party background tools. It names overlay and peripheral software such as RivaTuner Statistics Server, MSI Afterburner's on-screen display and Razer Synapse as things to rule out. If the update goes through in a clean boot, turn those tools back on one at a time to find the one that interferes.
+Still failing after that? Open a ticket with Warframe Support and tell them which of these steps you already tried.
+## Notes for Steam, consoles and Switch
+- Steam: the Warframe launcher still does the downloading, so everything above applies
+- PlayStation and Xbox: there is no gear menu. Retry later, restart the console and power-cycle your modem and router
+- Nintendo Switch and Switch 2: Digital Extremes said a faulty build was briefly released for these platforms at the Tau launch, then confirmed the issue was resolved and both can update normally
+## Frequently asked questions
+Q. Is \"Update failed!\" a problem with my PC or with Warframe's servers?
+A. During the Tau launch it is mostly the servers. Digital Extremes said they are working overtime and asked players to wait a couple of minutes and retry. If it keeps failing for hours, work through Verify, the antivirus exceptions and the proxy check.
+Q. Do I need to reinstall Warframe to fix \"Update failed!\"?
+A. Usually not. Verify and Optimize in the launcher's gear menu repair the download cache without downloading the whole game again, so try them first.
+Q. Did Hotfix 45.0.1 fix the download error?
+A. No. That hotfix fixed a crash when opening the launcher. Digital Extremes' advice for the download error is still to wait and try again.""",
+ items=[("Cat 6 Ethernet cable", s("cat 6 ethernet cable"), "A wired connection is the first thing the support article suggests for failed downloads"),
+        ("Wi-Fi 6 router", s("wifi 6 router"), "For a steadier connection if your router is old or drops out"),
+        ("1TB NVMe SSD", s("1tb nvme ssd m.2"), "Faster Verify and Optimize runs, and shorter Warframe load times")]),
 dict(slug="iphone-calculator-tricks", cat="iPhone", date="2026-12-13", yt="6TJVAJuej_o",
  seo_title="5 iPhone Calculator Tricks Most People Miss (iOS 27)",
  title="iPhone Calculator Tricks: Delete One Digit, Copy the Answer, Add a Tip With %, Convert Units and Use Math Notes",
