@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="iphone-settings-to-change", cat="iPhone", date="2026-12-13",
+dict(slug="iphone-settings-to-change", cat="iPhone", date="2026-12-13", yt="zlM25dR-r1k",
  seo_title="5 iPhone Settings You Should Change Today (iOS 27)",
  title="iPhone Settings You Should Change: Stop Rating Pop-Ups, Hide Text Previews and Turn On Stolen Device Protection",
  desc="Five iPhone settings worth changing today: turn off In-App Ratings & Reviews, turn off Shake to Undo, set Background App Refresh to Wi-Fi, set Show Previews to When Unlocked, and turn on Stolen Device Protection. Exact menu paths, what each one does, and FAQs.",
