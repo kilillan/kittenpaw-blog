@@ -5,6 +5,75 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="aot3-cutscenes-not-playing", long=True, cat="Attack on Titan 3", date="2026-12-15",
+ seo_title="Attack on Titan 3 Cutscenes Won't Play on PC: 4 Fixes",
+ title="Attack on Titan 3 Cutscenes Won't Play on PC: The Official VP9 Fix and What to Try Next",
+ desc="If Attack on Titan 3 cutscenes won't play on PC, install the free VP9 Video Extensions from the Microsoft Store: that is Koei Tecmo's official fix for the Steam version. If movies are still black, set Windows scaling to 100%, launch on a single display, verify the game files in Steam and force the high performance graphics card.",
+ summary="Quick fix when Attack on Titan 3 cutscenes won't play on PC: open the Microsoft Store, install VP9 Video Extensions (free) and restart the game. Koei Tecmo lists this as the official answer for the Steam version, because the game's movies need the VP9 codec. Still a black screen? Set Scale to 100% in Display settings, change the resolution and change it back, use one monitor, then verify the game files in Steam and set the game to High performance in Windows graphics settings.",
+ body="""## The problem in one line
+You start Attack on Titan 3 (also sold as A.O.T. 3) on Steam, gameplay works, but the story movies do not: the screen stays black or the cutscene is skipped. Koei Tecmo's troubleshooting notes describe it as cutscenes that will not play even though the PC meets the requirements.
+The game came out on December 10, 2026, and this is one of the few launch problems that has an official answer. Koei Tecmo posted it on Steam before release and repeats it on the game's system requirements page. Everything in the four fixes below comes from that note and from Koei Tecmo's support article for Steam movie playback.
+## Why the movies fail
+The pre-rendered movies in the Steam version are encoded with VP9. Windows does not always have a VP9 decoder installed, and without one the game has nothing to play the files with. That is why the first fix is a codec, not a graphics setting, and why it works even on a powerful PC.
+## Fix 1: Install VP9 Video Extensions
+1. Close the game
+2. Open the Microsoft Store
+3. Search for VP9 Video Extensions
+4. Click Get or Install. It is free and published by Microsoft
+5. Start the game again and load a scene with a movie
+A small detail that confuses people: the store listing mentions Windows 10. Koei Tecmo's support article says to install it on Windows 11 as well, and the game itself requires Windows 11 64-bit.
+If the store shows the extension as already installed, move on to the next fix.
+## Fix 2: Reset display scaling and resolution, and use one display
+The support article's next display steps are quick and cost nothing.
+1. Right-click the desktop and choose Display settings
+2. Under Scale and layout, set Scale to 100%
+3. Change Display resolution to a different value, then change it back to the original
+4. If you use more than one monitor, launch the game with a single display connected
+5. On a desktop PC with a graphics card, make sure the monitor cable is plugged into the graphics card and not into the motherboard
+## Fix 3: Verify the game files in Steam
+A movie file that downloaded incompletely will fail no matter which codecs you have.
+1. Open your Steam Library
+2. Right-click Attack on Titan 3 and choose Properties
+3. Open Installed Files
+4. Click Verify integrity of game files and wait for it to finish
+Steam downloads again only the files that do not match, so this is much faster than a reinstall.
+## Fix 4: Run the game on the high performance graphics card
+On laptops and on desktops with integrated graphics, Windows can start the game on the weaker chip.
+1. Open Display settings and click Graphics
+2. Add the game: choose Classic app (or Add desktop app), click Browse and pick the game's .exe in its Steam folder
+3. Select the game in the list, click Options, choose High performance and click Save
+4. Install the latest driver for your graphics card from NVIDIA, AMD or Intel
+Koei Tecmo also suggests rolling the driver back or reinstalling it if the problem started right after a driver update.
+## The rest of Koei Tecmo's list
+If movies are still black after the four fixes, the same support article continues with these, in this order:
+- Reinstall Windows Media Player using Microsoft's instructions
+- Update the DirectX End-User Runtime with Microsoft's web installer
+- Close background applications and check that Windows Update or your security software is not busy updating
+- Temporarily turn off security software, or add the game to its exclusions list
+- Disconnect USB devices you do not need
+- Reinstall the game from your Steam Library
+The article adds that hardware and driver changes are made at your own risk, so do the simple ones first.
+## Is it the cutscenes or the shader screen?
+A different launch complaint looks similar but is not the same problem. On the first start, after a driver update, or when the cache is reset, the game compiles shaders, and Koei Tecmo says this can take some time. The official advice is to leave the PC on and wait, and not to delete the folder that was downloaded during installation. If your screen is stuck before the main menu with a counter, that is shader compilation, and the VP9 fix will not change it.
+## Check your PC against the requirements
+Koei Tecmo's support article starts by asking you to confirm the specs, so here are the official minimums for the Steam version:
+- Windows 11, 64-bit
+- Intel Core i5-10600K or AMD Ryzen 5 2600
+- 16GB RAM
+- NVIDIA GeForce GTX 1660 SUPER (6GB) or AMD Radeon RX 5700 XT (8GB)
+- DirectX 12
+- 125GB of free space on an SSD. An SSD is required, and an NVMe SSD is recommended
+The recommended setup for 1080p at 60 fps on High is a Core i7-10700K or Ryzen 7 5700X with a GeForce RTX 3060 Ti (8GB) or Radeon RX 7700 XT (12GB).
+## Frequently asked questions
+Q. Is VP9 Video Extensions safe and free?
+A. Yes. It is a free codec add-on published by Microsoft in the Microsoft Store, and Koei Tecmo links to it in its official troubleshooting note for Attack on Titan 3.
+Q. I am on Windows 11 and the store page says Windows 10. Should I still install it?
+A. Yes. Koei Tecmo's support article says to try installing it on Windows 11 even though the listing mentions Windows 10.
+Q. Do PS5, Xbox or Switch 2 players need this fix?
+A. No. The VP9 note is for the Steam version only. Console versions include everything needed to play the movies.""",
+ items=[("1TB NVMe SSD", s("1tb nvme ssd m.2"), "The game needs 125GB on an SSD, and Koei Tecmo recommends NVMe"),
+        ("GeForce RTX 5060 graphics card", s("rtx 5060 graphics card"), "For PCs below the GTX 1660 SUPER minimum or the RTX 3060 Ti recommendation"),
+        ("Xbox Wireless Controller for PC", s("xbox wireless controller pc"), "The easy way to play a fast action game on Windows")]),
 dict(slug="warframe-update-failed", long=True, cat="Warframe", date="2026-12-14",
  seo_title="Warframe \"Update failed!\" on Tau: 4 Official Fixes",
  title="Warframe \"Update failed!\": How to Fix the Tau Launcher Download Error on PC",

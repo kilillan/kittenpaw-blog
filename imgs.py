@@ -30,6 +30,7 @@ LABELS = {
     "iphone-storage-full": ("ストレージ", "データを消さずに空きを作る"),
     "iphone-update-cannot-verify": ("検証できません", "iOSアップデートが進まない時"),
     "mhwilds-switch2-storage": ("40GB以上", "ワイルズが入らない時の空け方"),
+    "dqm4-tsushin-dekinai": ("通信できない", "DQM4 オンラインの直し方"),
     "ps5-nw-102261-2": ("NW-102261-2", "サーバーに接続できない時の直し方"),
     "win11-update-error-0x800f0993": ("0x800f0993", "Windows 11 更新エラー"),
     "gta6-update-01-002-002": ("01.002.002", "アップデートの修正内容"),
