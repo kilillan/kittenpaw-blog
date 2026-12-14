@@ -233,7 +233,7 @@ A. Swipe up from the camera modes, or tap the Camera Controls button, then tap T
         ("Phone gimbal stabilizer", s("phone gimbal stabilizer iphone"), "Smooths out hand-held video when you film on the go"),
         ("Microfiber lens cleaning cloths", s("microfiber lens cleaning cloth phone camera"), "A clean lens fixes more hazy photos than any setting")]),
 
-dict(slug="r6-siege-error-49666", long=True, cat="Rainbow Six Siege", date="2026-12-14",
+dict(slug="r6-siege-error-49666", yt="jA1KEQIdeYg", long=True, cat="Rainbow Six Siege", date="2026-12-14",
  seo_title="Rainbow Six Siege Error 49666 (QB Anti-Cheat): How to Fix",
  title="Rainbow Six Siege Error 49666: How to Fix the QB Anti-Cheat Launch Error on PC",
  desc="Rainbow Six Siege Error 49666 (QB Anti-Cheat) is usually cleared by deleting the RainbowSix.exe copy inside the game's multiexe folder. If that fails, rename the r6s folder in %localappdata%\\Ubisoft, verify the game files, and run Ubisoft Support's basic checks.",
