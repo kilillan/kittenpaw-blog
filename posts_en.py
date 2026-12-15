@@ -5,6 +5,71 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="airpods-sound-better-settings", cat="AirPods", date="2026-12-15",
+ seo_title="5 AirPods Settings That Make Them Sound Better",
+ title="AirPods Settings That Make Them Sound Better: Fit Test, Adaptive Slider, Music EQ, Headphone Accommodations and Personalized Spatial Audio",
+ desc="Five iPhone settings that change how AirPods sound: run the Ear Tip Fit Test, drag the Adaptive Audio slider, pick a Music EQ preset in Settings › Apps › Music › EQ, turn on Headphone Accommodations and tap Customize Audio, and set up Personalized Spatial Audio. Exact menu paths, supported models and FAQs.",
+ summary="The two settings with the biggest effect are Headphone Accommodations (Settings › Accessibility › Audio & Visual › Headphone Accommodations, then Customize Audio) and Personalized Spatial Audio (Settings › your AirPods › Audio & Routing › Personalized Spatial Audio). Before either, run the Ear Tip Fit Test on AirPods Pro, because no setting can make up for a tip that does not seal.",
+ body="""## Sound problems are usually settings problems
+If your AirPods sound thin, flat or just not as good as you expected, the fix is rarely new earbuds. It is usually one of five settings on the iPhone they are paired with. Every path below was checked against Apple's support pages and the AirPods and iPhone User Guides, which currently cover iOS 27. Connect your AirPods and put them in your ears before you start, because most of these options only appear while they are connected.
+- Fit first: Ear Tip Fit Test (AirPods Pro)
+- Noise: the Adaptive Audio slider
+- Tone: Music EQ
+- Tuned to your hearing: Headphone Accommodations
+- Surround shaped for you: Personalized Spatial Audio
+## 5. Check the seal with the Ear Tip Fit Test
+Why it matters: on AirPods Pro, the ear tip is what seals your ear. Apple's test plays a sound and tells you whether each tip seals well or whether you should adjust it or try another size.
+1. With AirPods Pro in your ears, open Settings and tap Bluetooth
+2. Tap the More Info button next to your AirPods
+3. Tap Ear Tip Fit Test (AirPods Pro 1 and AirPods Pro 2). On AirPods Pro 3 with iOS 26 or later it is called Acoustic Seal Test
+4. Tap Continue, then tap the Play button
+If the test suggests a different tip, Apple says to adjust the AirPods and test again, then try another size. Your left and right ears may need different sizes. If you cannot see the test at all, Apple's page says to make sure you have iOS 13.2 or later.
+## 4. Decide how much of the world Adaptive Audio lets in
+Why it matters: Adaptive mode blends Transparency and Noise Cancellation on its own, and a slider lets you push that blend toward quieter or more open.
+1. Open Settings
+2. Tap the name of your AirPods near the top of the screen
+3. Below Listening Mode, tap Adaptive
+4. Move the slider left or right to change how much ambient noise is allowed in
+You can reach the same slider from Control Center: touch and hold the volume control, tap Listening Mode, then tap Adaptive. Apple lists Adaptive Audio for AirPods Pro 2, AirPods Pro 3, AirPods 4 with Active Noise Cancellation, AirPods 5 and AirPods Max 2.
+## 3. Pick a Music EQ preset
+Why it matters: an equalizer preset changes the balance of bass and treble, so it is the quickest way to get more low end out of the Music app.
+1. Open Settings
+2. Tap Apps, then tap Music
+3. Tap EQ
+4. Choose a preset, for example Bass Booster
+The same Music screen has Sound Check, which Apple describes as normalizing the volume level of your audio, so one loud song does not jump out after a quiet one.
+## 2. Let Headphone Accommodations tune the sound to your hearing
+Why it matters: this accessibility feature adjusts headphone audio for you personally, and Customize Audio walks you through a short setup instead of asking you to guess at sliders.
+1. Open Settings and tap Accessibility
+2. Tap Audio & Visual
+3. Tap Headphone Accommodations and turn on Headphone Accommodations
+4. Tap Customize Audio and follow the steps
+5. At the end, tap Use Custom Settings
+Under the main switch you can choose where it applies: turn on Phone for calls and FaceTime, and Media for music, movies, podcasts and audiobooks. Apple lists it for AirPods 2 and later, every AirPods Pro, every AirPods Max and Apple EarPods, along with several Beats models. One caution from Apple: if you enable Hearing Assistance on AirPods Pro 2 or AirPods Pro 3, your Headphone Accommodations settings are overridden.
+## 1. Set up Personalized Spatial Audio
+Why it matters: Spatial Audio is meant to sound like it is all around you. Personalizing it uses the front camera to capture your face and ears so that effect is built for you rather than for an average listener.
+1. With your AirPods connected, open Settings and tap the name of your AirPods
+2. Tap Audio & Routing
+3. Tap Personalized Spatial Audio, then tap Personalize Spatial Audio
+4. Hold the iPhone about 12 inches in front of you for the front view, then tap Continue
+5. Follow the prompts to capture your right ear, then your left ear
+You need an iPhone with iOS 16 or later and the TrueDepth camera. Apple lists AirPods Pro 1, 2 and 3, AirPods Max and AirPods 3 or later. To undo it, go back to the same screen and tap Stop Using Personalized Spatial Audio.
+## Which ones work with your AirPods
+- Ear Tip Fit Test or Acoustic Seal Test: AirPods Pro only
+- Adaptive slider: AirPods Pro 2 and 3, AirPods 4 (ANC), AirPods 5, AirPods Max 2
+- Music EQ: any headphones, it is a Music setting on the iPhone
+- Headphone Accommodations: AirPods 2 and later, AirPods Pro, AirPods Max
+- Personalized Spatial Audio: AirPods 3 or later, AirPods Pro, AirPods Max
+## Frequently asked questions
+Q. Where is the equalizer for AirPods on iPhone?
+A. The Music app's equalizer is in Settings › Apps › Music › EQ, where you choose a preset. For tuning that applies beyond one preset, use Settings › Accessibility › Audio & Visual › Headphone Accommodations and tap Customize Audio.
+Q. Why can I not find the Ear Tip Fit Test?
+A. It only appears for AirPods Pro, and only while they are in your ears and connected. Go to Settings › Bluetooth and tap the More Info button next to your AirPods. On AirPods Pro 3 with iOS 26 or later the option is named Acoustic Seal Test, and Apple says the test needs iOS 13.2 or later.
+Q. Do I need a special iPhone for Personalized Spatial Audio?
+A. Yes. Apple says setup needs an iPhone with iOS 16 or later and the TrueDepth camera, because the camera captures your face and ears.""",
+ items=[("Replacement ear tips for AirPods Pro", s("airpods pro replacement ear tips"), "A fresh or different size tip is the fix when the fit test says the seal is poor"),
+        ("Memory foam ear tips for AirPods Pro", s("memory foam ear tips airpods pro"), "Foam tips expand to fill the ear, which many people find seals better"),
+        ("AirPods cleaning kit", s("airpods cleaning kit"), "Blocked speaker mesh is a common reason AirPods sound quiet or muffled")]),
 dict(slug="aot3-cutscenes-not-playing", long=True, cat="Attack on Titan 3", date="2026-12-15",
  seo_title="Attack on Titan 3 Cutscenes Won't Play on PC: 4 Fixes",
  title="Attack on Titan 3 Cutscenes Won't Play on PC: The Official VP9 Fix and What to Try Next",
