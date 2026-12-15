@@ -70,6 +70,67 @@ A. Yes. Apple says setup needs an iPhone with iOS 16 or later and the TrueDepth 
  items=[("Replacement ear tips for AirPods Pro", s("airpods pro replacement ear tips"), "A fresh or different size tip is the fix when the fit test says the seal is poor"),
         ("Memory foam ear tips for AirPods Pro", s("memory foam ear tips airpods pro"), "Foam tips expand to fill the ear, which many people find seals better"),
         ("AirPods cleaning kit", s("airpods cleaning kit"), "Blocked speaker mesh is a common reason AirPods sound quiet or muffled")]),
+dict(slug="silver-palace-error-25", long=True, cat="Silver Palace", date="2026-12-16",
+ seo_title="Silver Palace Error -25 on PC: 4 Launcher Fixes",
+ title="Silver Palace Error -25 on PC: How to Fix a Launcher Download That Stalls or Sticks at 99%",
+ desc="Silver Palace Error -25 means the PC launcher's download or patch has stalled. Open Game Settings next to Start Game, choose More Actions, then Delete Download Cache, and resume. If it comes back, keep 115 GB free on the install drive, run the launcher as administrator and use Repair Files. A bar that sits at 99% is usually still unpacking, so check disk activity before you cancel.",
+ summary="Quick fix for Silver Palace Error -25: in the PC launcher click Game Settings beside Start Game, open More Actions, choose Delete Download Cache, then resume the download. If the error returns, make sure the install drive has about 115 GB free and the folder is not inside OneDrive, restart the launcher as administrator and run Repair Files. Stuck at 99% with 0 MB/s? The launcher is unpacking the game, so watch the disk in Task Manager and let it finish.",
+ body="""## Where this error shows up
+Silver Palace opened its global servers on December 14, 2026, on PC, PS5, iOS and Android. On PC the game installs through Elementa's own launcher (it is also on the Epic Games Store), and the most common launch-week complaint there is a download or patch that stops with Error -25, or a progress bar that reaches 99% and seems to freeze.
+Both are launcher problems, not account problems. Nothing below touches your save or your login.
+A note on sources: the fixes in this guide are the ones that launch-week player guides attribute to Elementa's launch FAQ, and several independent guides list the same steps. I could not load the FAQ text itself to check the wording, so treat the menu names as accurate for the launch version of the launcher and expect small differences after updates.
+## What Error -25 is telling you
+The launcher downloads the game in pieces, checks each piece, and unpacks it. Error -25 appears when that process stalls during a pre-load or patch: a piece is damaged, the launcher cannot write to the folder, or the drive runs out of room while unpacking. That is why the fixes are about the cache, disk space and permissions, and not about your graphics card or your network speed.
+## Fix 1: Delete the download cache
+This is the first thing to try, and for most people the only one needed.
+1. Open the Silver Palace launcher
+2. Click Game Settings, the button beside Start Game
+3. Open More Actions
+4. Choose Delete Download Cache
+5. Start the download again
+Deleting the cache removes the partly downloaded pieces only. The launcher fetches clean copies, and files that already passed their check stay where they are.
+## Fix 2: Give the launcher room, on a plain folder path
+1. Pause the download
+2. Check free space on the drive you are installing to. The PC version needs about 115 GB free
+3. Install to an SSD if you have one. The unpack stage is very slow on a hard drive
+4. Make sure the install folder is not inside a OneDrive synced folder such as Desktop or Documents
+5. Use a folder path with plain English letters and numbers only, for example D:\\Games\\SilverPalace
+6. Resume the download
+A synced folder is a problem because OneDrive tries to upload files while the launcher is still writing them. Non-English characters in the path are a known cause of failed writes in game launchers in general, and guides for this launcher call it out specifically.
+## Fix 3: Run as administrator and repair the files
+1. Close the launcher completely. Check the system tray near the clock and exit it there too
+2. Right-click the launcher shortcut and choose Run as administrator
+3. Click Game Settings, then More Actions
+4. Choose Repair Files and let the check finish
+5. Resume or start the game
+Administrator rights let the launcher write into protected folders such as Program Files. Repair Files re-checks what is already on the disk and downloads only the parts that fail the check, so it is far quicker than a reinstall. Some guides also mention a Quick Fix option in the same menu that fetches missing files only: if your launcher shows it, try that first.
+## Fix 4: At 99%, check the disk before you cancel
+A bar that sits at 99% while the speed reads 0 MB/s looks frozen, but at that point the download is finished and the launcher is unpacking and verifying more than 40 GB of data. No network traffic is expected.
+1. Press Ctrl + Shift + Esc to open Task Manager
+2. Open the Performance tab and select the disk you are installing to
+3. If the disk shows steady activity, the launcher is still working. Leave it alone
+4. If the disk is idle for several minutes, close the launcher and go back to Fix 1
+Cancelling during the unpack is what turns a slow install into a broken one, so patience is the actual fix here.
+## If you see "Failed to decompress game"
+This message means the unpack itself failed, and repairing in place rarely helps.
+1. Open Windows Settings, then Apps, then Installed apps, and uninstall Silver Palace
+2. Delete leftover folders from earlier beta tests if you played them, since old test clients can clash with the release build
+3. Restart the PC
+4. Install again from the launcher, following the folder advice in Fix 2
+## Is your PC inside the requirements?
+The reported minimum for the PC version is Windows 10 22H2, 12 GB of RAM, an Intel Core i7-8700 or AMD Ryzen 5 3600, a GeForce GTX 1060 6 GB or Radeon RX 580 8 GB, and 115 GB of free space. A PC below this can still download the game, so the specs do not cause Error -25, but the free space figure matters for every fix above.
+## Still stuck
+If the error survives a cache delete, a repair as administrator and a fresh install, contact Elementa through the Player Support button in the launcher or at service_global@elementagames.com. Include the exact error text, your Windows version and the drive you install to. Never send a password or a verification code.
+## Frequently asked questions
+Q. Will Delete Download Cache erase my game or my account?
+A. No. It clears only the temporary download pieces in the launcher. Installed game files and your Elementa account are not touched.
+Q. How long should the 99% stage take?
+A. It depends on the drive. On an SSD the unpack is usually a matter of minutes, and on a hard drive it can take much longer. Judge it by disk activity in Task Manager, not by the percentage.
+Q. Does Error -25 happen on PS5 or mobile?
+A. This guide covers the PC launcher, where the error is reported. PS5, iOS and Android install through their own stores and do not use the PC launcher's download cache.""",
+ items=[("1TB NVMe SSD", s("1tb nvme ssd m.2"), "The PC version needs about 115 GB free and unpacks much faster on an SSD"),
+        ("2TB portable SSD", s("2tb portable ssd usb-c"), "Move other games and files off the drive to make room"),
+        ("PC game controller", s("pc game controller wireless"), "A comfortable way to play an action RPG on Windows")]),
 dict(slug="aot3-cutscenes-not-playing", long=True, cat="Attack on Titan 3", date="2026-12-15",
  seo_title="Attack on Titan 3 Cutscenes Won't Play on PC: 4 Fixes",
  title="Attack on Titan 3 Cutscenes Won't Play on PC: The Official VP9 Fix and What to Try Next",
