@@ -139,7 +139,7 @@ A. No. The VP9 note is for the Steam version only. Console versions include ever
  items=[("1TB NVMe SSD", s("1tb nvme ssd m.2"), "The game needs 125GB on an SSD, and Koei Tecmo recommends NVMe"),
         ("GeForce RTX 5060 graphics card", s("rtx 5060 graphics card"), "For PCs below the GTX 1660 SUPER minimum or the RTX 3060 Ti recommendation"),
         ("Xbox Wireless Controller for PC", s("xbox wireless controller pc"), "The easy way to play a fast action game on Windows")]),
-dict(slug="warframe-update-failed", long=True, cat="Warframe", date="2026-12-14",
+dict(slug="warframe-update-failed", long=True, yt="4kIdCo8u1L8", cat="Warframe", date="2026-12-14",
  seo_title="Warframe \"Update failed!\" on Tau: 4 Official Fixes",
  title="Warframe \"Update failed!\": How to Fix the Tau Launcher Download Error on PC",
  desc="Warframe \"Update failed!\" during the Tau download is mostly server load: Digital Extremes says to wait a couple of minutes and try again. If it keeps failing, run Verify and Optimize from the launcher's gear menu, allow Launcher.exe and Warframe.x64.exe through your antivirus, and turn off any VPN or proxy.",

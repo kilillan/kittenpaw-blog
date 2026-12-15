@@ -28,16 +28,15 @@ VIDEOS = {
     "mhwilds-switch2-storage": "mbsPUt6SvuY",
     "iphone-storage-full": "GaygFPjL8wU",
     "gta6-update-1003001": "lzME3mKmeX8",
+    "dqm4-tsushin-dekinai": "WHFhb5ENJZw",
 }
 
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
 PENDING = {
-    "dqm4-tsushin-dekinai": "-2531093878902144605",
     "gta6-ssd-osusume": "-6346835893294772768",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
 PENDING_EN = {
     "aot3-cutscenes-not-playing": "-6284561611141461204",
-    "warframe-update-failed": "1734674026184003257",
 }
