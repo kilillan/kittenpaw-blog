@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="airpods-sound-better-settings", cat="AirPods", date="2026-12-15",
+dict(slug="airpods-sound-better-settings", cat="AirPods", date="2026-12-15", yt="v6ZXY0xcBHI",
  seo_title="5 AirPods Settings That Make Them Sound Better",
  title="AirPods Settings That Make Them Sound Better: Fit Test, Adaptive Slider, Music EQ, Headphone Accommodations and Personalized Spatial Audio",
  desc="Five iPhone settings that change how AirPods sound: run the Ear Tip Fit Test, drag the Adaptive Audio slider, pick a Music EQ preset in Settings › Apps › Music › EQ, turn on Headphone Accommodations and tap Customize Audio, and set up Personalized Spatial Audio. Exact menu paths, supported models and FAQs.",
