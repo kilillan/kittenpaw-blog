@@ -5,6 +5,69 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="iphone-screenshot-tricks", cat="iPhone", date="2026-12-16",
+ seo_title="5 iPhone Screenshot Tricks (Back Tap, Full Page) iOS 27",
+ title="iPhone Screenshot Tricks: Find Them All, Draw Perfect Circles, Capture a Full Page, Bring Back the Small Preview and Tap the Back",
+ desc="Five iPhone screenshot tricks: find every screenshot in Photos under Collections, Media Types, Screenshots; pause after drawing in Markup to get a perfect shape; tap Full Page to capture a whole web page; turn off Full-Screen Previews in Settings, General, Screen Capture; and set Back Tap to take a screenshot. Steps and FAQs.",
+ summary="The fastest way to take a screenshot is Back Tap: go to Settings › Accessibility › Touch › Back Tap, tap Double Tap and choose Screenshot, then tap the back of the iPhone twice. If you miss the old small preview, turn off Full-Screen Previews in Settings › General › Screen Capture. For a whole web page, take a screenshot and tap Full Page.",
+ body="""## Start here: the buttons, and what changed
+On an iPhone with Face ID, press the side button and the volume up button at the same time, then quickly release both. On models with Touch ID, Apple lists the side button and the Home button, or the top button and the Home button on models that have a top button.
+Since iOS 26 the iPhone opens each screenshot straight away with quick tools around it, and that is still how iOS 27 behaves by default. Everything below builds on that screen. The steps were checked against Apple's support pages for screenshots, screen capture settings, Markup and Back Tap.
+## Trick 5: one album that holds every screenshot
+The point: screenshots get buried between photos within days, and scrolling the whole library for one receipt is slow.
+1. Open Photos
+2. Go to Collections
+3. Tap Media Types
+4. Tap Screenshots
+Everything you have captured is listed there, newest last, which also makes it the quickest place to clear out old ones.
+## Trick 4: circles and arrows that look drawn with a ruler
+The point: a shaky ring around a price or an address looks messy when you send it to someone. Markup can tidy it for you.
+1. Take a screenshot
+2. Tap the Markup button
+3. Draw the shape in one stroke with your finger
+4. Keep your finger down and pause at the end
+A perfect version of the shape snaps into place and replaces your drawing. If you preferred the hand drawn version, Undo brings it back.
+## Trick 3: the whole page, not only what fits on screen
+The point: a long article, a recipe or an order confirmation rarely fits in one screen, and stitching several screenshots together is a chore.
+1. Open the page, for example a web page in Safari
+2. Take a screenshot
+3. Tap Full Page
+The capture now covers the page from top to bottom. To trim it, tap the Crop button first, then drag the handles.
+- Full Page only appears in apps that support it. Safari is the example Apple gives
+## Trick 2: get the small corner preview back
+The point: not everyone wants every screenshot to take over the screen. The old behaviour, a small thumbnail in the lower left corner, is one switch away.
+1. Open Settings
+2. Tap General
+3. Tap Screen Capture
+4. Turn off Full-Screen Previews
+With the switch off, a temporary thumbnail appears in the lower left after each capture, and screenshots save automatically. Tap the thumbnail whenever you do want the editing tools.
+The same screen has three more options worth knowing:
+- Automatic Visual Look Up: identifies objects and places in screenshots on supported models and in some languages
+- CarPlay Screenshots: turn it on to capture the CarPlay screen too
+- SDR or HDR: SDR saves screenshots as PNG and is the safe choice for sharing. HDR captures more brightness and colour, saves as HEIF and needs an HDR display to show its full quality
+## Trick 1: tap the back of the iPhone
+The point: no buttons to squeeze, which helps with a thick case, with one hand, or when the button combination keeps locking the screen instead.
+1. Open Settings
+2. Tap Accessibility
+3. Tap Touch
+4. Tap Back Tap
+5. Tap Double Tap (or Triple Tap) and choose Screenshot
+6. Tap the back of your iPhone twice
+Apple says Back Tap works on iPhone 8 or later with the latest version of iOS. If you trigger it by accident, move the screenshot to Triple Tap instead.
+## Which models and versions this covers
+- Full-screen previews and the Screen Capture settings page arrived with iOS 26 and are in iOS 27
+- On iOS 18 or earlier a thumbnail appears in the lower left corner instead. Tap it to open it or swipe left to dismiss it
+- Back Tap needs an iPhone 8 or later
+## Frequently asked questions
+Q. Where do screenshots go on iPhone?
+A. They are saved to the Photos app. Open Photos, go to Collections, tap Media Types, then tap Screenshots to see all of them together.
+Q. How do I turn off the full screen screenshot preview on iPhone?
+A. Go to Settings, tap General, tap Screen Capture and turn off Full-Screen Previews. A small thumbnail appears in the lower left corner instead and screenshots save automatically.
+Q. How do I take a screenshot without using the buttons?
+A. Go to Settings, Accessibility, Touch, Back Tap, tap Double Tap and choose Screenshot. Then tap the back of the iPhone twice. Back Tap works on iPhone 8 or later.""",
+ items=[("Stylus pen for iPhone", s("stylus pen for iphone"), "Makes circling and writing on screenshots in Markup far neater than a fingertip"),
+        ("Slim iPhone case", s("slim iphone case"), "A thinner case keeps the back of the phone easy to tap for Back Tap"),
+        ("Tempered glass screen protector for iPhone", s("iphone tempered glass screen protector"), "Protects the display you are capturing and marking up all day")]),
 dict(slug="airpods-sound-better-settings", cat="AirPods", date="2026-12-15", yt="v6ZXY0xcBHI",
  seo_title="5 AirPods Settings That Make Them Sound Better",
  title="AirPods Settings That Make Them Sound Better: Fit Test, Adaptive Slider, Music EQ, Headphone Accommodations and Personalized Spatial Audio",
