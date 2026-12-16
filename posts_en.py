@@ -133,6 +133,62 @@ A. Yes. Apple says setup needs an iPhone with iOS 16 or later and the TrueDepth 
  items=[("Replacement ear tips for AirPods Pro", s("airpods pro replacement ear tips"), "A fresh or different size tip is the fix when the fit test says the seal is poor"),
         ("Memory foam ear tips for AirPods Pro", s("memory foam ear tips airpods pro"), "Foam tips expand to fill the ear, which many people find seals better"),
         ("AirPods cleaning kit", s("airpods cleaning kit"), "Blocked speaker mesh is a common reason AirPods sound quiet or muffled")]),
+dict(slug="poe2-error-403-patching-server", long=True, cat="Path of Exile 2", date="2026-12-17",
+ seo_title="Path of Exile 2 Error 403 on PC: 4 Patcher Fixes",
+ title="Path of Exile 2 Error 403 on PC: What to Do When the Patch Download Is Refused or Disconnects",
+ desc="Path of Exile 2 Error 403 means the patch server refused the download, so your files are not damaged. Close the client and reopen it to resume the patch. If it sits at 0%, run PathOfExile.exe as administrator, then check the install with PackCheck.exe. If the standalone patcher keeps failing, install through Steam, which downloads from its own servers.",
+ summary="Quick fix for Path of Exile 2 Error 403: close the standalone client completely and open it again, because the patch resumes from where it stopped. Do not uninstall. If the bar stays at 0%, right-click PathOfExile.exe in the install folder and choose Run as administrator. Then run PackCheck.exe from the same folder to find broken files. Still refused or \"disconnected from patching server\"? Install the game through Steam, which uses a different download service.",
+ body="""## The short version
+Error 403 during a Path of Exile 2 patch is a refusal from the download server. It showed up in large numbers when version 1.0 launched on December 11, 2026, alongside the message "disconnected from patching server", and it mostly affects the standalone client on PC. The game files on your drive are usually fine, which is why the first fix is so simple.
+A note on sources: Grinding Gear Games said during launch day that it was looking into the patching disconnects, but it has not published a step list for Error 403. The fixes below are the ones launch-week guides and players agree on, ordered from least effort to most.
+## What a 403 means here
+403 is a standard web status: the server understood the request and declined it. When hundreds of thousands of clients ask for the same patch at once, the patch servers shed load and some requests are turned away. Nothing on your PC caused it, and reinstalling does not make the server more willing. It only throws away the gigabytes you already have.
+That also explains why the error comes and goes. One attempt is refused, the next one a minute later goes through.
+## Step 1: Close the client and open it again
+1. Close the Path of Exile 2 patcher window
+2. Check the system tray near the clock and Task Manager (Ctrl + Shift + Esc) for a leftover PathOfExile process, and end it
+3. Start the client again
+4. Let the patch continue
+The patcher keeps the files it has already downloaded and checked, so it resumes. Several tries a few minutes apart is normal during a busy patch.
+## Step 2: Run the client as administrator when it sits at 0%
+1. Open the folder where the game is installed
+2. Right-click PathOfExile.exe
+3. Choose Run as administrator
+4. Approve the Windows prompt and let the patch run
+A bar that never leaves 0% often means the patcher cannot write into its own folder, which is common when the game lives under Program Files. Administrator rights remove that block. If this works, you can make it permanent: right-click the file, choose Properties, open the Compatibility tab and tick "Run this program as an administrator".
+## Step 3: Check the install with PackCheck.exe
+1. Close the client
+2. Open the install folder again
+3. Double-click PackCheck.exe
+4. Wait for it to finish. A large install takes a while
+5. Start the client and let it download whatever was flagged
+PackCheck is the file checker that ships with the standalone client. It reads the game's content files and reports the damaged parts, so the next patch replaces those and nothing else. Use it after an interrupted download, a crash during patching or a full drive.
+## Step 4: Switch the download to Steam
+If the standalone patcher is refused again and again, change where the download comes from.
+1. Sign in at pathofexile.com with your Path of Exile account
+2. Open your account settings and connect your Steam account, so the Steam version opens the same characters
+3. Install Path of Exile 2 from your Steam library
+4. Start the game from Steam
+Steam delivers the game through its own content servers, so the overloaded patch server is not involved. The game is free to download on both. The trade-off is a second full download unless you have the space and patience to wait out the standalone servers.
+On Steam, the equivalent of PackCheck is: right-click Path of Exile 2, then Properties, then Installed Files, then Verify integrity of game files.
+## Related launch messages you might see instead
+- "An unexpected problem has occurred" at login on the Epic Games version: this was an account sign-in failure on Epic only. Guides tracking the launch report that Grinding Gear Games fixed it with a hotfix on the evening of December 12 (US Eastern time). Restart the Epic launcher and the game to pick it up
+- A login queue with no error text: that is a queue, not a fault. Pressing Esc or disconnecting sends you to the back of it
+- A crash when you open a portal: a separate bug tied to portal cosmetics, covered by later patches
+## Things that will not help
+- Uninstalling and reinstalling: the server refused the request, and a reinstall repeats the same request for far more data
+- Deleting the whole game folder: the patcher would have resumed from those files
+- Changing graphics settings or drivers: Error 403 happens before the game engine starts
+## Frequently asked questions
+Q. Is Error 403 a ban on my account?
+A. No. In the patcher it is the download server declining a request, usually under heavy load. An account action would be shown on the login screen or by email, not as a patching error.
+Q. Will I lose download progress if I close the client?
+A. No. The patcher keeps the parts it has finished and continues from there the next time it starts.
+Q. Does this affect PS5 or Xbox?
+A. Error 403 is reported on the standalone PC client, and on Mac downloads. Consoles update through their own stores and do not use the PC patcher.""",
+ items=[("1TB NVMe SSD", s("1tb nvme ssd m.2"), "Path of Exile 2 is a large install and patches much faster on an SSD"),
+        ("Cat 6 Ethernet cable", s("cat 6 ethernet cable"), "A wired connection drops less often than Wi-Fi during big patch downloads"),
+        ("Gaming mouse", s("gaming mouse wired"), "A comfortable mouse matters in a click-heavy action RPG")]),
 dict(slug="silver-palace-error-25", long=True, cat="Silver Palace", date="2026-12-16",
  seo_title="Silver Palace Error -25 on PC: 4 Launcher Fixes",
  title="Silver Palace Error -25 on PC: How to Fix a Launcher Download That Stalls or Sticks at 99%",
