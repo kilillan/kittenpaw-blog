@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="iphone-screenshot-tricks", cat="iPhone", date="2026-12-16",
+dict(slug="iphone-screenshot-tricks", cat="iPhone", date="2026-12-16", yt="fU-qk1zt9xg",
  seo_title="5 iPhone Screenshot Tricks (Back Tap, Full Page) iOS 27",
  title="iPhone Screenshot Tricks: Find Them All, Draw Perfect Circles, Capture a Full Page, Bring Back the Small Preview and Tap the Back",
  desc="Five iPhone screenshot tricks: find every screenshot in Photos under Collections, Media Types, Screenshots; pause after drawing in Markup to get a perfect shape; tap Full Page to capture a whole web page; turn off Full-Screen Previews in Settings, General, Screen Capture; and set Back Tap to take a screenshot. Steps and FAQs.",
@@ -19,7 +19,7 @@ The point: screenshots get buried between photos within days, and scrolling the 
 2. Go to Collections
 3. Tap Media Types
 4. Tap Screenshots
-Everything you have captured is listed there, newest last, which also makes it the quickest place to clear out old ones.
+Everything you have captured is listed there, which also makes it the quickest place to clear out old ones.
 ## Trick 4: circles and arrows that look drawn with a ruler
 The point: a shaky ring around a price or an address looks messy when you send it to someone. Markup can tidy it for you.
 1. Take a screenshot
