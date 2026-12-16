@@ -1,0 +1,26 @@
+name: IndexNow (Bing and others)
+on:
+  push:
+    branches: [main]
+    paths: ["docs/sitemap.xml"]
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Wait for GitHub Pages to publish the new files
+        run: sleep 90
+      - run: node indexnow.mjs
+      - name: Save what was sent
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add indexnow.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "IndexNow: record submitted pages" && (git push || (git pull --rebase && git push)))
