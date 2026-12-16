@@ -29,16 +29,15 @@ VIDEOS = {
     "iphone-storage-full": "GaygFPjL8wU",
     "gta6-update-1003001": "lzME3mKmeX8",
     "dqm4-tsushin-dekinai": "WHFhb5ENJZw",
+    "dune-awakening-ps5-3q2": "wi5VqIPCgVQ",
 }
 
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
 PENDING = {
     "gta6-ssd-osusume": "-6346835893294772768",
-    "dune-awakening-ps5-3q2": "-5668704684391907116",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
 PENDING_EN = {
-    "aot3-cutscenes-not-playing": "-6284561611141461204",
     "silver-palace-error-25": "-7773094957804336559",
 }

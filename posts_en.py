@@ -194,7 +194,7 @@ A. This guide covers the PC launcher, where the error is reported. PS5, iOS and 
  items=[("1TB NVMe SSD", s("1tb nvme ssd m.2"), "The PC version needs about 115 GB free and unpacks much faster on an SSD"),
         ("2TB portable SSD", s("2tb portable ssd usb-c"), "Move other games and files off the drive to make room"),
         ("PC game controller", s("pc game controller wireless"), "A comfortable way to play an action RPG on Windows")]),
-dict(slug="aot3-cutscenes-not-playing", long=True, cat="Attack on Titan 3", date="2026-12-15",
+dict(slug="aot3-cutscenes-not-playing", long=True, yt="TkZD28XSq6U", cat="Attack on Titan 3", date="2026-12-15",
  seo_title="Attack on Titan 3 Cutscenes Won't Play on PC: 4 Fixes",
  title="Attack on Titan 3 Cutscenes Won't Play on PC: The Official VP9 Fix and What to Try Next",
  desc="If Attack on Titan 3 cutscenes won't play on PC, install the free VP9 Video Extensions from the Microsoft Store: that is Koei Tecmo's official fix for the Steam version. If movies are still black, set Windows scaling to 100%, launch on a single display, verify the game files in Steam and force the high performance graphics card.",
