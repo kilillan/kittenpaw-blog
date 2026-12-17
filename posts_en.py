@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="iphone-alarm-tricks", cat="iPhone", date="2026-12-17",
+dict(slug="iphone-alarm-tricks", cat="iPhone", date="2026-12-17", yt="kHgfxSlHfAA",
  seo_title="5 iPhone Alarm Tricks: Own Volume in iOS 27, Snooze Time",
  title="iPhone Alarm Tricks: A Separate Alarm Volume in iOS 27, Your Own Snooze Time, Sleeping In Once, Waking to a Song and a Timer That Stops Your Music",
  desc="Five iPhone alarm tricks in the Clock app: give alarms their own volume in Settings, Sounds & Haptics, Alarms and Timers by turning off Match Ringtone Volume (iOS 27); set a Snooze Duration; change only the next wake up alarm; pick a song as the alarm sound; and use Stop Playing so a timer ends your music. Steps and FAQs.",
