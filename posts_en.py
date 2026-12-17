@@ -5,6 +5,75 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="iphone-alarm-tricks", cat="iPhone", date="2026-12-17",
+ seo_title="5 iPhone Alarm Tricks: Own Volume in iOS 27, Snooze Time",
+ title="iPhone Alarm Tricks: A Separate Alarm Volume in iOS 27, Your Own Snooze Time, Sleeping In Once, Waking to a Song and a Timer That Stops Your Music",
+ desc="Five iPhone alarm tricks in the Clock app: give alarms their own volume in Settings, Sounds & Haptics, Alarms and Timers by turning off Match Ringtone Volume (iOS 27); set a Snooze Duration; change only the next wake up alarm; pick a song as the alarm sound; and use Stop Playing so a timer ends your music. Steps and FAQs.",
+ summary="In iOS 27 your alarm can have its own volume: open Settings › Sounds & Haptics, and under Alarms and Timers turn off Match Ringtone Volume, then drag the slider. To change how long snooze lasts, open Clock › Alarms, tap the alarm and set Snooze Duration. To sleep in once without touching your schedule, tap Change next to the wake up alarm, set the time, tap Done, then Change Next Alarm Only.",
+ body="""## Why the Clock app deserves five minutes
+Most people set one alarm years ago and never opened the options again. Meanwhile the Clock app has picked up a snooze length you control, a quick way to move a single morning, and in iOS 27 a volume slider that belongs to alarms alone. The five tricks below are in the same order as the video, counting down to the newest one. Every path was checked against Apple's iPhone User Guide pages for alarms, timers and the wake up alarm, and Apple's support article on setting and changing alarms.
+One thing to know before you start: Apple says an alarm still sounds when Silent mode is on, and when Do Not Disturb or another Focus is on. None of these tricks change that.
+## 5. A timer that turns your music off
+What it solves: falling asleep to a podcast or a playlist and waking at 3 a.m. with it still going.
+1. Open Clock
+2. Tap Timers
+3. Set how long you want to listen
+4. Tap When Timer Ends
+5. Scroll to the bottom of the list and tap Stop Playing
+6. Tap Set, then tap Start
+When the timer runs out, playback stops instead of a sound going off. A timer you set this way shows up under Recent in Timers, so the next night it is one tap on Start.
+## 4. Wake up to a song
+What it solves: the same ringtone every morning for years. Apple lists three kinds of alarm sound: a vibration, a song or a ringtone.
+1. Open Clock
+2. Tap Alarms
+3. Tap the alarm (or tap Edit, then the alarm)
+4. Tap Sound
+5. Choose a song instead of a ringtone
+6. Go back and tap the Done button
+- While you are on that screen, check the sound is not set to None. Apple names that as the first thing to check when an alarm makes no sound
+## 3. Sleep in tomorrow without wrecking your schedule
+What it solves: a day off, a late flight, a morning after a long night. If you use a sleep schedule, the wake up alarm at the top of the Alarms list can be moved for one morning only.
+1. Open Clock
+2. Tap Alarms
+3. Tap Change next to the wake up alarm
+4. Set the new time
+5. Tap the Done button
+6. Tap Change Next Alarm Only
+The day after, your normal wake up time is back on its own. To skip the next wake up alarm completely, tap Change, scroll to Alarm Options, turn off Alarm, tap Done, then tap Change Next Alarm Only.
+- This one needs a sleep schedule, which is set up in the Health app. Ordinary alarms you add with the Add button are separate from it
+## 2. Choose how long snooze lasts
+What it solves: nine minutes is too long for some people and too short for others.
+1. Open Clock
+2. Tap Alarms
+3. Tap the alarm
+4. Make sure Snooze is turned on
+5. Tap Snooze Duration and choose how long the alarm should pause
+6. Tap the Done button
+Each alarm keeps its own setting, so a weekday alarm can have a short snooze and a weekend alarm a long one. Turn Snooze off for an alarm if you never want the option.
+## 1. Give the alarm its own volume (new in iOS 27)
+What it solves: until now the alarm shared a slider with the ringer, so a quiet ringtone meant a quiet alarm. iOS 27 separates them.
+1. Open Settings
+2. Tap Sounds & Haptics
+3. Find the section called Alarms and Timers
+4. Turn off Match Ringtone Volume
+5. Drag the slider that appears to the level you want
+The slider covers alarms and timers together. Leave Match Ringtone Volume on and the alarm keeps following the Ringtone and Alerts slider, as before.
+- Change with Buttons, on the same screen, lets the volume buttons on the side change the level
+## Versions and small print
+- The separate Alarms and Timers volume needs iOS 27. On earlier versions, alarm volume follows the Ringtone and Alerts slider in Settings › Sounds & Haptics
+- Snooze Duration, the Sound choices and Stop Playing are part of the Clock app in iOS 27 as described in Apple's current iPhone User Guide
+- Change Next Alarm Only appears for the wake up alarm from a sleep schedule, not for ordinary alarms
+- To remove an alarm you no longer need, swipe left over it in Alarms and tap Delete
+## Frequently asked questions
+Q. How do I make my iPhone alarm louder without making the ringtone louder?
+A. On iOS 27, go to Settings, tap Sounds & Haptics, and under Alarms and Timers turn off Match Ringtone Volume. Then drag the alarm slider up. The ringtone keeps its own level.
+Q. Can I change the 9 minute snooze on iPhone?
+A. Yes. Open Clock, tap Alarms, tap the alarm, turn on Snooze and tap Snooze Duration to choose how long the alarm pauses. Tap the Done button to save.
+Q. Will my iPhone alarm go off in Silent mode or Do Not Disturb?
+A. Yes. Apple says the alarm sounds even when Silent mode is on, or when Do Not Disturb or another Focus is on. If you hear nothing, check that the alarm's Sound is not set to None.""",
+ items=[("MagSafe charging stand for the nightstand", s("magsafe charging stand nightstand iphone"), "Keeps the iPhone charged and upright by the bed so the alarm is easy to see and reach"),
+        ("Sleep headphones headband", s("sleep headphones headband bluetooth"), "Comfortable for falling asleep to music with the Stop Playing timer"),
+        ("Bedside Bluetooth speaker", s("small bluetooth speaker bedside"), "Plays your wake up song louder than the phone speaker")]),
 dict(slug="iphone-screenshot-tricks", cat="iPhone", date="2026-12-16", yt="fU-qk1zt9xg",
  seo_title="5 iPhone Screenshot Tricks (Back Tap, Full Page) iOS 27",
  title="iPhone Screenshot Tricks: Find Them All, Draw Perfect Circles, Capture a Full Page, Bring Back the Small Preview and Tap the Back",
