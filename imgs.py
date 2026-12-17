@@ -33,6 +33,7 @@ LABELS = {
     "dqm4-tsushin-dekinai": ("通信できない", "DQM4 オンラインの直し方"),
     "dune-awakening-ps5-3q2": ("3Q2", "Invalid selection の直し方"),
     "silver-palace-ps5-data-link": ("引き継ぎできない", "白銀の城 PS5 連携の順番"),
+    "aot3-steam-controller-not-working": ("反応しない", "進撃の巨人3 Steam コントローラー"),
     "ps5-nw-102261-2": ("NW-102261-2", "サーバーに接続できない時の直し方"),
     "win11-update-error-0x800f0993": ("0x800f0993", "Windows 11 更新エラー"),
     "gta6-update-01-002-002": ("01.002.002", "アップデートの修正内容"),

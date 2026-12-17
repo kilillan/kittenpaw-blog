@@ -5,6 +5,74 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="silver-palace-ue-crash-fatal-error", long=True, cat="Silver Palace", date="2026-12-18",
+ seo_title="UE-SilverPalace Game Has Crashed: 4 PC Fixes",
+ title="The UE-SilverPalace Game Has Crashed and Will Close: How to Fix the Silver Palace Fatal Error on PC",
+ desc="\"The UE-SilverPalace Game has crashed and will close\" is a DirectX 12 crash in the PC version of Silver Palace. Run Quick Fix from Game Settings › More Actions in the launcher, set SilverPalaceClient-Win64-Shipping.exe to High performance in Windows graphics settings, close overlays, and if it still crashes add the DirectX 11 line to Engine.ini.",
+ summary="Quick fix for \"The UE-SilverPalace Game has crashed and will close\": in the Silver Palace launcher click Game Settings beside Start Game, open More Actions and run Quick Fix (some versions call it One-Click Repair). On a laptop, open Settings › System › Display › Graphics, add SilverPalaceClient-Win64-Shipping.exe and set it to High performance. Close Discord, Afterburner and GPU overlays before you launch. Still crashing? Add DefaultGraphicsRHI=DefaultGraphicsRHI_DX11 to Engine.ini so the game starts in DirectX 11.",
+ body="""## What you are looking at
+Silver Palace went live worldwide on December 14, 2026. On PC, a lot of players get as far as the loading bar, somewhere between 60% and 96%, and then a grey Unreal Engine window appears: The UE-SilverPalace Game has crashed and will close. Under it there is usually a block of text that starts with Fatal error.
+Two versions of that block are being reported:
+- A line that mentions PipelineStateCache.cpp and says "Shader compilation failures are Fatal"
+- A line that mentions GetClockCalibration, D3D12Submission.cpp and ends in E_FAIL
+Both come from the game's DirectX 12 renderer. The first is the shader build failing on first launch. The second is a timing call that fails on some graphics chips, most often laptops with two GPUs, Ryzen integrated graphics and older cards.
+A word on sources before the steps. As of December 18, I could not find a statement from Elementa that names this crash or a patch note that says it is fixed, and one tracker that follows the game still lists PC fatal errors as open. The four fixes below are the ones that several independent launch-week guides agree on. They are safe to try, they do not touch your account, and they are ordered from least effort to most.
+## Fix 1: Let the launcher repair the files
+A shader build that reads a damaged file will fail every time, so start here.
+1. Open the Silver Palace launcher
+2. Click Game Settings, the button beside Start Game
+3. Open More Actions
+4. Click Quick Fix. Depending on the launcher version the same button is labelled One-Click Repair
+5. Wait for the check to finish, then start the game
+If you play through the Epic Games Store instead, open your Library, click the three dots on Silver Palace, choose Manage and click Verify.
+The repair re-checks the installed files and downloads only the ones that fail, so it is much quicker than reinstalling a 40 GB game.
+## Fix 2: Start the game on the high performance graphics card
+This is the fix most guides list for the GetClockCalibration version of the crash, and it matters most on laptops.
+1. Open Windows Settings
+2. Go to System › Display › Graphics
+3. Under Add an app, click Browse (on some Windows 11 builds the button says Add desktop app)
+4. Go to the folder where the game is installed, then Silver Palace › SilverPalace › Binaries › Win64
+5. Select SilverPalaceClient-Win64-Shipping.exe and click Add
+6. Click the game in the list, click Options, choose High performance and click Save
+7. Restart the launcher and start the game
+Why it helps: a laptop has a small graphics chip inside the processor and a larger dedicated one. Windows picks between them per app, and it can pick the small one for a game it has never seen. The DirectX 12 call that fails in the crash report is far more likely to fail there.
+On a desktop PC, also check that the monitor cable is plugged into the graphics card at the back and not into the motherboard.
+## Fix 3: Close overlays and update the graphics driver
+1. Quit Discord, or turn off its in-game overlay in User Settings › Game Overlay
+2. Quit MSI Afterburner and RivaTuner Statistics Server from the system tray
+3. Turn off the NVIDIA overlay or the AMD in-game overlay
+4. Install the current driver for your card from NVIDIA, AMD or Intel
+5. Start the game and leave it alone while it builds shaders
+Overlays work by hooking into a game's rendering. On first launch Silver Palace compiles a large set of shaders, and guides that tested this report crashes to desktop when an overlay or a frame generation add-on is active during that stage. Once you are past the first load you can turn the overlays back on one at a time.
+Launch-week guides quote Elementa's launch FAQ as recommending NVIDIA driver 610.88, AMD 25.3.1 or Intel Arc 32.0.101.8626. I could not open the FAQ myself to confirm the numbers, so treat them as a guide: the newest driver for your card is the safe choice.
+## Fix 4: Force DirectX 11 with Engine.ini
+If the first three change nothing, take DirectX 12 out of the picture. This is the fix nearly every guide ends on.
+1. Close the game and the launcher
+2. Open the folder where the game is installed and go to Silver Palace › SilverPalace › Saved › Config › WindowsClient
+3. If that folder is not there, press Windows + R, paste %LOCALAPPDATA%\\SilverPalace\\Saved\\Config\\WindowsClient and press Enter. Guides report both locations
+4. Open Engine.ini in Notepad. If there is no Engine.ini, create a new text file with that exact name
+5. Add these two lines at the bottom, each on its own line:
+- [/Script/WindowsTargetPlatform.WindowsTargetSettings]
+- DefaultGraphicsRHI=DefaultGraphicsRHI_DX11
+6. Save the file
+7. Start the game through the launcher and wait
+The first DirectX 11 start can sit on a black or frozen screen for two to five minutes while shaders are rebuilt. Do not force it closed during that time.
+Some guides add extra lines that switch frame generation off, and they do not agree with each other on the values, so I have left those out. The line above is the one all of them share. If the launcher resets the file on the next update, add the lines again; setting the file to Read-only stops that, but remove Read-only if the game becomes less stable.
+You may also see advice to add -dx11 as a launch argument. Guides that tested it say the launcher often ignores it, which is why the Engine.ini route is the one to use.
+To go back to DirectX 12 later, delete the two lines and save.
+## If it still crashes
+- Intel 13th and 14th generation desktop processors: one guide says Elementa has pointed players to a motherboard BIOS update for these chips, because of the well known instability fix from Intel. Check your motherboard maker's support page for the latest BIOS
+- Shader cache: open Disk Cleanup on drive C, tick DirectX Shader Cache and clean it, then try again
+- Free space: the PC version wants about 115 GB free on an SSD, and a full drive breaks the shader cache as well as the download
+- Contact Elementa at service_global@elementagames.com with the full text of the crash window, your graphics card and your Windows version. Never send a password or a verification code
+## Frequently asked questions
+Q. Does forcing DirectX 11 make Silver Palace look worse?
+A. A little. Features that need DirectX 12, such as ray tracing and some frame generation options, are not available in DirectX 11. The game itself plays the same, and you can switch back by deleting the two lines once a patch arrives.
+Q. Will Quick Fix or the Engine.ini change delete my progress?
+A. No. Progress is stored on your Elementa account on the server. Quick Fix only re-checks installed files, and Engine.ini only tells the game which renderer to start with.
+Q. Is this the same as Error -25?
+A. Not quite. Some crash reports include the text Error -25 next to GetClockCalibration, and the fixes on this page apply to those. Error -25 during a download or patch in the launcher is a different problem with its own fix, which is deleting the download cache.""",
+ items=[("Graphics card for 1080p gaming", s("graphics card rtx 5060"), "Older and integrated graphics are where this DirectX 12 crash shows up most"), ("1TB NVMe SSD", s("1tb nvme ssd m.2"), "The PC version wants about 115 GB free on an SSD, shader cache included"), ("Laptop cooling pad", s("laptop cooling pad gaming"), "Keeps a gaming laptop steady while the dedicated GPU does the work")]),
 dict(slug="iphone-alarm-tricks", cat="iPhone", date="2026-12-17", yt="kHgfxSlHfAA",
  seo_title="5 iPhone Alarm Tricks: Own Volume in iOS 27, Snooze Time",
  title="iPhone Alarm Tricks: A Separate Alarm Volume in iOS 27, Your Own Snooze Time, Sleeping In Once, Waking to a Song and a Timer That Stops Your Music",
