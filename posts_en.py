@@ -258,7 +258,7 @@ A. Error 403 is reported on the standalone PC client, and on Mac downloads. Cons
  items=[("1TB NVMe SSD", s("1tb nvme ssd m.2"), "Path of Exile 2 is a large install and patches much faster on an SSD"),
         ("Cat 6 Ethernet cable", s("cat 6 ethernet cable"), "A wired connection drops less often than Wi-Fi during big patch downloads"),
         ("Gaming mouse", s("gaming mouse wired"), "A comfortable mouse matters in a click-heavy action RPG")]),
-dict(slug="silver-palace-error-25", long=True, cat="Silver Palace", date="2026-12-16",
+dict(slug="silver-palace-error-25", yt="hFfR-5TS9pA", long=True, cat="Silver Palace", date="2026-12-16",
  seo_title="Silver Palace Error -25 on PC: 4 Launcher Fixes",
  title="Silver Palace Error -25 on PC: How to Fix a Launcher Download That Stalls or Sticks at 99%",
  desc="Silver Palace Error -25 means the PC launcher's download or patch has stalled. Open Game Settings next to Start Game, choose More Actions, then Delete Download Cache, and resume. If it comes back, keep 115 GB free on the install drive, run the launcher as administrator and use Repair Files. A bar that sits at 99% is usually still unpacking, so check disk activity before you cancel.",
