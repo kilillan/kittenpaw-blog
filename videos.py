@@ -37,9 +37,11 @@ VIDEOS = {
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
 PENDING = {
     "gta6-ssd-osusume": "-6346835893294772768",
+    "palworld-hosting-failed": "4266612872031651632",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
 PENDING_EN = {
     "silver-palace-ue-crash-fatal-error": "702640658063575894",
+    "windows-11-kb5135566-error-0x800f081f": "9162154393670077412",
 }
