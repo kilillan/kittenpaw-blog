@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="iphone-lock-screen-tricks", cat="iPhone", date="2026-12-18",
+dict(slug="iphone-lock-screen-tricks", cat="iPhone", date="2026-12-18", yt="e8TzoEHFC2Y",
  seo_title="5 iPhone Lock Screen Tricks: Clock Size, Controls, Count",
  title="iPhone Lock Screen Tricks: Stretch the Clock, Swap the Flashlight Button, Shuffle Your Wallpaper, Shrink Notifications to a Count and Block Control Center When Locked",
  desc="Five iPhone Lock Screen tricks: touch and hold the Lock Screen and tap Customize to drag the clock taller or swap the flashlight control; add a Photo Shuffle wallpaper in Settings, Wallpaper; show notifications as a Count in Settings, Notifications, Display As; and turn off Control Center under Allow Access When Locked in Settings, Face ID & Passcode. Steps and FAQs.",
