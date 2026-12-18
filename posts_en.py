@@ -339,7 +339,7 @@ A. Yes. Apple says setup needs an iPhone with iOS 16 or later and the TrueDepth 
  items=[("Replacement ear tips for AirPods Pro", s("airpods pro replacement ear tips"), "A fresh or different size tip is the fix when the fit test says the seal is poor"),
         ("Memory foam ear tips for AirPods Pro", s("memory foam ear tips airpods pro"), "Foam tips expand to fill the ear, which many people find seals better"),
         ("AirPods cleaning kit", s("airpods cleaning kit"), "Blocked speaker mesh is a common reason AirPods sound quiet or muffled")]),
-dict(slug="poe2-error-403-patching-server", long=True, cat="Path of Exile 2", date="2026-12-17",
+dict(slug="poe2-error-403-patching-server", yt="_jqguYCQ0rc", long=True, cat="Path of Exile 2", date="2026-12-17",
  seo_title="Path of Exile 2 Error 403 on PC: 4 Patcher Fixes",
  title="Path of Exile 2 Error 403 on PC: What to Do When the Patch Download Is Refused or Disconnects",
  desc="Path of Exile 2 Error 403 means the patch server refused the download, so your files are not damaged. Close the client and reopen it to resume the patch. If it sits at 0%, run PathOfExile.exe as administrator, then check the install with PackCheck.exe. If the standalone patcher keeps failing, install through Steam, which downloads from its own servers.",
