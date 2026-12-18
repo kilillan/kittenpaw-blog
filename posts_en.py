@@ -5,6 +5,75 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="iphone-lock-screen-tricks", cat="iPhone", date="2026-12-18",
+ seo_title="5 iPhone Lock Screen Tricks: Clock Size, Controls, Count",
+ title="iPhone Lock Screen Tricks: Stretch the Clock, Swap the Flashlight Button, Shuffle Your Wallpaper, Shrink Notifications to a Count and Block Control Center When Locked",
+ desc="Five iPhone Lock Screen tricks: touch and hold the Lock Screen and tap Customize to drag the clock taller or swap the flashlight control; add a Photo Shuffle wallpaper in Settings, Wallpaper; show notifications as a Count in Settings, Notifications, Display As; and turn off Control Center under Allow Access When Locked in Settings, Face ID & Passcode. Steps and FAQs.",
+ summary="To change the Lock Screen itself, touch and hold it and tap Customize: drag the bottom right corner of the clock to make it taller, or tap the Remove button on a control like the flashlight and add a different one. To stop anyone opening Control Center on a locked iPhone, go to Settings › Face ID & Passcode and turn off Control Center under Allow Access When Locked. To tidy notifications, go to Settings › Notifications and choose Count under Display As.",
+ body="""## The screen you see most and change least
+You look at your Lock Screen dozens of times a day, and for most people it still looks the way it did on day one. Three of the tricks here change how it looks, one changes how notifications sit on it, and the last one decides what a stranger can reach without your face or passcode. They follow the video's order, counting down from five. The steps come from Apple's iPhone User Guide pages "Create a custom iPhone Lock Screen" and "Turn on Lock Screen features on iPhone" (iOS 27), and Apple's support articles on changing your wallpaper and using notifications.
+A quick note on getting into edit mode, since two tricks start there: touch and hold the Lock Screen until Customize appears at the bottom. If nothing happens, Apple says to touch and hold again and enter your passcode.
+## 5. Make the clock taller
+Why bother: a bigger time is easier to read at a glance from across a desk, and it changes the whole look of a photo wallpaper.
+1. Touch and hold the Lock Screen
+2. Swipe to the Lock Screen you want to change and tap Customize
+3. Drag the bottom right corner of the clock down to increase its height
+4. Tap the time if you also want a different font or a more transparent look
+5. Tap Done
+- The options you see depend on the wallpaper. On iPhone 12 and later, Apple also offers wallpapers where the time adapts to your photo and your notifications
+## 4. Replace the flashlight button with something you use
+Why bother: the two controls at the bottom of the Lock Screen are the fastest buttons on the phone. If you never use one of them, it is wasting the best spot you have.
+1. Touch and hold the Lock Screen
+2. Tap Customize
+3. Tap the Remove button (the minus) on the control you want to replace, for example the flashlight
+4. Tap the Add button (the plus) that appears in its place
+5. Pick a different control, then tap Done
+You can do the same on the other side, or remove a control and leave the spot empty.
+## 3. A wallpaper that changes on its own
+Why bother: Photo Shuffle rotates through a set of your photos, so the Lock Screen stays fresh without you doing anything.
+1. Open Settings
+2. Tap Wallpaper
+3. Tap Add New Wallpaper
+4. Select Photo Shuffle from the top row of options
+5. Choose categories of photos such as People, Nature or Cities, or choose an album
+6. Choose a shuffle frequency: On Tap, On Lock, Hourly or Daily
+7. Tap Use Featured Photos or Use Album
+8. Tap Set as Wallpaper Pair, or tap Customize Home Screen to give the Home Screen its own look
+On Lock is the one used in the video: every time the iPhone locks, the next photo is waiting. To pick the pictures yourself, tap Select Photos Manually instead.
+- To change the frequency later, touch and hold the Lock Screen, tap Customize, then tap the More button
+## 2. Turn the notification pile into a number
+Why bother: a long list of alerts covers your wallpaper and shows everyone nearby what is going on. Count replaces the pile with a single line at the bottom of the screen.
+1. Open Settings
+2. Tap Notifications
+3. Under Display As, tap Count
+Apple describes the three choices like this:
+- Count shows the total number of notifications at the bottom of the screen. Tap the count to see them
+- Stack shows notifications stacked at the bottom of the screen, with the most recent one on top
+- List shows notifications in a list
+Nothing is deleted or muted. The alerts are all still there when you tap the count.
+## 1. Keep Control Center shut while the iPhone is locked
+Why bother: by default Control Center opens from the Lock Screen without Face ID or a passcode. Turning that off means the switches in it cannot be reached until the iPhone is unlocked.
+1. Open Settings
+2. Tap Face ID & Passcode (on an iPhone with Touch ID, tap Touch ID & Passcode)
+3. Find the section called Allow Access When Locked
+4. Turn off Control Center
+The same list covers other things that work from the Lock Screen, such as widgets and media playback controls. Apple's own summary of the trade off: turning off access keeps someone who has your iPhone from seeing personal information, but you lose the quick access yourself. After the change, Control Center still opens as normal once you unlock.
+## Model and version notes
+- The Customize steps, the resizable clock and swapping controls are described in Apple's iPhone User Guide for iOS 27
+- Photo Shuffle and Display As need iOS 16 or later
+- The 3D spatial scene wallpapers need an iPhone 12 or later
+- Touch ID models show Touch ID & Passcode in Settings instead of Face ID & Passcode
+- You can keep several Lock Screens. Touch and hold the Lock Screen, swipe to another one and tap it to switch
+## Frequently asked questions
+Q. How do I make the clock bigger on my iPhone Lock Screen?
+A. Touch and hold the Lock Screen and tap Customize. Drag the bottom right corner of the clock to increase its height, then tap Done. Tap the time first if you also want to change the font.
+Q. Can I remove the flashlight from the iPhone Lock Screen?
+A. Yes. Touch and hold the Lock Screen, tap Customize, then tap the Remove button on the flashlight control. Tap the Add button to put a different control there, or leave the spot empty, and tap Done.
+Q. How do I stop people opening Control Center on my locked iPhone?
+A. Go to Settings, tap Face ID & Passcode, and turn off Control Center under Allow Access When Locked. It still opens normally after you unlock the iPhone.""",
+ items=[("Privacy screen protector for iPhone", s("iphone privacy screen protector"), "Narrows the viewing angle so people beside you cannot read your Lock Screen notifications"),
+        ("MagSafe desk stand", s("magsafe phone stand desk"), "Holds the iPhone upright so the bigger clock and your shuffling wallpaper are easy to see"),
+        ("Phone lanyard and wrist tether", s("phone lanyard wrist tether anti theft"), "A simple way to keep the iPhone attached to you when you are out")]),
 dict(slug="silver-palace-ue-crash-fatal-error", long=True, cat="Silver Palace", date="2026-12-18",
  seo_title="UE-SilverPalace Game Has Crashed: 4 PC Fixes",
  title="The UE-SilverPalace Game Has Crashed and Will Close: How to Fix the Silver Palace Fatal Error on PC",
