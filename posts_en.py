@@ -2247,4 +2247,66 @@ A. They are all Social Club start-up failures with slightly different causes, su
  items=[("1TB NVMe SSD", s("1tb nvme ssd"), "Room for a clean reinstall and faster loading"),
         ("Xbox wireless controller for PC", s("xbox wireless controller pc"), "The easy way to drive and fly in GTA"),
         ("Wired gaming headset with mic", s("wired gaming headset with mic"), "For GTA Online voice chat")]),
+dict(slug="windows-11-kb5135566-error-0x800f081f", long=True, cat="Windows 11", date="2026-12-19",
+ seo_title="0x800f081f on KB5135566: Microsoft's Official Fix",
+ title="Error 0x800f081f: How to Fix the Windows 11 December Update (KB5135566) That Fails at 99%",
+ desc="Error 0x800f081f on the Windows 11 December 2026 update (KB5135566) is a known issue that Microsoft lists as mitigated. Retry the update so the automatic repair can run, and if it still fails open Settings › System › Recovery and choose Reinstall now under Fix problems using Windows Update. That repair keeps your apps, files and settings.",
+ summary="Quick fix for error 0x800f081f on KB5135566: plug the PC in, stay online and run Settings › Windows Update › Check for updates again, because Microsoft says affected devices now start an automatic repair through Windows Update. If it fails again, go to Settings › System › Recovery and under Fix problems using Windows Update select Reinstall now, then OK. Your apps, files and settings are kept. When it finishes, restart and check for updates once more.",
+ body="""## The short version of what went wrong
+The December 2026 security update for Windows 11, KB5135566, came out on December 8. On some PCs it downloads without trouble, starts installing, and then stops with error 0x800f081f. Often the progress counter climbs all the way to 99% before it gives up, and the same thing happens on every retry.
+Microsoft added this to its Windows release health page on December 11 under the title "December 2026 security update might fail with error 0x800f081f", and last updated the entry on December 16. Its status is Mitigated, which means there is a working way through it but the root cause has not been patched yet. Microsoft says a fix for the underlying problem is planned for a future Windows update.
+Everything below comes from that Microsoft entry and from Microsoft's support article on reinstalling the current version of Windows. I have kept to the steps Microsoft actually lists for this error.
+## Is your PC one of the affected ones?
+According to Microsoft, the PCs that hit this error had previously installed the October 2026 preview update, KB5127936. It affects Windows 11 versions 24H2, 25H2 and 26H2. Windows Server is not affected.
+To see whether that preview is on your PC:
+1. Open Settings
+2. Select Windows Update
+3. Select Update history
+4. Look for KB5127936 in the list, and for a failed entry for KB5135566
+You do not have to find KB5127936 to use the fixes. If KB5135566 fails with 0x800f081f, the steps are the same. Microsoft also notes that later updates fail on these PCs too, so waiting for next month's update will not get you past it.
+## Step 1: Retry so the automatic repair can run
+This is the least effort, and for many PCs it is now all that is needed. Microsoft's wording is that devices that run into this issue "now initiate an automatic repair through Windows Update, allowing updates to be installed successfully."
+1. Connect the PC to power and make sure it is online
+2. Open Settings › Windows Update
+3. Select Check for updates, or Retry if the failed update shows that button
+4. Leave the PC alone while it downloads and installs, then restart when asked
+Microsoft does not say how long the repair takes or what it looks like on screen, so give it time rather than cancelling it. If the update goes through, you are done.
+## Step 2: Use "Reinstall now" in Recovery
+If the update still fails, Microsoft's manual fix is the recovery option called Fix problems using Windows Update. Despite the name of the button, this is a repair, not a wipe. Microsoft describes it as reinstalling the same version of Windows already on your PC, repairing system files and components, and preserving your apps, files and settings.
+1. Keep the PC connected to power and to the internet for the whole process
+2. Select Start › Settings › System › Recovery
+3. Under Fix problems using Windows Update, select Reinstall now
+4. In the window that opens, choose whether the PC may restart automatically 15 minutes after the installation completes
+5. Select OK to start
+6. You are taken to the Windows Update page, where a repair version of the last update that installed successfully is downloaded and installed
+7. When it finishes, restart the PC if you did not allow the automatic restart
+It is still sensible to copy anything irreplaceable to an external drive or cloud storage first. Nothing in Microsoft's description says files are removed, but a backup costs little before any system repair.
+## Step 3: When the "Reinstall now" option is missing
+Two places to look, and two reasons it can be absent.
+- On the Windows Update page itself, a failed update can show the message "Reinstall your current version of Windows to repair system files and components" with its own Reinstall now link. It opens the same repair.
+- If the PC is managed by your work or school, Microsoft says the option might be unavailable. Devices enrolled in managed update services or with certain update policies do not get it. Ask your IT admin, who can repair or redeploy the device their own way.
+- The option also needs a reasonably current system: Windows 11 with the 2022 annual update or newer, with the February 2024 optional update or a later update installed. A PC that is failing the December 2026 update will normally be far past that.
+## Step 4: Restart and install the December update
+After the repair:
+1. Restart the PC
+2. Open Settings › Windows Update
+3. Select Check for updates
+4. Install what is offered. KB5135566 should now go through. You may be offered KB5143899 instead, an out-of-band update from December 11 that includes the December fixes and also repairs a Bluetooth calling problem introduced by KB5135566
+Check Update history afterwards to confirm the entry says it installed successfully.
+## What about DISM, SFC and clearing the update cache?
+Many guides for 0x800f081f tell you to run DISM and SFC, or to rename the SoftwareDistribution folder. Those are long-standing general remedies for this code, and they are not harmful. Microsoft does not list them for this particular December issue, though. The cause here is specific to PCs that took the October preview, and the listed remedy is the automatic repair, with Reinstall now as the manual route. I would go straight to those rather than spend an evening in Command Prompt.
+## Notes for different setups
+- Laptops: do the repair on mains power. Microsoft specifically says to keep the PC plugged in and online throughout.
+- Desktops: avoid starting the repair during a storm or on an unreliable outlet, since a power cut in the middle of a system reinstall is the last thing you want.
+- Metered or slow connections: the repair downloads a full repair version of the update, so it uses more data than a normal monthly patch.
+## Frequently asked questions
+Q. Will "Reinstall now" delete my files or programs?
+A. Microsoft says it reinstalls the same version of Windows and preserves your apps, files and settings. A backup beforehand is still a good habit.
+Q. Can I just skip KB5135566 and wait for the next update?
+A. Microsoft says affected devices fail to install the December update and later updates as well, so skipping it does not solve the problem. The repair is what clears it.
+Q. Has Microsoft fully fixed error 0x800f081f for this update?
+A. Not yet. As of the December 16 revision the issue is marked Mitigated: the automatic repair and the manual Reinstall now option get updates installing again, and a fix for the underlying cause is planned for a future update.""",
+ items=[("1TB portable SSD", s("1tb portable ssd usb-c"), "Copy your important files across before you run the repair"),
+        ("64GB USB 3.0 flash drive", s("64gb usb 3.0 flash drive"), "Handy for a quick backup or a Windows recovery drive"),
+        ("UPS battery backup for desktop PC", s("ups battery backup desktop pc"), "Keeps a desktop powered if the lights flicker during the reinstall")]),
 ]
