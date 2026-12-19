@@ -5,6 +5,71 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="iphone-17-tips-tricks", cat="iPhone", date="2026-12-19",
+ seo_title="5 iPhone 17 Tips and Tricks to Try First",
+ title="iPhone 17 Tips and Tricks: Set the Action Button, Stop Accidental Camera Opens, Find the Camera Control Settings Strip, Record With Dual Capture and Let Selfies Turn Wide",
+ desc="Five iPhone 17 tips and tricks to try first: choose what the Action button does in Settings, Action Button; make Camera Control need a Double Click in Settings, Camera, Camera Control; lightly press Camera Control twice for a strip of camera settings; record front and back at once with Dual Capture in Video mode; and turn on Auto Rotate with the Center Stage button so group selfies go landscape. Steps and FAQs.",
+ summary="New iPhone 17? Start with the buttons. Go to Settings › Action Button and swipe to the action you want, such as Flashlight. If the camera keeps opening by accident, go to Settings › Camera › Camera Control and tap Double Click. In the Camera app, lightly press Camera Control twice to open its settings strip, tap the Camera Controls button in Video mode and choose Dual Capture to film with both cameras, and on the front camera tap the Center Stage button and turn on Auto Rotate so group selfies switch to landscape on their own.",
+ body="""## Five things worth doing on day one
+A new iPhone 17 works fine out of the box, which is exactly why most of its newer hardware tricks go untouched. Two of the five below are about the physical buttons, and three live inside the Camera app. They are in the same order as the video, counting down to the one people tend to like most. Every step was checked against Apple's iPhone User Guide for iOS 27 (the pages on the Action button, the Camera Control, recording video and taking selfies) and Apple's support article on Center Stage.
+## 5. Decide what the Action button does
+Why it matters: the Action button sits above the volume buttons where the Ring/Silent switch used to be. Out of the box it only toggles Silent Mode, but it can launch something you use far more often.
+1. Open Settings
+2. Tap Action Button
+3. Swipe to the action you want. Its name appears below the dots
+4. If a Menu button appears under the action, tap it to pick from more options
+Apple's list of actions includes Silent Mode, Focus, Camera, Visual Intelligence, Flashlight, Voice Memo, Recognize Music, Translate, Magnifier, Controls, Shortcut, Accessibility and No Action. The video uses Flashlight.
+- For Controls, Shortcut and Accessibility you have to choose a specific option, otherwise the Action button does nothing
+- To use it afterwards, press and hold the Action button
+## 4. Make the camera need two clicks
+Why it matters: the Camera Control on the side of the phone opens the Camera app with one click. That is quick, and it is also easy to do by accident when you grab the phone or slide it into a pocket.
+1. Open Settings
+2. Tap Camera
+3. Tap Camera Control
+4. Tap Double Click
+From now on a single bump does nothing and two quick clicks open the camera. Tap Single Click on the same screen if you want the old behaviour back.
+## 3. Open the settings strip with two light presses
+Why it matters: the Camera Control is not just a shutter button. It can change camera settings without you reaching for the screen, which keeps the shot steady.
+1. Open the Camera app (click the Camera Control)
+2. Lightly press the Camera Control twice. This is a light press, not a full click. An overlay appears showing the settings available for that camera mode
+3. Slide your finger along the Camera Control to move through the settings, and lightly press to choose one
+4. Slide again to adjust it, for example to zoom
+- To choose which settings appear and in what order, go to Settings › Camera › Camera Control › Customize
+- A full click still takes the photo, so keep the pressure light while you are adjusting
+## 2. Record with the front and back cameras together
+Why it matters: Dual Capture puts your reaction in a small window on top of what the rear camera sees, in one video. It is handy for concerts, kids opening presents and travel clips.
+1. Open the Camera app
+2. Select Video mode
+3. Tap the Camera Controls button, then tap Dual Capture
+4. Tap the Record button to start
+5. To switch it off, tap the Dual Capture button
+Apple lists Dual Capture for supported models only, and the iPhone 17 family is where it arrived.
+## 1. Let group selfies turn wide by themselves
+Why it matters: the Center Stage front camera on iPhone 17 models and iPhone Air can zoom and rotate the frame based on who is in it. That means a landscape group selfie while you hold the phone upright, which is a far steadier grip.
+1. Open the Camera app
+2. Tap the camera chooser button to switch to the front camera
+3. Tap the Center Stage button
+4. Turn on Auto Rotate (and leave Auto Zoom on)
+Apple describes the two options like this:
+- Auto Zoom automatically expands the frame when a face is detected at the edge of the frame
+- Auto Rotate automatically rotates the frame to landscape to include more people in the frame
+When you first use Center Stage for photos, Auto Zoom is on and Auto Rotate is off, which is why most people never see the rotating trick. One thing to know: tapping the selfie zoom button or the change aspect ratio button yourself turns Center Stage off for that shot. Tap the Center Stage button and turn the two options back on to get it again.
+## Which iPhones these work on
+- Center Stage for selfies: Apple's requirements list iPhone 17, iPhone Air and iPhone 17 Pro, using the front camera
+- Dual Capture: supported models only. Check Apple's supported models list if you have an older iPhone
+- Camera Control and the Action button: Apple describes both as being on supported models. The iPhone 17 has both
+- Visual Intelligence as an Action button choice needs an iPhone that supports Apple Intelligence (iPhone 15 Pro, iPhone 15 Pro Max, or iPhone 16 and later)
+- Steps are from the iOS 27 version of the iPhone User Guide. Names can differ slightly on older iOS versions
+## Frequently asked questions
+Q. How do I change what the Action button does on iPhone 17?
+A. Open Settings and tap Action Button, then swipe to the action you want, such as Flashlight, Camera or Focus. If a Menu button appears, tap it to choose a specific option. Press and hold the Action button to use it.
+Q. How do I stop the camera opening by accident on iPhone 17?
+A. Go to Settings, tap Camera, tap Camera Control, then tap Double Click. The Camera Control then needs two clicks to open the Camera app instead of one.
+Q. How do I turn on Dual Capture on iPhone 17?
+A. Open Camera, select Video mode, tap the Camera Controls button and tap Dual Capture, then tap Record. The video shows the rear camera with the front camera in a smaller window. Tap the Dual Capture button to turn it off.""",
+ items=[("iPhone 17 case with a Camera Control cutout", s("iphone 17 case camera control cutout"), "Keeps the Camera Control and Action button easy to press while protecting a brand new phone"),
+        ("iPhone 17 tempered glass screen protector", s("iphone 17 tempered glass screen protector"), "Cheap insurance for a new screen, best fitted on day one"),
+        ("Phone tripod with MagSafe mount", s("magsafe phone tripod selfie stick"), "Holds the iPhone steady for Dual Capture videos and wide group selfies")]),
 dict(slug="iphone-lock-screen-tricks", cat="iPhone", date="2026-12-18", yt="e8TzoEHFC2Y",
  seo_title="5 iPhone Lock Screen Tricks: Clock Size, Controls, Count",
  title="iPhone Lock Screen Tricks: Stretch the Clock, Swap the Flashlight Button, Shuffle Your Wallpaper, Shrink Notifications to a Count and Block Control Center When Locked",
