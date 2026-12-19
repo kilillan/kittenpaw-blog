@@ -5,7 +5,7 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
-dict(slug="iphone-17-tips-tricks", cat="iPhone", date="2026-12-19",
+dict(slug="iphone-17-tips-tricks", cat="iPhone", date="2026-12-19", yt="tNYNmU45wkw",
  seo_title="5 iPhone 17 Tips and Tricks to Try First",
  title="iPhone 17 Tips and Tricks: Set the Action Button, Stop Accidental Camera Opens, Find the Camera Control Settings Strip, Record With Dual Capture and Let Selfies Turn Wide",
  desc="Five iPhone 17 tips and tricks to try first: choose what the Action button does in Settings, Action Button; make Camera Control need a Double Click in Settings, Camera, Camera Control; lightly press Camera Control twice for a strip of camera settings; record front and back at once with Dual Capture in Video mode; and turn on Auto Rotate with the Center Stage button so group selfies go landscape. Steps and FAQs.",
