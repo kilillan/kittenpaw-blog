@@ -139,7 +139,7 @@ A. Go to Settings, tap Face ID & Passcode, and turn off Control Center under All
  items=[("Privacy screen protector for iPhone", s("iphone privacy screen protector"), "Narrows the viewing angle so people beside you cannot read your Lock Screen notifications"),
         ("MagSafe desk stand", s("magsafe phone stand desk"), "Holds the iPhone upright so the bigger clock and your shuffling wallpaper are easy to see"),
         ("Phone lanyard and wrist tether", s("phone lanyard wrist tether anti theft"), "A simple way to keep the iPhone attached to you when you are out")]),
-dict(slug="silver-palace-ue-crash-fatal-error", long=True, cat="Silver Palace", date="2026-12-18",
+dict(slug="silver-palace-ue-crash-fatal-error", long=True, cat="Silver Palace", date="2026-12-18", yt="-mITkjQTZWg",
  seo_title="UE-SilverPalace Game Has Crashed: 4 PC Fixes",
  title="The UE-SilverPalace Game Has Crashed and Will Close: How to Fix the Silver Palace Fatal Error on PC",
  desc="\"The UE-SilverPalace Game has crashed and will close\" is a DirectX 12 crash in the PC version of Silver Palace. Run Quick Fix from Game Settings › More Actions in the launcher, set SilverPalaceClient-Win64-Shipping.exe to High performance in Windows graphics settings, close overlays, and if it still crashes add the DirectX 11 line to Engine.ini.",
