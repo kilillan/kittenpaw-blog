@@ -2374,4 +2374,66 @@ A. Not yet. As of the December 16 revision the issue is marked Mitigated: the au
  items=[("1TB portable SSD", s("1tb portable ssd usb-c"), "Copy your important files across before you run the repair"),
         ("64GB USB 3.0 flash drive", s("64gb usb 3.0 flash drive"), "Handy for a quick backup or a Windows recovery drive"),
         ("UPS battery backup for desktop PC", s("ups battery backup desktop pc"), "Keeps a desktop powered if the lights flicker during the reinstall")]),
+dict(slug="ace-combat-8-error-st-3100001", long=True, cat="Ace Combat 8", date="2026-12-20",
+ seo_title="Ace Combat 8 Error ST-3100001: The Official Fix",
+ title="Ace Combat 8 Error ST-3100001: Fix the Online Disconnect on PC by Syncing Your Windows Clock",
+ desc="Error ST-3100001 in ACE COMBAT 8: WINGS OF THEVE means the connection to the game server was interrupted, and the official fix is to sync the Windows clock. Open Settings › Time & language › Date & time and press Sync now under Additional settings, then restart the game. If it returns, keep the time automatic, force a resync and check you are on Windows 11 with the game on an SSD.",
+ summary="Quick fix for error ST-3100001: open Windows Settings › Time & language › Date & time and press Sync now under Additional settings, then restart ACE COMBAT 8. This is the fix Bandai Namco gives in its official troubleshooting guide. If the code comes back, turn on Set time automatically, restart Steam, and force a resync with w32tm /resync /force in Terminal (Admin). Also check the supported setup: Windows 11, with the game installed on an SSD.",
+ body="""## What ST-3100001 is telling you
+ST-3100001 shows up in ACE COMBAT ONLINE, the multiplayer side of ACE COMBAT 8: WINGS OF THEVE. Players usually meet it while a mission is loading, right after picking an aircraft, and it sends them back out of the session.
+Bandai Namco's official troubleshooting guide on the Steam forums describes it as a generic error that appears when the connection to the game server is interrupted. That sounds like a network fault, and sometimes it is, but the guide points at something much more specific: the clock on your PC. The developer also published a short Steam news post titled "About Error Code: ST-3100001" with the same single instruction, which is to synchronize the time on Windows and test the game again.
+Why would a clock matter? Online services check that the time on your machine roughly matches theirs when they set up a secure session. If your PC has drifted, the session can be rejected or dropped even though your internet is fine. In the Steam thread where players first worked this out, the person who found it had a clock that was only about two minutes behind.
+## Fix 1: Sync the clock from Settings
+This is the official step, and it takes about ten seconds.
+1. Close the game
+2. Open Windows Settings
+3. Select Time & language
+4. Select Date & time
+5. Under Additional settings, select Sync now
+6. Wait for the tick to appear next to the button, then start the game again
+If Sync now is greyed out, the Set time automatically switch above it is probably off. Turn it on first (Fix 2) and the button will work.
+## Fix 2: Stop the clock drifting again
+Syncing once fixes today's session. Keeping automatic time on stops the error coming back next week.
+1. On the same Date & time page, turn on Set time automatically
+2. Turn on Set time zone automatically as well, or check that the Time zone shown is really yours
+3. Exit Steam completely: in the Steam window choose Steam › Exit, rather than just closing the window
+4. Open Steam again and launch the game
+A wrong time zone is easy to miss. The clock in the taskbar can look right to you while the PC is actually reporting a time that is an hour or more out.
+## Fix 3: Force a resync from Terminal
+Use this when Sync now reports that it failed, or when the error returns even though the clock looks correct.
+1. Right-click the Start button
+2. Select Terminal (Admin) and accept the prompt
+3. Type w32tm /resync /force and press Enter
+4. Look for the message that the command completed successfully
+To see how far out your clock is, players in the Steam thread used this command, which compares your PC with Microsoft's time server ten times and prints the offset:
+- w32tm /stripchart /computer:time.windows.com /samples:10 /dataonly
+An offset of a fraction of a second is normal. If you see tens of seconds or more, the clock was your problem. If the resync command refuses to run, set the time by hand on the Date & time page (turn off Set time automatically, select Change, enter the exact time, then turn automatic time back on).
+## Fix 4: Check you are on a supported setup
+The same official guide lists two requirements for stable matchmaking that are worth ruling out.
+- Windows 11 is the only officially supported operating system. Bandai Namco says Windows 10, Linux and SteamOS are outside the scope of support and may cause matchmaking errors or disconnects
+- Install the game on an SSD. The guide says a hard drive install can cause loading delays and stuttering, and a slow load into an online mission is exactly where sessions tend to drop
+To move the game without downloading it again:
+1. In your Steam Library, right-click ACE COMBAT 8: WINGS OF THEVE
+2. Select Properties
+3. Select Installed Files
+4. Select Move install folder and pick a library on your SSD
+## If the clock is right and the error still appears
+Some players report ST-3100001 with a correct clock. In that case it is back to being what the guide calls it, a generic interrupted connection, and the usual suspects apply.
+- Check the game's official channels for server maintenance before changing anything on your side
+- Restart your router and, if you can, play on a wired connection
+- Turn off any VPN while you play online
+- Related codes are different problems. ST-3200001, for example, was not helped by the clock fix for the players who tried it
+If nothing here helps, Bandai Namco asks players to post their PC specifications and the details of the issue in the official bug report thread linked from the troubleshooting guide.
+## A note on desktops that lose time
+If your clock is wrong again every time you switch the PC on at the wall, the small coin battery on the motherboard (usually a CR2032) may be running flat. It keeps the clock ticking while the PC has no power. Replacing it is a five minute job on most desktops, and automatic time will cover for it in the meantime as long as you are online when Windows starts.
+## Frequently asked questions
+Q. Is ST-3100001 a ban or an account problem?
+A. No. The official guide describes it as a generic error shown when the connection to the game server is interrupted. It is not tied to your account.
+Q. My clock looks correct. Should I still press Sync now?
+A. Yes. The taskbar only shows hours and minutes, and a clock that is a minute or two out looks fine at a glance. One player fixed this error with a clock that was about two minutes behind.
+Q. Does this fix work on Steam Deck?
+A. The Windows steps do not apply there, and Bandai Namco lists SteamOS and Linux as outside its supported setups, where matchmaking errors and disconnects can occur.""",
+ items=[("1TB NVMe SSD", s("1tb nvme ssd m.2"), "The official guide says to install the game on an SSD, not a hard drive"),
+        ("CR2032 motherboard battery", s("cr2032 battery"), "A desktop clock that keeps drifting usually means this coin cell is flat"),
+        ("Cat 6 Ethernet cable", s("cat 6 ethernet cable"), "A wired connection drops online sessions less often than Wi-Fi")]),
 ]
