@@ -2387,7 +2387,7 @@ A. They are all Social Club start-up failures with slightly different causes, su
  items=[("1TB NVMe SSD", s("1tb nvme ssd"), "Room for a clean reinstall and faster loading"),
         ("Xbox wireless controller for PC", s("xbox wireless controller pc"), "The easy way to drive and fly in GTA"),
         ("Wired gaming headset with mic", s("wired gaming headset with mic"), "For GTA Online voice chat")]),
-dict(slug="windows-11-kb5135566-error-0x800f081f", long=True, cat="Windows 11", date="2026-12-19",
+dict(slug="windows-11-kb5135566-error-0x800f081f", long=True, cat="Windows 11", date="2026-12-19", yt="9SY1u2fSKIs",
  seo_title="0x800f081f on KB5135566: Microsoft's Official Fix",
  title="Error 0x800f081f: How to Fix the Windows 11 December Update (KB5135566) That Fails at 99%",
  desc="Error 0x800f081f on the Windows 11 December 2026 update (KB5135566) is a known issue that Microsoft lists as mitigated. Retry the update so the automatic repair can run, and if it still fails open Settings › System › Recovery and choose Reinstall now under Fix problems using Windows Update. That repair keeps your apps, files and settings.",

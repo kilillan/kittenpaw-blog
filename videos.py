@@ -33,16 +33,15 @@ VIDEOS = {
     "silver-palace-ps5-data-link": "x3PYtFEIvUU",
     "aot3-steam-controller-not-working": "i_-GUGjCRg4",
     "palworld-hosting-failed": "BxOXzJhdtvc",
+    "windows11-kb5135566-0x800f081f": "jBUGllkuMXE",
 }
 
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
 PENDING = {
     "gta6-ssd-osusume": "-6346835893294772768",
-    "windows11-kb5135566-0x800f081f": "-1277284290677488094",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
 PENDING_EN = {
-    "windows-11-kb5135566-error-0x800f081f": "9162154393670077412",
     "ace-combat-8-error-st-3100001": "4621923630771752038",
 }
