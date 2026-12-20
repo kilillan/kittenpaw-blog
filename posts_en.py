@@ -5,6 +5,81 @@ AMZ = "&tag=kittenpaw23-20"
 def s(q): return "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + AMZ
 
 EN_POSTS = [
+dict(slug="airpods-pro-3-tips", cat="AirPods", date="2026-12-20",
+ seo_title="5 AirPods Pro 3 Tips Every New Owner Needs",
+ title="AirPods Pro 3 Tips for New Owners: Rename Them, Hang Up From the Stem, Swipe for Volume, Get Left Behind Alerts and Track Your Heart Rate",
+ desc="Five AirPods Pro 3 tips for new owners: rename them in Settings, choose whether one press or two ends a call, change volume by swiping the stem, turn on Notify When Left Behind in Find My, and see your heart rate in the Fitness app during a workout. Exact menu paths checked against Apple's AirPods User Guide, with model notes and FAQs.",
+ summary="Just unboxed AirPods Pro 3? Wear them, then open Settings and tap their name near the top: tap the current name to rename them, and tap End Call to choose Press Once or Press Twice. Swipe lightly up or down on the stem for volume. In the Find My app go to Devices › your AirPods › Notify When Left Behind. For heart rate, open the Fitness app, tap the Workout tab and start a workout.",
+ body="""## Start here if they are still in the box
+AirPods Pro 3 pair in seconds, and that is where most people stop. These five tips take a few minutes in total and cover the things new owners ask about most: what they are called, how calls work, volume without your phone, not losing them, and the heart rate sensor that is new to this model. Every step below was checked against Apple's AirPods User Guide and support articles, which currently cover iOS 27. Put the AirPods in your ears and connect them first, because their settings only show up while they are connected.
+- Tip 5: rename them
+- Tip 4: mute or hang up from the stem
+- Tip 3: volume with a swipe
+- Tip 2: an alert when you leave them behind
+- Tip 1: heart rate during workouts (AirPods Pro 3 only)
+## Tip 5: Give your AirPods their own name
+Why bother: the name is what you see in Bluetooth lists, Find My and the battery pop-up. In a home with more than one pair, a clear name saves you from connecting to the wrong ones.
+1. Wear your AirPods and make sure they are connected to your iPhone
+2. Open Settings
+3. Tap the name of your AirPods near the top of the screen
+4. Tap the current name, then enter a new one
+Apple notes that if you are signed in to the same Apple Account on your other devices, the new name shows up there as well.
+## Tip 4: Mute or end a call without touching your phone
+Why bother: on a call, the stem is a remote. Out of the box, Apple's defaults are press once to mute or unmute, and double-press the stem to end the call. If you would rather hang up with a single press, you can swap them.
+1. With your AirPods connected, open Settings
+2. Tap the name of your AirPods near the top of the screen
+3. Tap Mute & Unmute or End Call. If you do not see them, tap Controls & Gestures first
+4. Choose Press Once or Press Twice
+You only need to change one of the two. Apple says the other setting switches to the remaining option automatically. These call controls are listed for AirPods 3, AirPods 4, AirPods 5 and every AirPods Pro.
+## Tip 3: Change the volume by swiping the stem
+Why bother: no phone, no watch, no voice command. AirPods Pro 3 have a touch control on the stem of both AirPods.
+1. With audio playing, lightly swipe up on the stem of either AirPod to turn the volume up
+2. Lightly swipe down to turn it down
+If the swipe triggers too easily, or you want it off altogether:
+1. Open Settings
+2. Tap Accessibility, then tap AirPods
+3. Find Volume Swipe. Turn it off to stop volume changes from swipes, or pick a different swipe length from the options below it
+On the same screen you can also adjust Press Speed and Press and Hold Duration. Apple lists Volume Swipe for AirPods Pro 2, AirPods Pro 3 and AirPods 5 with Wireless Charging Case.
+## Tip 2: Get an alert when you walk away without them
+Why bother: Notify When Left Behind sends a notification to your iPhone when you leave your AirPods somewhere, which is far easier than hunting for them later.
+First make sure the Find My network is on, because the alert depends on it:
+1. Wear your AirPods and open Settings
+2. Tap the name of your AirPods near the top of the screen
+3. Scroll down and turn on Find My Network. If you do not see it, tap Find My first
+Then switch on the alert:
+1. Open the Find My app
+2. Tap Devices, then select your AirPods
+3. Tap Notify When Left Behind and turn it on
+You can add a trusted location, such as home, so you are not alerted there. Notifications for the Find My app need to be allowed. Apple lists this for AirPods 3, AirPods 4 with Active Noise Cancellation, AirPods 5 with Wireless Charging Case, every AirPods Pro and AirPods Max.
+## Tip 1: See your heart rate during a workout
+Why bother: AirPods Pro 3 have sensors that measure your heart rate and calories burned during workouts, and they send that to your iPhone. This is the one tip here that only works on AirPods Pro 3.
+1. Connect your AirPods Pro 3 and wear at least one
+2. Open the Fitness app on your iPhone
+3. Tap the Workout tab and start a workout
+4. Your heart rate appears as you exercise. End the workout in the app to stop, and find the results in the Summary tab
+Good to know:
+- Heart rate monitoring is on by default. To turn it off, open Settings, tap the name of your AirPods, then turn off Heart Rate. If you do not see Heart Rate, tap Privacy first
+- Third-party workout apps can use it too. The first time, you are asked for permission to read heart rate and record workouts
+- If you also wear an Apple Watch, Apple says the most reliable source is used
+- Dashes or dimmed numbers mean a poor reading. Check the fit and the connection. Apple also suggests keeping the AirPods clean
+- To look back later, open the Health app and go to Browse › Heart › Heart Rate
+## Which AirPods get which tip
+- Rename: every AirPods model
+- Mute and End Call presses: AirPods 3, AirPods 4, AirPods 5 and AirPods Pro
+- Volume Swipe: AirPods Pro 2, AirPods Pro 3 and AirPods 5 with Wireless Charging Case
+- Notify When Left Behind: AirPods 3, AirPods 4 with Active Noise Cancellation, AirPods 5 with Wireless Charging Case, AirPods Pro and AirPods Max
+- Heart rate: AirPods Pro 3 only
+## Frequently asked questions
+Q. Do I need an Apple Watch to see my heart rate with AirPods Pro 3?
+A. No. Apple's steps only use the iPhone: connect the AirPods Pro 3, open the Fitness app, tap the Workout tab and start a workout. If you do wear an Apple Watch as well, the most reliable heart rate source is used.
+Q. Why can't I find End Call or Mute & Unmute in my AirPods settings?
+A. The AirPods have to be connected, and on some versions the options sit one level down. Open Settings, tap the name of your AirPods, then tap Controls & Gestures.
+Q. Why did I not get an alert when I left my AirPods behind?
+A. Notify When Left Behind needs the Find My network turned on for the AirPods, notifications allowed for the Find My app, and it does not alert you at a trusted location you have set.
+""",
+ items=[("AirPods Pro 3 case cover with carabiner", s("airpods pro 3 case cover with carabiner"), "Clips the case to a bag or belt loop, a simple backup to the left behind alert"),
+        ("Replacement ear tips for AirPods Pro 3", s("airpods pro 3 replacement ear tips"), "A fresh, well fitting tip helps with seal, comfort and steady heart rate readings"),
+        ("Earbud cleaning kit", s("airpods cleaning kit"), "Apple suggests keeping AirPods clean for better heart rate readings")]),
 dict(slug="iphone-17-tips-tricks", cat="iPhone", date="2026-12-19", yt="tNYNmU45wkw",
  seo_title="5 iPhone 17 Tips and Tricks to Try First",
  title="iPhone 17 Tips and Tricks: Set the Action Button, Stop Accidental Camera Opens, Find the Camera Control Settings Strip, Record With Dual Capture and Let Selfies Turn Wide",
