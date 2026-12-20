@@ -2511,4 +2511,68 @@ A. The Windows steps do not apply there, and Bandai Namco lists SteamOS and Linu
  items=[("1TB NVMe SSD", s("1tb nvme ssd m.2"), "The official guide says to install the game on an SSD, not a hard drive"),
         ("CR2032 motherboard battery", s("cr2032 battery"), "A desktop clock that keeps drifting usually means this coin cell is flat"),
         ("Cat 6 Ethernet cable", s("cat 6 ethernet cable"), "A wired connection drops online sessions less often than Wi-Fi")]),
+dict(slug="ace-combat-8-error-01-crash", long=True, cat="Ace Combat 8", date="2026-12-21",
+ seo_title="Ace Combat 8 Error 01 Crash: Official Workarounds",
+ title="Ace Combat 8 Error 01 Crash on PC: The Official Workarounds, in the Order Worth Trying",
+ desc="Error 01 crashes in ACE COMBAT 8: WINGS OF THEVE on PC have no single confirmed fix yet, but Bandai Namco has published four things that can reduce them: set Async Compute to OFF in the SYSTEM menu, raise Windows virtual memory (32 GB or more with 16 GB of RAM, 16 GB or more with 32 GB of RAM), update the game to Ver. 1.02.000 and Windows past 23H2, and install the recommended GPU driver with RAM plus free SSD space of at least 48 GB.",
+ summary="Quick fix for Error 01: in ACE COMBAT 8, open the SYSTEM menu and set Async Compute to OFF, the option Bandai Namco added for players who are crashing. Then raise Windows virtual memory to the official figures (32 GB or more if you have 16 GB of RAM, 16 GB or more if you have 32 GB), make sure the game is on Ver. 1.02.000 and Windows is newer than 23H2, and install the GPU driver the game recommends at launch. Bandai Namco has not published one guaranteed fix, so work through all four.",
+ body="""## First, an honest status report
+Error 01 is the crash box PC players of ACE COMBAT 8: WINGS OF THEVE have been posting about since launch. Reports on the Steam forums describe it appearing as an unexpected error with the number 01, sometimes after 40 minutes to an hour of play, sometimes in a cutscene, and sometimes while sitting in a menu.
+Bandai Namco has not published a definition of Error 01 or a single fix for it. In the official troubleshooting guide the code only appears as an example of what to write in a bug report. What the developers have published is a series of product notices about PC crashes in general, each with one concrete thing to try, plus two patches aimed at memory use. This page collects those in one place and sorts them by effort.
+So treat the list below as official workarounds for the crashes Error 01 belongs to. None is promised to end it on every PC.
+## 1. Switch Async Compute off
+This is the quickest change, and it happens inside the game.
+1. Start ACE COMBAT 8 and open the SYSTEM menu
+2. Find Async Compute
+3. Set it to OFF
+4. Keep playing and see whether the crash returns
+The option arrived on the Steam version with update Ver. 1.01.002 in October. In its third product notice (November 1), Bandai Namco said players experiencing crashes may see improvements by changing this setting to OFF.
+If the option is greyed out, the notice explains that it is only available on graphics cards suitable for Async Compute. In that case there is nothing to change here, so move on.
+## 2. Give Windows more virtual memory
+The second product notice (October 16) says that increasing total available memory, meaning RAM plus Windows virtual memory, can reduce the frequency of certain memory-related crashes. It gives two figures.
+- 16 GB of RAM: set virtual memory to 32 GB or more
+- 32 GB of RAM: set virtual memory to 16 GB or more
+The notice does not spell out the Windows menu path, so here is the standard one in Windows 11.
+1. Open Settings › System › About
+2. Select Advanced system settings
+3. On the Advanced tab, under Performance, select Settings
+4. Open the Advanced tab and, under Virtual memory, select Change
+5. Clear Automatically manage paging file size for all drives
+6. Select the SSD the paging file should live on
+7. Select Custom size and enter the size in megabytes in both boxes: 32768 for 32 GB, 16384 for 16 GB
+8. Select Set, then OK, and restart the PC
+The drive needs that much free space on top of what is already used. Bandai Namco calls this a temporary workaround, not a permanent solution.
+The later troubleshooting guide (November 30) words it more loosely: virtual memory should be set to Automatically manage paging file size for all drives, or allocated with sufficient capacity. If you would rather not set a custom size, make sure automatic management is on and the drive has plenty of room to grow into.
+## 3. Bring the game and Windows up to date
+Two of the official posts are about versions.
+- Game: update Ver. 1.02.000 released on December 1 (JST). The fourth product notice says it optimized shader-related memory usage to improve stability, and the patch notes list reduced memory usage for the application. Steam normally installs it on its own. If the game has been left open for days, exit it and let Steam update
+- Windows: the fifth product notice (December 7) says players on older versions of Windows, such as 23H2, may see improvements by updating to the latest version through Windows Update
+To see which Windows version you have, press the Windows key and R together, type winver and press Enter. To update, open Settings › Windows Update and select Check for updates. A feature update to a newer version is offered there when your PC is eligible.
+## 4. Driver, drive and free space
+These come from the Basic Troubleshooting section of the official guide.
+- Graphics driver: if a driver warning appears when the game starts, follow it to the recommended version. For NVIDIA cards the guide says to install the recommended Game Ready Driver through GeForce Experience or the NVIDIA App. For AMD cards it says to use AMD Software: Adrenalin Edition
+- Free space: the combined total of your system RAM and the free space on the SSD where the game is installed should be at least 48 GB. With 16 GB of RAM that means 32 GB or more free on that SSD
+- SSD: the guide says to install the game on a high-speed SSD
+- Operating system: Windows 11 is the officially supported OS
+## What the notices do not say
+A few things turn up in forum threads and on third-party sites that the official posts do not back up, at least not yet.
+- No notice says that reinstalling the game fixes Error 01
+- No notice asks you to roll back to an old graphics driver. The official line is the recommended version shown at launch
+- No notice names a single cause. Memory is the common thread in the workarounds and both patches, and that is as far as the official explanation goes
+## Still crashing? Send a useful report
+The troubleshooting guide links to an official bug report thread and gives a format for it. Reports with details are the ones that can be acted on. Include:
+- Windows edition and version (for example Windows 11 64-bit and the version number from winver)
+- CPU, graphics card and driver version, and how much RAM you have
+- What happened and where, such as the mission, cutscene or menu, and roughly how long you had been playing
+- Whether Async Compute was ON or OFF and how virtual memory is set
+## Frequently asked questions
+Q. What does Error 01 mean in Ace Combat 8?
+A. Bandai Namco has not published a definition. Players report it as a crash on PC, and the official notices treat these crashes as largely memory-related, which is why the workarounds focus on Async Compute, virtual memory and updates.
+Q. Is there a patch that fixes Error 01?
+A. Not one that is confirmed to end it. Ver. 1.01.002 added the Async Compute option and Ver. 1.02.000 reduced memory usage, and a further crash notice followed in December, so keep the game updated.
+Q. Will adding more RAM help?
+A. It raises the total memory the official notice talks about, and the virtual memory figures get smaller as RAM goes up (16 GB or more at 32 GB of RAM). Bandai Namco has not said that any amount of RAM removes the crash completely.""",
+ items=[("32GB DDR5 RAM kit (2 x 16GB)", s("32gb ddr5 ram kit 2x16gb"), "More RAM raises the total memory the official notice says reduces memory crashes"),
+        ("32GB DDR4 RAM kit (2 x 16GB)", s("32gb ddr4 ram kit 2x16gb"), "The same upgrade for older DDR4 motherboards. Check which type your board takes"),
+        ("1TB NVMe SSD", s("1tb nvme ssd m.2"), "Room for the game, the 48 GB free-space guideline and a larger paging file")]),
 ]
