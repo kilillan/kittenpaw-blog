@@ -2575,4 +2575,61 @@ A. It raises the total memory the official notice talks about, and the virtual m
  items=[("32GB DDR5 RAM kit (2 x 16GB)", s("32gb ddr5 ram kit 2x16gb"), "More RAM raises the total memory the official notice says reduces memory crashes"),
         ("32GB DDR4 RAM kit (2 x 16GB)", s("32gb ddr4 ram kit 2x16gb"), "The same upgrade for older DDR4 motherboards. Check which type your board takes"),
         ("1TB NVMe SSD", s("1tb nvme ssd m.2"), "Room for the game, the 48 GB free-space guideline and a larger paging file")]),
+dict(slug="conan-exiles-enhanced-crash-on-load", long=True, cat="Conan Exiles", date="2026-12-22",
+ seo_title="Conan Exiles Enhanced Crash on Load: 4 PC Fixes",
+ title="Conan Exiles Enhanced Crash on Load After the December Update: 4 Fixes for the Black Screen on PC",
+ desc="Conan Exiles Enhanced crashing on load with a black screen after the BattlEye prompt is usually fixed by updating to the newest build (the main menu should show Revision 2202513 or newer) and renaming modlist.txt in the ConanSandbox\\Mods folder so the game starts without mods. If it still closes, verify the game files in Steam, update the graphics driver, and end a stuck black-screen launch from Task Manager.",
+ summary="Quick fix for the crash on load: let Steam update Conan Exiles Enhanced, then open the game folder (Steam › right-click Conan Exiles › Manage › Browse local files), go to ConanSandbox › Mods and rename modlist.txt to modlist.old. The game then starts without loading mods, which is what trips it after the December 10 update. Still closing? Run Verify integrity of game files, update the graphics driver, and if the screen just stays black, end the Conan Exiles task with Ctrl + Shift + Esc and launch again.",
+ body="""## What players are seeing
+Since the update of December 10, 2026, a lot of PC players report the same sequence when they start Conan Exiles Enhanced: the BattlEye prompt appears, the splash screen shows, the screen goes black, and the game drops back to the desktop. There is no error code and often no message at all, which is why it gets searched as a crash on load or a black screen on startup.
+The reports are concentrated among players who use mods. Funcom acknowledged problems after the update, asked players to check which revision they were on, and said it was looking into the mod-related crashes. A follow-up patch arrived on December 11. Funcom has not confirmed in writing that every mod works again, so the steps below start with the official check and then remove mods from the picture.
+## Check 1: Are you on the newest build?
+1. Close the game and let Steam finish any Conan Exiles download in the Downloads page
+2. If nothing is downloading, exit Steam completely and open it again. That forces a fresh update check
+3. Start the game and look at the revision number shown on the main menu
+4. It should read 2202513 or a newer number
+Revision 2202513 is the number Funcom told players to look for after the December 10 update. An older number means the update did not finish, and that alone can cause a crash or a failed server connection.
+If the crash happens before you ever reach the main menu, skip to the next section and come back to this check once the game opens.
+## Check 2: Start without mods by renaming modlist.txt
+This is the step most affected players say got them back in. Third-party guides also list it among Funcom's own startup-crash steps for the Enhanced version, but Funcom has not announced it as the fix for this specific update, so treat it as a well-tested workaround.
+1. In your Steam Library, right-click Conan Exiles
+2. Select Manage, then Browse local files
+3. Open the ConanSandbox folder, then the Mods folder
+4. Find modlist.txt and rename it to modlist.old
+5. Start the game
+In a default install the full location is steamapps\\common\\Conan Exiles\\ConanSandbox\\Mods\\modlist.txt inside your Steam library.
+Why it works: the game reads that file at startup and loads every mod listed in it. With the file renamed there is nothing to load, so a mod that no longer matches the new build cannot crash the launch. Renaming is better than deleting because you can change the name back later and keep your load order.
+## Putting your mods back
+Once the game opens without mods, the goal is to find the one that fails.
+1. Let Steam update your subscribed Workshop mods first
+2. Use the MODS button in the main menu to enable a few mods at a time, in their original order
+3. Restart and test after each small group
+4. When the crash comes back, the last group you added contains the problem mod. Leave it off until its author updates it
+One thing to know for multiplayer: the server decides which mods are needed. If you play on a private or dedicated server that still lists a broken mod, you will keep crashing or failing to join until the server admin removes or updates it. Admins have the same file on the server side, in the dedicated server's ConanSandbox\\Mods folder.
+## Check 3: Verify the game files
+If the game closes even with no mod list, check the installation before doing anything drastic.
+1. In Steam, right-click Conan Exiles and select Properties
+2. Open Installed Files
+3. Select Verify integrity of game files
+4. Wait for the scan, let Steam download anything it flags, then start the game
+Steam replaces only the files that are missing or damaged. A full reinstall downloads everything again and has not been shown to help with this crash, so verify first.
+## Check 4: Graphics driver and the stuck black screen
+Two more items from the standard startup list for the Enhanced version.
+- Update your graphics driver from the NVIDIA app, AMD Software: Adrenalin Edition, or Intel's driver tool. The Enhanced version runs on DirectX 12 and is much less forgiving of old drivers than the original game
+- If the screen stays black and nothing else happens, the launch is stuck. Press Ctrl + Shift + Esc to open Task Manager, select Conan Exiles, choose End task, and start the game again
+If you see the message "DirectX 12 is not supported on your system", that is a different problem from this crash: it points to the driver or the graphics card. On a laptop, open Windows Settings › System › Display › Graphics and set Conan Exiles to use the dedicated GPU.
+## If you play on official servers
+After the December 10 update, community reports say Funcom rolled the official servers back to a point shortly before the update because some characters were lost. If your character or base looks older than you remember, that rollback is the likely reason, and no step on this page will change it.
+## A fallback while you wait
+Steam still offers the original game as a separate branch: right-click Conan Exiles › Properties › Betas, and choose Conan Exiles Legacy. It is useful as a test, because if Legacy runs, your PC and drivers are fine and the problem is the Enhanced build or its mods. Keep in mind that Legacy can only connect to Legacy servers.
+## Frequently asked questions
+Q. Will renaming modlist.txt delete my mods or my save?
+A. No. The file is only a list of which mods to load and in what order. Your subscribed mods stay in the Steam Workshop folder and your saves stay in the Saved folder. Rename the file back to modlist.txt to restore the list.
+Q. The game crashes on load and I have never used mods. What now?
+A. Go straight to verifying the game files and updating the graphics driver, and confirm the main menu shows Revision 2202513 or newer. If it still closes, test the Conan Exiles Legacy branch to rule out your PC, then report it on the Funcom forums with your revision number.
+Q. Is there an official fix for the December crash?
+A. Funcom released a follow-up patch on December 11 and said it was investigating mod-related crashes. It has not published a statement that every mod works again, so keeping the game updated and adding mods back in small groups is the reliable approach for now.""",
+ items=[("1TB NVMe SSD", s("1tb nvme ssd m.2"), "The Enhanced version expects an SSD. Moving it off a hard drive shortens the long load where the crash happens"),
+        ("32GB DDR4 RAM kit (2 x 16GB)", s("32gb ddr4 ram kit 2x16gb"), "16 GB is the minimum for the Enhanced version, and a heavy mod list uses far more"),
+        ("Graphics card with 8GB VRAM or more", s("graphics card 8gb vram"), "The minimum spec asks for 8 GB of video memory, which older cards do not have")]),
 ]

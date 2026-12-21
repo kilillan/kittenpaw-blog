@@ -36,6 +36,7 @@ LABELS = {
     "aot3-steam-controller-not-working": ("反応しない", "進撃の巨人3 Steam コントローラー"),
     "palworld-hosting-failed": ("ホスティング失敗", "パルワールド PS5・PC マルチプレイ"),
     "ace-combat-8-st-3100001-steam": ("ST-3100001", "エースコンバット8 Steam版の直し方"),
+    "layton-jouki-update-102": ("ver.1.0.2", "蒸気の新世界 Switch版の変更点"),
     "windows11-kb5135566-0x800f081f": ("0x800f081f", "12月の更新が99%で失敗する時"),
     "ps5-nw-102261-2": ("NW-102261-2", "サーバーに接続できない時の直し方"),
     "win11-update-error-0x800f0993": ("0x800f0993", "Windows 11 更新エラー"),
