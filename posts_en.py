@@ -2449,7 +2449,7 @@ A. Not yet. As of the December 16 revision the issue is marked Mitigated: the au
  items=[("1TB portable SSD", s("1tb portable ssd usb-c"), "Copy your important files across before you run the repair"),
         ("64GB USB 3.0 flash drive", s("64gb usb 3.0 flash drive"), "Handy for a quick backup or a Windows recovery drive"),
         ("UPS battery backup for desktop PC", s("ups battery backup desktop pc"), "Keeps a desktop powered if the lights flicker during the reinstall")]),
-dict(slug="ace-combat-8-error-st-3100001", long=True, cat="Ace Combat 8", date="2026-12-20",
+dict(slug="ace-combat-8-error-st-3100001", long=True, cat="Ace Combat 8", date="2026-12-20", yt="jX8T3HBjdvM",
  seo_title="Ace Combat 8 Error ST-3100001: The Official Fix",
  title="Ace Combat 8 Error ST-3100001: Fix the Online Disconnect on PC by Syncing Your Windows Clock",
  desc="Error ST-3100001 in ACE COMBAT 8: WINGS OF THEVE means the connection to the game server was interrupted, and the official fix is to sync the Windows clock. Open Settings › Time & language › Date & time and press Sync now under Additional settings, then restart the game. If it returns, keep the time automatic, force a resync and check you are on Windows 11 with the game on an SSD.",

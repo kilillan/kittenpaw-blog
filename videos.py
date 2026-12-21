@@ -34,16 +34,15 @@ VIDEOS = {
     "aot3-steam-controller-not-working": "i_-GUGjCRg4",
     "palworld-hosting-failed": "BxOXzJhdtvc",
     "windows11-kb5135566-0x800f081f": "jBUGllkuMXE",
+    "ace-combat-8-st-3100001-steam": "UjJb_Hs88VI",
 }
 
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
 PENDING = {
-    "ace-combat-8-st-3100001-steam": "960129441549665780",
     "gta6-ssd-osusume": "-6346835893294772768",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
 PENDING_EN = {
     "ace-combat-8-error-01-crash": "-6504139274356242314",
-    "ace-combat-8-error-st-3100001": "4621923630771752038",
 }
