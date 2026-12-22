@@ -2511,7 +2511,7 @@ A. The Windows steps do not apply there, and Bandai Namco lists SteamOS and Linu
  items=[("1TB NVMe SSD", s("1tb nvme ssd m.2"), "The official guide says to install the game on an SSD, not a hard drive"),
         ("CR2032 motherboard battery", s("cr2032 battery"), "A desktop clock that keeps drifting usually means this coin cell is flat"),
         ("Cat 6 Ethernet cable", s("cat 6 ethernet cable"), "A wired connection drops online sessions less often than Wi-Fi")]),
-dict(slug="ace-combat-8-error-01-crash", long=True, cat="Ace Combat 8", date="2026-12-21",
+dict(slug="ace-combat-8-error-01-crash", long=True, cat="Ace Combat 8", date="2026-12-21", yt="w5OwKr3NgRQ",
  seo_title="Ace Combat 8 Error 01 Crash: Official Workarounds",
  title="Ace Combat 8 Error 01 Crash on PC: The Official Workarounds, in the Order Worth Trying",
  desc="Error 01 crashes in ACE COMBAT 8: WINGS OF THEVE on PC have no single confirmed fix yet, but Bandai Namco has published four things that can reduce them: set Async Compute to OFF in the SYSTEM menu, raise Windows virtual memory (32 GB or more with 16 GB of RAM, 16 GB or more with 32 GB of RAM), update the game to Ver. 1.02.000 and Windows past 23H2, and install the recommended GPU driver with RAM plus free SSD space of at least 48 GB.",
