@@ -33,6 +33,7 @@ LABELS = {
     "dqm4-tsushin-dekinai": ("通信できない", "DQM4 オンラインの直し方"),
     "dune-awakening-ps5-3q2": ("3Q2", "Invalid selection の直し方"),
     "silver-palace-ps5-data-link": ("引き継ぎできない", "白銀の城 PS5 連携の順番"),
+    "silver-palace-sumaho-ochiru": ("黒い画面・落ちる", "白銀の城 スマホ版の直し方"),
     "aot3-steam-controller-not-working": ("反応しない", "進撃の巨人3 Steam コントローラー"),
     "palworld-hosting-failed": ("ホスティング失敗", "パルワールド PS5・PC マルチプレイ"),
     "ace-combat-8-st-3100001-steam": ("ST-3100001", "エースコンバット8 Steam版の直し方"),

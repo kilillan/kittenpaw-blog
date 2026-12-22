@@ -2632,4 +2632,93 @@ A. Funcom released a follow-up patch on December 11 and said it was investigatin
  items=[("1TB NVMe SSD", s("1tb nvme ssd m.2"), "The Enhanced version expects an SSD. Moving it off a hard drive shortens the long load where the crash happens"),
         ("32GB DDR4 RAM kit (2 x 16GB)", s("32gb ddr4 ram kit 2x16gb"), "16 GB is the minimum for the Enhanced version, and a heavy mod list uses far more"),
         ("Graphics card with 8GB VRAM or more", s("graphics card 8gb vram"), "The minimum spec asks for 8 GB of video memory, which older cards do not have")]),
+dict(slug="cyberpunk-2077-red4ext-patch-2-51", long=True, cat="Cyberpunk 2077", date="2026-12-23",
+ seo_title="RED4ext did not initialize properly: Cyberpunk 2077 Fix",
+ title="\"RED4ext did not initialize properly\": Cyberpunk 2077 Crash Fix After Patch 2.51",
+ desc="\"RED4ext did not initialize properly\" appears when an old RED4ext meets Cyberpunk 2077 patch 2.51, and updating to RED4ext 1.32.0 or newer fixes it. Here is the right update order, the cache step, how to find a bad plugin in the log, and how to go back to 2.5.",
+ summary="Quick fix for \"RED4ext did not initialize properly\": install RED4ext 1.32.0 or newer, then update Cyber Engine Tweaks, ArchiveXL, TweakXL and Codeware. If the game still will not start, move r6\\cache\\modded out of the game folder and verify the files, look for an incompatible plugin in red4ext\\logs\\red4ext.log, or roll back to 2.5 on Steam.",
+ body="""If your modded Cyberpunk 2077 won't launch since patch 2.51, you are probably looking at one or both of these messages:
+
+- RED4ext did not initialize properly
+- Could not attach the hook for init scripts. Detour error code: 6
+
+You may also see no message at all. Pressing Play does nothing, Steam shows Running for a moment and then returns to Play, or the game closes before the main menu. The cause is usually the same, and there is now a proper fix.
+
+## What the error means and why patch 2.51 triggers it
+RED4ext is the loader that many Cyberpunk 2077 mods depend on. It hooks into the game executable while the game starts. Patch 2.51 went live on December 8, 2026 with a new executable (players report version 3.0.88.65183), and RED4ext 1.31.1, the version that worked on 2.5, does not initialize on it. "Could not attach the hook for init scripts" is the same failure described in more detail: the loader tried to connect to the game and could not.
+
+On the day of the patch, the RED4ext maintainer said on GitHub that it was not yet compatible, and suggested falling back to 2.5 or disabling mods for the time being. The compatible release followed on December 14, 2026.
+
+## Start here: update RED4ext and the core mods in order
+RED4ext 1.32.0 is the first version made for 2.51, and it only works with patch 2.51 or newer. The RED4ext page on Nexus Mods showed 1.32.3 as the current version, last updated on December 20, 2026.
+
+1. Let your launcher finish updating the game to 2.51.
+2. Install RED4ext 1.32.0 or newer in place of the old version.
+3. Update Cyber Engine Tweaks to 1.39.2 or newer if you use it.
+4. Update ArchiveXL to 1.29.0 or newer.
+5. Update TweakXL to 1.13.0 or newer.
+6. Update Codeware to 1.22.0 or newer.
+7. Update your other mods last, then start the game.
+
+All of these core updates came out on December 14, so check the version number of any copy you downloaded before then.
+
+## Clear the modded script cache, then verify the game
+If the versions are right and Cyberpunk 2077 still crashes to desktop at startup, take the old modded cache out of the way so that it is not reused.
+
+1. In Steam, right-click Cyberpunk 2077 and choose Manage › Browse local files.
+2. Open the r6 folder, then the cache folder.
+3. Move the folder r6\\cache\\modded out of the game folder, for example to your desktop. Do not delete the whole r6 folder.
+4. Back in Steam, open Properties › Installed Files › Verify integrity of game files.
+5. When it finishes, start the game again.
+
+Moving the folder instead of deleting it means you can put it back if it was not the problem.
+
+## Use the log to find the mod that is still broken
+Updating the core mods does not help a plugin whose author has not released a version for 2.51. The RED4ext log tells you which one it is, so you do not have to remove everything.
+
+1. Open the game folder and go to red4ext\\logs\\red4ext.log. Any text editor can open it.
+2. Look for a line of this form: [RED4ext] (plugin name) (version: x) is incompatible with the current patch.
+3. Open red4ext\\plugins and move the named plugin somewhere outside the game folder.
+4. Start the game. If it still fails, read the log again and check for another name.
+5. Put the plugin back when its author publishes a version for 2.51.
+
+One more thing to know if you are on RED4ext 1.32.3: a few users on the Nexus page reported a main menu freeze or mods not loading, and said that going back to 1.32.1 or 1.32.0 worked for them. The author has not confirmed this, so try it only if you see those symptoms.
+
+## Need an abandoned mod? Go back to 2.5 on Steam
+If a mod you cannot play without has no 2.51 version, you can return the game to 2.5 and use the older mods with it.
+
+1. Back up your saves first. Copy the folder %USERPROFILE%\\Saved Games\\CD Projekt Red\\Cyberpunk 2077 to another place.
+2. In your Steam Library, right-click Cyberpunk 2077 and choose Properties › Game Versions and Betas. Some Steam clients call this tab Betas.
+3. Select the branch 2_5_old and let Steam finish the download.
+4. Use the mods from the 2.5 era, including RED4ext 1.31.1. Version 1.32.0 and newer will not work on 2.5.
+
+This branch may not stay listed forever, so treat it as a temporary solution.
+
+## Starting the game with no mods for now
+If you want to test without mods, note that emptying red4ext\\plugins may not turn off the loader itself. These two files in the game folder do the loading:
+
+- bin\\x64\\winmm.dll is the RED4ext loader.
+- bin\\x64\\version.dll is Cyber Engine Tweaks.
+
+Move them out of the game folder rather than deleting them, so that you can restore them later.
+
+## Steam, GOG, Epic and consoles
+- Steam: every step above applies as written.
+- GOG Galaxy: to check the files, use Manage Installation › Verify / Repair. To go back, open Manage Installation › Configure, turn off automatic updates, and select 2.5 if it is listed.
+- Epic Games: to check the files, use Manage › Verify. Epic has no standard way to roll back, so updating the mods is the way to go.
+- Consoles and PC installs without mods are not affected by this RED4ext error. If your unmodded game crashes, the cause is something else.
+
+## What CD PROJEKT RED has said
+CD PROJEKT RED has not published a statement about mods breaking. The official 2.51 patch notes cover gameplay tweaks, quests and HDR. The fix came from the mod authors, so the mod pages are the place to watch for further updates.
+
+## Frequently asked questions
+Q. Which RED4ext version works with Cyberpunk 2077 patch 2.51?
+A. RED4ext 1.32.0 or newer. Version 1.31.1 is for 2.5 and does not initialize on 2.51, while 1.32.0 and newer do not work on versions of the game before 2.51.
+Q. Why is RED4ext still not working after I updated it?
+A. Another plugin may not be updated for 2.51 yet. Open red4ext\\logs\\red4ext.log, look for a plugin marked as incompatible with the current patch, and take it out of red4ext\\plugins until its author updates it.
+Q. Do I need to delete the r6 folder?
+A. No. Move only r6\\cache\\modded out of the game folder, leave the rest of r6 in place, and then verify the game files.""",
+ items=[("2TB NVMe SSD", s("2TB NVMe M.2 SSD"), "Room for a second, clean copy of the game folder, so a patch like 2.51 does not take your only modded install with it."),
+  ("Portable external SSD", s("portable external SSD 1TB USB-C"), "Keeps backups of your saves and working mod versions safe before you update or roll back."),
+  ("32GB RAM kit", s("32GB DDR5 RAM kit desktop"), "Extra headroom for heavy mod lists. It will not fix this error; check whether your board takes DDR4 or DDR5.")]),
 ]
