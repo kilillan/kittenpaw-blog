@@ -36,16 +36,15 @@ VIDEOS = {
     "windows11-kb5135566-0x800f081f": "jBUGllkuMXE",
     "ace-combat-8-st-3100001-steam": "UjJb_Hs88VI",
     "layton-jouki-update-102": "Ah4dJzP9l_4",
+    "silver-palace-sumaho-ochiru": "gXKwaMG7HDE",
 }
 
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
 PENDING = {
     "gta6-ssd-osusume": "-6346835893294772768",
-    "silver-palace-sumaho-ochiru": "-5373798526219566425",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
 PENDING_EN = {
-    "conan-exiles-enhanced-crash-on-load": "300321411011529625",
     "cyberpunk-2077-red4ext-patch-2-51": "-9178869459558316104",
 }

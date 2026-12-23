@@ -2575,7 +2575,7 @@ A. It raises the total memory the official notice talks about, and the virtual m
  items=[("32GB DDR5 RAM kit (2 x 16GB)", s("32gb ddr5 ram kit 2x16gb"), "More RAM raises the total memory the official notice says reduces memory crashes"),
         ("32GB DDR4 RAM kit (2 x 16GB)", s("32gb ddr4 ram kit 2x16gb"), "The same upgrade for older DDR4 motherboards. Check which type your board takes"),
         ("1TB NVMe SSD", s("1tb nvme ssd m.2"), "Room for the game, the 48 GB free-space guideline and a larger paging file")]),
-dict(slug="conan-exiles-enhanced-crash-on-load", long=True, cat="Conan Exiles", date="2026-12-22",
+dict(slug="conan-exiles-enhanced-crash-on-load", long=True, yt="ilSGKNTfi6c", cat="Conan Exiles", date="2026-12-22",
  seo_title="Conan Exiles Enhanced Crash on Load: 4 PC Fixes",
  title="Conan Exiles Enhanced Crash on Load After the December Update: 4 Fixes for the Black Screen on PC",
  desc="Conan Exiles Enhanced crashing on load with a black screen after the BattlEye prompt is usually fixed by updating to the newest build (the main menu should show Revision 2202513 or newer) and renaming modlist.txt in the ConanSandbox\\Mods folder so the game starts without mods. If it still closes, verify the game files in Steam, update the graphics driver, and end a stuck black-screen launch from Task Manager.",
