@@ -2721,4 +2721,80 @@ A. No. Move only r6\\cache\\modded out of the game folder, leave the rest of r6 
  items=[("2TB NVMe SSD", s("2TB NVMe M.2 SSD"), "Room for a second, clean copy of the game folder, so a patch like 2.51 does not take your only modded install with it."),
   ("Portable external SSD", s("portable external SSD 1TB USB-C"), "Keeps backups of your saves and working mod versions safe before you update or roll back."),
   ("32GB RAM kit", s("32GB DDR5 RAM kit desktop"), "Extra headroom for heavy mod lists. It will not fix this error; check whether your board takes DDR4 or DDR5.")]),
+dict(slug="attack-on-titan-3-not-launching-pc", long=True, cat="Attack on Titan 3", date="2026-12-24",
+ seo_title="Attack on Titan 3 Not Launching on PC: 4 Fixes",
+ title="Attack on Titan 3 Not Launching on PC: Fix the Spinning Wheel, Black Screen and Startup Close",
+ desc="Attack on Titan 3 not launching on PC is usually the first-run shader build, an install that needs the Ver01.04.00 update and a file check, a second monitor or overlay, or a PC below the listed minimum. Here are the steps in order, with the exact Steam and Windows menu paths.",
+ summary="Quick fix when Attack on Titan 3 is not launching: on the first run, wait 10 to 20 minutes while it builds shaders and check Task Manager to see that it is still working. Then update to Ver01.04.00 and run Steam's Verify integrity of game files, switch to a single screen with Windows + P and turn off the Steam Overlay, and compare your PC with the listed minimum (Windows 11, DirectX 12, 16 GB RAM, SSD).",
+ body="""You press Play, a loading wheel spins for a few seconds or the screen goes black, and then Attack on Titan 3 is gone and Steam shows the Play button again. There is usually no error message at all, which makes it hard to know where to start.
+
+This guide puts the checks in the order that costs you the least time. One thing up front: as of December 24, 2026, Koei Tecmo has published a fix for cutscenes that do not play, but not a dedicated fix for the game failing to start. Most of the steps below come from player reports that several PC troubleshooting sites agree on, and each section says which kind it is.
+
+## What "not launching" looks like in this game
+- A spinning loading indicator for several seconds, then the game closes without a message
+- A black screen that seems to last forever on the first start
+- Steam shows "Running" for a while and then goes back to Play
+
+If Windows records a crash, you can see it in Reliability Monitor (press Windows + R, type perfmon /rel). Players have found exception codes such as 0xC0000409 and 0xC0000005 there. Those codes are generic, so use them only to confirm that the game really crashed rather than still loading.
+
+## First check: is it still building shaders?
+On the first start, and again after driver or game updates, the game builds a large shader cache before the menu appears. During that time you may see only a black screen or a loading wheel. Guides put the wait at around 10 to 20 minutes on mid-range hardware.
+
+1. Start the game and leave the window alone.
+2. Press Ctrl + Shift + Esc to open Task Manager.
+3. Find the game under Processes and look at the CPU column.
+4. If CPU use is clearly above zero, the game is working. Give it up to 20 minutes.
+
+Why this comes first: closing a game that is busy looks exactly like a game that will not launch, and it is the one cause that needs no changes to your PC. A counter that seems stuck at a high number is usually still moving slowly.
+
+## Install the latest Steam version, then verify the files
+The Steam version was updated to Ver01.04.00 on December 22, 2026. The notes list improved game stability, a fix for controllers that were sometimes not detected, and a fix for Boost Slide not working with certain key bindings. The notes do not name a startup crash, but it is the newest build and the one to test on.
+
+1. Restart Steam so it checks for the update, and let the download finish.
+2. In your Library, right-click Attack on Titan 3 and choose Properties.
+3. Open Installed Files.
+4. Click Verify integrity of game files and wait for it to finish.
+5. Start the game again.
+
+Verifying replaces files that are missing or damaged without touching your save.
+
+## Use one screen and turn off overlays
+This one is player-reported, not official, but it shows up in more than one guide: with a second monitor connected, the game can close at startup or sit on "Running".
+
+1. Press Windows + P and choose PC screen only.
+2. In Steam, right-click the game, choose Properties, then General.
+3. Turn off Enable the Steam Overlay while in-game.
+4. Close other overlays and monitoring tools, such as the Discord overlay, the GPU maker's overlay and frame rate counters.
+5. Start the game. Once you reach the menu, you can turn the second screen back on and see whether it still behaves.
+
+## Compare your PC with the listed minimum
+The minimum requirements that guides quote from the store listing are:
+
+- Windows 11 64-bit
+- Intel Core i5-10600K or AMD Ryzen 5 2600
+- NVIDIA GTX 1660 Super 6GB or AMD RX 5700 XT 8GB
+- 16 GB RAM
+- 125 GB of free space on an SSD
+- DirectX 12
+
+Two points are easy to miss. The listed operating system is Windows 11, and the game is meant to be installed on an SSD. To see what you have, press Windows + R, type dxdiag and press Enter: the System tab shows your Windows version and memory, and the Display tab shows the graphics card and its memory. I could not open the official requirements page myself while writing this, so check the Steam store page if your PC is close to the line.
+
+## If the game starts but videos are black
+This is a different problem with an official fix. Koei Tecmo's guidance for cutscenes that do not play is to install VP9 Video Extensions from the Microsoft Store and restart the PC. On Windows 11 N editions you also need the Media Feature Pack. We covered that fix in detail in our guide to Attack on Titan 3 cutscenes not playing.
+
+## Things players suggest that are not confirmed
+- Deleting the shader folder inside the game's install folder. Guides disagree: one says it helped some players, others warn against it. I would leave it alone and use Verify integrity of game files instead.
+- Turning off DLSS or FSR and frame generation. This is reported for crashes during play, especially on a sliding attack, rather than for startup.
+- Adding -dx11 to the launch options. Reported for stutter, and not an official option.
+
+## Frequently asked questions
+Q. How long should the first launch of Attack on Titan 3 take on PC?
+A. Guides put the first shader build at roughly 10 to 20 minutes on mid-range hardware. If Task Manager shows the game using the CPU, it is still working and you should let it finish.
+Q. Did the Ver01.04.00 update fix the game not launching?
+A. The notes for Ver01.04.00, released on Steam on December 22, 2026, list improved stability and a controller detection fix, but they do not mention a startup crash. Install it anyway and verify the files before trying anything else.
+Q. Does Attack on Titan 3 run on Windows 10?
+A. The listed minimum is Windows 11 64-bit, so Windows 10 is below the stated requirement and may not start or run correctly.""",
+ items=[("1TB NVMe SSD", s("1TB NVMe M.2 SSD"), "The game is meant to run from an SSD and needs about 125 GB free, so a hard drive install is the first thing to replace."),
+  ("32GB DDR4 RAM kit", s("32GB DDR4 RAM kit desktop"), "16 GB is the listed minimum. More memory helps during the long first shader build; check whether your board takes DDR4 or DDR5."),
+  ("PC game controller", s("PC game controller wireless Windows"), "Once the game starts, the fast movement is easier on a controller, and Ver01.04.00 fixed controllers not being detected.")]),
 ]
