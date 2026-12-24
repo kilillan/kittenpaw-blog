@@ -2797,4 +2797,72 @@ A. The listed minimum is Windows 11 64-bit, so Windows 10 is below the stated re
  items=[("1TB NVMe SSD", s("1TB NVMe M.2 SSD"), "The game is meant to run from an SSD and needs about 125 GB free, so a hard drive install is the first thing to replace."),
   ("32GB DDR4 RAM kit", s("32GB DDR4 RAM kit desktop"), "16 GB is the listed minimum. More memory helps during the long first shader build; check whether your board takes DDR4 or DDR5."),
   ("PC game controller", s("PC game controller wireless Windows"), "Once the game starts, the fast movement is easier on a controller, and Ver01.04.00 fixed controllers not being detected.")]),
+ dict(slug="dawn-of-war-4-crashing-pc", long=True, cat="Dawn of War IV", date="2026-12-25",
+ seo_title="Dawn of War 4 Crashing on PC: Error 0x11C7 and 3 More Fixes",
+ title="Dawn of War 4 Crashing on PC: Error 0x11C7, the Necron Crash and Crashes on Startup",
+ desc="Dawn of War 4 crashing on PC is fixed for many players by installing Patch 2 (December 17, 2026), which fixed a Necron teleportation crash on certain graphics cards. If Steam shows error 0x11C7 when you press Play, turn off Smart App Control in Windows Security. For crashes in long battles, let Windows manage the paging file, then verify the game files and switch the Steam Overlay off.",
+ summary="Quick fix for Dawn of War 4 crashing on PC: let Steam install Patch 2 from December 17, 2026, which fixed a crash caused by Necron teleportation on certain graphics cards. Error 0x11C7 when you press Play: open Windows Security › App & browser control › Smart App Control settings and select Off. Crashes deep into a battle: press Windows + R, run sysdm.cpl and tick Automatically manage paging file size for all drives. Then verify the game files in Steam and turn the Steam Overlay off.",
+ body="""## Which crash do you have?
+Warhammer 40,000: Dawn of War IV came out on Steam on December 3, 2026, and "it crashes" covers several different problems. Match yours to the list first, because the fix is different for each.
+- The game closes during a match that has Necrons in it, often when units teleport: go to the patch section
+- Steam shows error 0x11C7 the moment you press Play, or nothing opens at all: go to the Smart App Control section
+- The game runs for a while, then closes in a large battle, sometimes with the Windows message "There is not enough free memory to run this program": go to the paging file section
+- It closes with no message at random points: go to the verify and overlay section
+A note on sources. I could not open the Steam news posts themselves while writing this, so the patch details below come from two fan trackers that summarize the official notes and agree with each other. The Windows steps are the ones PC troubleshooting guides for this game list. Where something is a community fix and not from KING Art, I say so.
+## The Necron crash: what the patches changed
+Three updates matter here, and all of them arrive through Steam on their own.
+- Hotfix 1.0.6, December 8, 2026: fixed crashes that could happen when fighting alongside or against Necrons, and a connection error on some processors
+- Patch 1, December 10, 2026: fixed an unexpected error caused by heavy use of the Necron Reserve
+- Patch 2, December 17, 2026: fixed a crash caused by Necron teleportation shaders on certain graphics cards. The notes do not say which cards
+To make sure you have them:
+1. Open Steam and go to Library
+2. Click Warhammer 40,000: Dawn of War IV
+3. If the blue button says Update, click it and let it finish
+4. If no update shows and you still crash in Necron matches, close Steam completely and open it again so it checks for the update
+In multiplayer, everyone in the lobby needs to be on the same update.
+## Error 0x11C7 when you press Play
+Guides link this code to Smart App Control, a Windows 11 security feature that blocks programs it does not trust. When it blocks the game's executable, Steam reports 0x11C7 or the game never appears.
+1. Open the Start menu and search for Windows Security
+2. Open App & browser control
+3. Click Smart App Control settings
+4. Select Off
+5. Start the game from Steam
+Read this before you do it: on older Windows 11 builds, turning Smart App Control off is permanent until you reset or reinstall Windows. Guides say recent Windows updates allow turning it back on from the same page, but on some PCs the options stay greyed out. If the setting on your PC already says Off, this is not your problem and you should skip the step.
+This is a community fix. The fan tracker that follows the official notes points out that KING Art's patch notes do not mention Smart App Control.
+## Crashes deep into a battle: check the paging file
+The game lists 16 GB of RAM as the minimum and 32 GB as recommended. On a 16 GB PC with a browser open, Windows leans on the paging file, and if that file is switched off or fixed at a small size, the game can close when memory runs out.
+1. Press Windows + R, type sysdm.cpl and press Enter
+2. Open the Advanced tab
+3. Under Performance, click Settings
+4. In Performance Options, open the Advanced tab
+5. Under Virtual memory, click Change
+6. Tick Automatically manage paging file size for all drives
+7. Click OK and restart the PC
+Closing the browser and other heavy apps before a long match helps for the same reason.
+## Random closes: verify files, overlay off, new driver
+1. In Steam, right-click the game and choose Properties
+2. Open Installed Files and click Verify integrity of game files
+3. When it finishes, go to General in the same window and turn off Enable the Steam Overlay while in-game
+4. Close other overlays too, such as Discord and GPU monitoring tools
+5. Install the newest graphics driver from NVIDIA, AMD or Intel
+Verifying replaces a damaged file without a full reinstall of a game that needs about 125 GB. Overlays hook into the way a game draws its picture, which is why guides list them for crashes with no message.
+## Compare your PC with the listed requirements
+These are the figures guides quote from the store page.
+- Minimum: Windows 11 64-bit, Core i5-10600K or Ryzen 5 2600X, 16 GB RAM, GeForce GTX 1660 or Radeon RX 5700, 125 GB on an SSD
+- Recommended: Windows 11 64-bit, Core i7-12700 or Ryzen 5 7600X, 32 GB RAM, GeForce RTX 3060 Ti or Radeon RX 9060, 125 GB on an NVMe SSD
+Windows 10 is reported to run the game but is not officially supported.
+## Errors this page does not fix
+- Error 32, a desync that ends Last Stand and ranked matches: still open at the time of writing, with no patch that names it
+- Fatal Error: Failed to load il2cpp at startup: no official fix yet. Verifying files and restarting Steam are the only steps guides agree on
+For both, send a ticket to PLAION Player Support and attach the Player.log file, which sits under AppData › LocalLow › KingArt GmbH in your user folder.
+## Frequently asked questions
+Q. Did Patch 2 fix Dawn of War 4 crashing?
+A. It fixed one specific crash: Necron teleportation shaders crashing the game on certain graphics cards. Crashes from Smart App Control, low memory or damaged files are separate and need the steps above.
+Q. Is it safe to turn off Smart App Control for error 0x11C7?
+A. It lowers one layer of protection, and on older Windows 11 builds you cannot turn it back on without resetting Windows. Only do it if Steam shows 0x11C7 or the game is being blocked, and keep Microsoft Defender running.
+Q. Does Dawn of War 4 need 32 GB of RAM?
+A. No. 16 GB is the listed minimum and 32 GB is the recommended amount. With 16 GB, keep the paging file on automatic and close other apps before long matches.""",
+ items=[("32GB DDR5 RAM kit", s("32GB DDR5 RAM kit desktop"), "32 GB is the recommended amount and the cleanest cure for crashes in long battles. Check whether your board takes DDR4 or DDR5 first."),
+  ("1TB NVMe SSD", s("1TB NVMe M.2 SSD"), "The game needs about 125 GB on an SSD, and a fast drive also gives the paging file room to work."),
+  ("Graphics card for 1440p", s("graphics card RTX 5060 Ti 16GB"), "The recommended card is an RTX 3060 Ti class GPU. A GTX 1660 is the floor.")]),
 ]
