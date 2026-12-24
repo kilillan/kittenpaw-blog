@@ -37,16 +37,15 @@ VIDEOS = {
     "ace-combat-8-st-3100001-steam": "UjJb_Hs88VI",
     "layton-jouki-update-102": "Ah4dJzP9l_4",
     "silver-palace-sumaho-ochiru": "gXKwaMG7HDE",
+    "switch2-marugoto-tensou-error": "1p1-VtManuE",
 }
 
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
 PENDING = {
-    "switch2-marugoto-tensou-error": "6675294096914205622",
     "gta6-ssd-osusume": "-6346835893294772768",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
 PENDING_EN = {
     "attack-on-titan-3-not-launching-pc": "-1972000138732091041",
-    "cyberpunk-2077-red4ext-patch-2-51": "-9178869459558316104",
 }

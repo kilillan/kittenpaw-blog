@@ -2632,7 +2632,7 @@ A. Funcom released a follow-up patch on December 11 and said it was investigatin
  items=[("1TB NVMe SSD", s("1tb nvme ssd m.2"), "The Enhanced version expects an SSD. Moving it off a hard drive shortens the long load where the crash happens"),
         ("32GB DDR4 RAM kit (2 x 16GB)", s("32gb ddr4 ram kit 2x16gb"), "16 GB is the minimum for the Enhanced version, and a heavy mod list uses far more"),
         ("Graphics card with 8GB VRAM or more", s("graphics card 8gb vram"), "The minimum spec asks for 8 GB of video memory, which older cards do not have")]),
-dict(slug="cyberpunk-2077-red4ext-patch-2-51", long=True, cat="Cyberpunk 2077", date="2026-12-23",
+dict(slug="cyberpunk-2077-red4ext-patch-2-51", long=True, cat="Cyberpunk 2077", date="2026-12-23", yt="SlUu_SvEKu8",
  seo_title="RED4ext did not initialize properly: Cyberpunk 2077 Fix",
  title="\"RED4ext did not initialize properly\": Cyberpunk 2077 Crash Fix After Patch 2.51",
  desc="\"RED4ext did not initialize properly\" appears when an old RED4ext meets Cyberpunk 2077 patch 2.51, and updating to RED4ext 1.32.0 or newer fixes it. Here is the right update order, the cache step, how to find a bad plugin in the log, and how to go back to 2.5.",
