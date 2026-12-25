@@ -2865,4 +2865,73 @@ A. No. 16 GB is the listed minimum and 32 GB is the recommended amount. With 16 
  items=[("32GB DDR5 RAM kit", s("32GB DDR5 RAM kit desktop"), "32 GB is the recommended amount and the cleanest cure for crashes in long battles. Check whether your board takes DDR4 or DDR5 first."),
   ("1TB NVMe SSD", s("1TB NVMe M.2 SSD"), "The game needs about 125 GB on an SSD, and a fast drive also gives the paging file room to work."),
   ("Graphics card for 1440p", s("graphics card RTX 5060 Ti 16GB"), "The recommended card is an RTX 3060 Ti class GPU. A GTX 1660 is the floor.")]),
+dict(slug="aion-2-not-launching-1138-100134", long=True, cat="AION 2", date="2026-12-26",
+ seo_title="1138:100134 AION 2 Error Fix, PURPLE File Error, 0xFA000103",
+ title="1138:100134 and Other AION 2 Launch Errors: Fix the Steam Linking Message, the PURPLE File Error, 0xFA000103 and 0xE0000013",
+ desc="AION 2 error 1138:100134 is fixed for many players by fully exiting Steam, running it as administrator and starting the game from the Steam Library. If PURPLE reports an issue with the game's files, set the voice language back and update. Code 0xFA000103 needs a file check and a Visual C++ repair, and 0xE0000013 is the anti-cheat refusing the launch.",
+ summary="Quick fix for error 1138:100134: exit Steam completely, right-click the Steam shortcut and choose Run as administrator, check that you are online and signed in to the account you play on, then start AION 2 from the Steam Library. PURPLE file error after changing the voice language: go back to the previous language and update the game. 0xFA000103: verify the files in Steam, then repair Microsoft Visual C++ 2015-2022 Redistributable. 0xE0000013: close overlays and hooking tools, then launch only through Steam or PURPLE.",
+ body="""AION 2 has several ways of telling you it will not start, and they have little in common. One is about your Steam account, one is about a launcher setting, one is about Windows, and one is the anti-cheat. Reinstalling the whole game is rarely the right first move, so find your message below and do only that section.
+## Match your message to a section
+- "Failed to reset Steam account linking. Please check Steam's status and restart the game.(1138:100134)": a problem between the game and your Steam session
+- "The game failed to run properly due to an issue with its files. Please update the game and try launching again.": the PURPLE launcher error that can follow a change of voice language
+- NCGuard code 0xFA000103: a runtime module the game needs is missing from the PC
+- NCGuard code 0xE0000013 or 0xE0000011: the anti-cheat refuses the launch
+- S:8970: a connection code from the server side. It points to server load, not to your PC
+## 1138:100134: give Steam a clean restart
+NC's support FAQ says this code can appear in a variety of cases, so the message alone does not tell you the exact cause. The fix it gives is the same each time.
+1. Close AION 2 if any window is still open
+2. In Steam, choose Steam › Exit
+3. Look in the system tray next to the clock and make sure the Steam icon is gone. Closing the Steam window with the X is not the same as exiting
+4. Right-click the Steam shortcut and choose Run as administrator
+5. Check that Steam is online and signed in to the account you play AION 2 on
+6. Open the Steam Library and start AION 2 from there
+Step 5 is easy to skip if you share a PC or own two Steam accounts. The message is about account linking, so the account that is signed in matters.
+Players report that this works for many of them, but not for everyone. If the code returns after a clean restart, contact NC support at help.plaync.com. Include the full message with the number in brackets, and say that you have already run Steam as administrator.
+## The PURPLE file error after a voice language change
+The wording suggests a broken install, but there is a much smaller trigger. NC added this error to its Season 2 Known Issues notice on December 23, 2026, and the trigger it names is changing the voice language in the launcher.
+1. In the launcher, set the voice language back to the one you had before
+2. Let the game update
+3. Start AION 2 again
+4. Only if the same message returns, reinstall the game
+NC plans the permanent fix for its December 30 update. Until that is out, the safest choice is to leave the voice language alone once the game starts again.
+## 0xFA000103: replace the missing runtime module
+Here the game stops because a module it depends on is not there. It can be one of the game's own files or part of a Windows runtime, so check both, starting with the game files in Steam.
+1. Open Steam › Library
+2. Right-click AION 2 and choose Properties
+3. Open Installed Files
+4. Click Verify integrity of game files and wait until it finishes
+If the files are fine or the code stays, repair the Visual C++ runtime in Windows.
+1. Open Start › Settings › Apps › Installed apps
+2. Find Microsoft Visual C++ 2015-2022 Redistributable
+3. Click the three dots (…) next to it and choose Modify
+4. Click Repair
+5. Install any pending Windows updates, then try the game again
+Still there? The error window has a Save button. Save the log, open it and scroll to the bottom, where the missing DLL is named. That name is the most useful thing you can send to support. Avoid downloading single DLL files from random websites: repairing the package they belong to is the safer way to get them back.
+## 0xE0000013 and 0xE0000011: the anti-cheat says no
+NCGuard is the anti-cheat that starts with AION 2. With these two codes it refuses the launch. NC has not published one universal fix, so treat this list as community guidance and test after each step.
+1. Close overlays and tools that hook into games: MSI Afterburner, RivaTuner, macro software, RGB software and remote-control tools
+2. If Cheat Engine is installed, make sure it is not running
+3. Start AION 2 only through Steam or PURPLE, never by opening the exe in the game folder
+4. Leave the NCGuard folder where it is. Deleting it is not a fix
+If the game starts with everything closed, open your tools again one at a time. The one that brings the code back is the one to keep closed while you play.
+## Steam or PURPLE: does it matter which one you use?
+Both install the same game and connect to the same servers. The difference is in the repair options.
+- Steam: has Verify integrity of game files, and guides say it is the only version for which NC's own guide describes a file check
+- PURPLE: there is no confirmed verify button. Update first, and use a reinstall as the last step
+- 1138:100134 is about Steam account linking, so the steps for it are Steam steps
+## Which of these steps come from NC?
+I worked from third-party guides that quote NC, not from NC's own pages, so this is how the sources divide.
+- From NC, as quoted by those guides: the Steam restart for 1138:100134, the voice language workaround with its December 30 date, and the meaning of 0xFA000103
+- Community guidance: the steps for 0xE0000013 and 0xE0000011
+- Player reports: how often the 1138:100134 fix works. There is no official success rate
+## Frequently asked questions
+Q. What does AION 2 error 1138:100134 mean?
+A. The full message says the game failed to reset Steam account linking. NC's FAQ says it can appear in a variety of cases. Exit Steam fully, run it as administrator, check that you are signed in to the right account, and start the game from the Library.
+Q. Do I need to reinstall AION 2 when PURPLE says there is an issue with its files?
+A. Not as a first step. If you changed the voice language, set it back to the previous one and update the game. Reinstall only if the message still appears after that.
+Q. Can I fix S:8970 on my PC?
+A. No. S:8970 is a server-side connection code linked to server load. Wait, check NC's notices and try again later.""",
+ items=[("1TB NVMe SSD", s("1TB NVMe M.2 SSD"), "If a reinstall is the last step left, a fresh fast drive gives a large MMO and its updates room. Check that your board has a free M.2 slot."),
+  ("Cat 6 Ethernet cable", s("Cat 6 ethernet cable 25 ft"), "A wired connection keeps long game downloads and sign-ins steadier than weak Wi-Fi. It will not fix S:8970, which is on the server side."),
+  ("32GB DDR5 RAM kit", s("32GB DDR5 RAM kit desktop"), "None of these codes is a memory error, but extra RAM helps if you keep a browser and chat open while you play. Check whether your board takes DDR4 or DDR5.")]),
 ]

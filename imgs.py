@@ -36,6 +36,7 @@ LABELS = {
     "silver-palace-sumaho-ochiru": ("黒い画面・落ちる", "白銀の城 スマホ版の直し方"),
     "switch2-marugoto-tensou-error": ("2011-0301", "Switch 2 まるごと転送できない時"),
     "silver-palace-pc-fatal-error": ("Fatal error!", "白銀の城 PC版が落ちる時の直し方"),
+    "umamusume-renkei-password-mukou": ("連携パスワード無効", "ウマ娘 再設定と引き継ぎの手順"),
     "aot3-steam-controller-not-working": ("反応しない", "進撃の巨人3 Steam コントローラー"),
     "palworld-hosting-failed": ("ホスティング失敗", "パルワールド PS5・PC マルチプレイ"),
     "ace-combat-8-st-3100001-steam": ("ST-3100001", "エースコンバット8 Steam版の直し方"),
