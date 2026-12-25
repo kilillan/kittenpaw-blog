@@ -2721,7 +2721,7 @@ A. No. Move only r6\\cache\\modded out of the game folder, leave the rest of r6 
  items=[("2TB NVMe SSD", s("2TB NVMe M.2 SSD"), "Room for a second, clean copy of the game folder, so a patch like 2.51 does not take your only modded install with it."),
   ("Portable external SSD", s("portable external SSD 1TB USB-C"), "Keeps backups of your saves and working mod versions safe before you update or roll back."),
   ("32GB RAM kit", s("32GB DDR5 RAM kit desktop"), "Extra headroom for heavy mod lists. It will not fix this error; check whether your board takes DDR4 or DDR5.")]),
-dict(slug="attack-on-titan-3-not-launching-pc", long=True, cat="Attack on Titan 3", date="2026-12-24",
+dict(slug="attack-on-titan-3-not-launching-pc", long=True, cat="Attack on Titan 3", date="2026-12-24", yt="zOztZ2sFzs4",
  seo_title="Attack on Titan 3 Not Launching on PC: 4 Fixes",
  title="Attack on Titan 3 Not Launching on PC: Fix the Spinning Wheel, Black Screen and Startup Close",
  desc="Attack on Titan 3 not launching on PC is usually the first-run shader build, an install that needs the Ver01.04.00 update and a file check, a second monitor or overlay, or a PC below the listed minimum. Here are the steps in order, with the exact Steam and Windows menu paths.",
