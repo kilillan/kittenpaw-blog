@@ -2934,4 +2934,65 @@ A. No. S:8970 is a server-side connection code linked to server load. Wait, chec
  items=[("1TB NVMe SSD", s("1TB NVMe M.2 SSD"), "If a reinstall is the last step left, a fresh fast drive gives a large MMO and its updates room. Check that your board has a free M.2 slot."),
   ("Cat 6 Ethernet cable", s("Cat 6 ethernet cable 25 ft"), "A wired connection keeps long game downloads and sign-ins steadier than weak Wi-Fi. It will not fix S:8970, which is on the server side."),
   ("32GB DDR5 RAM kit", s("32GB DDR5 RAM kit desktop"), "None of these codes is a memory error, but extra RAM helps if you keep a browser and chat open while you play. Check whether your board takes DDR4 or DDR5.")]),
+dict(slug="ps5-update-26-08-14-42-00-wont-install", long=True, cat="PS5", date="2026-12-27",
+ seo_title="PS5 Update 26.08-14.42.00 Won't Install: 4 Fixes",
+ title="PS5 Update 26.08-14.42.00 Won't Install: Fix a Stuck or Failed System Software Update (Safe Mode and USB)",
+ desc="If PS5 system software 26.08-14.42.00 won't install, restart the console and router and run the update again from Settings, then switch to a LAN cable. If it still fails, update from Safe Mode, or copy the update file to a USB drive and install it from there. None of these steps erase your games or saves.",
+ summary="Quick fix when PS5 update 26.08-14.42.00 won't install: restart the PS5 and your router, then go to Settings › System › System Software › System Software Update and Settings › Update System Software › Update Using Internet. Still failing? Connect a LAN cable and try again. Next, start Safe Mode and choose Update System Software. Last, put the update file on a USB drive in PS5 › UPDATE and choose Update from USB Drive. Do not choose Reset PS5: that erases the console.",
+ body="""Sony released PS5 system software 26.08-14.42.00 on December 15, 2026. It is a small one: the notes describe security fixes to the system software and nothing else, so there are no new features to look for afterwards. The version before it, 26.08-14.40.00, arrived on December 3.
+Small does not always mean smooth. If the download keeps stopping, the progress bar sits still, or the console says the update could not be completed, work through the four methods below in order. They go from least effort to most, and none of them delete anything.
+## First, check which version you are on
+The two December versions look almost the same, so read the whole number before you start.
+1. Open Settings › System › System Software
+2. Open Console Information
+3. Read the System Software line
+If it already ends in 14.42.00, the update is installed and your problem is something else. If it ends in 14.40.00 or lower, carry on.
+## Method 1: restart everything and update from Settings
+A download that stalled once often stalls again from the same point until the console and the router have both been restarted.
+1. Turn the PS5 off completely: press the PS button, choose Power, then Turn Off PS5. Rest mode is not enough
+2. Unplug the router for about 30 seconds, plug it back in and wait until it is online
+3. Turn the PS5 on
+4. Go to Settings › System › System Software › System Software Update and Settings
+5. Choose Update System Software
+6. Choose Update Using Internet and follow the screen
+Leave the console alone while it installs. It restarts on its own, and you should not turn the power off during that part.
+## Method 2: use a LAN cable
+A system file is a large single download, and weak or busy Wi-Fi is the usual reason it stops partway. A cable takes that out of the picture.
+1. Connect a LAN cable from the back of the PS5 to a free port on the router
+2. Go to Settings › Network › Connection Status › Test Internet Connection and check that it completes
+3. Run the update again with the steps from Method 1
+If the router is in another room, moving the console next to it for ten minutes is easier than fighting the Wi-Fi.
+## Method 3: update from Safe Mode
+Safe Mode starts the console with only the basics loaded, which helps when the normal menu refuses to finish the update.
+1. Turn the PS5 off and wait until the power light stops blinking
+2. Press and hold the power button on the console. Release it after you hear the second beep, about seven seconds after the first
+3. Connect the controller with a USB cable and press the PS button
+4. Choose Update System Software
+5. Choose Update Using Internet
+The controller has to be connected by cable here. Bluetooth does not work in Safe Mode, which is why a charging cable that only carries power will leave you stuck on the "connect the controller" screen.
+## Method 4: update from a USB drive
+When the PS5 cannot download the file at all, download it on a computer and carry it over.
+1. Use a USB drive formatted as FAT32 or exFAT
+2. On the drive, create a folder named PS5. Inside it, create a folder named UPDATE. Use capital letters for both
+3. On the computer, open PlayStation's PS5 system software page and download the update file. The page offers two files: take the update file, not the reinstallation file
+4. Save the file into the UPDATE folder. Its name must be PS5UPDATE.PUP. If the browser added something like (1) to the name, rename it
+5. Plug the drive into the PS5
+6. Start Safe Mode with the steps from Method 3
+7. Choose Update System Software, then Update from USB Drive
+If the PS5 says it cannot find the update file, the cause is almost always the folder names or the file name. Check them letter by letter.
+## The one option to stay away from
+Safe Mode also lists Reset PS5 and Reset PS5 (Reinstall System Software). Both wipe the console: users, games, saves that are not in the cloud, everything. A failed update is not a reason to choose either. Updating and resetting are different jobs, and every method on this page is an update.
+The reinstallation file on PlayStation's download page belongs to that second reset option. That is why Method 4 tells you to pick the other one.
+## When to contact PlayStation Support
+Get in touch with support if the USB method also fails with correct folder and file names, or if the console restarts into Safe Mode by itself every time. Tell them the version you are on, the version you are trying to install, and which of the four methods you have tried.
+## Frequently asked questions
+Q. What does PS5 update 26.08-14.42.00 change?
+A. The published notes mention security fixes to the system software. No new features or game performance changes were announced for this version.
+Q. Will updating from Safe Mode delete my games or saves?
+A. No. Update System Software only installs the system update. The options that erase data are Reset PS5 and Reset PS5 (Reinstall System Software), so leave those alone.
+Q. Why does my PS5 say it cannot find the update file on the USB drive?
+A. Check the path. The file must be named PS5UPDATE.PUP and sit inside a folder named UPDATE, which sits inside a folder named PS5, on a FAT32 or exFAT drive.""",
+ items=[("USB flash drive 32GB", s("USB 3.0 flash drive 32GB"), "The tool for Method 4. Any FAT32 or exFAT drive with room for the update file works, and it is handy to keep one ready for the next update."),
+  ("Cat 6 Ethernet cable", s("Cat 6 ethernet cable 25 ft"), "For Method 2. A wired connection keeps large system downloads from stopping partway on weak Wi-Fi."),
+  ("USB-C to USB-A data cable", s("USB-C to USB-A data cable 6 ft"), "Safe Mode needs the controller connected by a cable that carries data, not a charge-only cable.")]),
 ]
