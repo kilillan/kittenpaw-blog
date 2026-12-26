@@ -2797,7 +2797,7 @@ A. The listed minimum is Windows 11 64-bit, so Windows 10 is below the stated re
  items=[("1TB NVMe SSD", s("1TB NVMe M.2 SSD"), "The game is meant to run from an SSD and needs about 125 GB free, so a hard drive install is the first thing to replace."),
   ("32GB DDR4 RAM kit", s("32GB DDR4 RAM kit desktop"), "16 GB is the listed minimum. More memory helps during the long first shader build; check whether your board takes DDR4 or DDR5."),
   ("PC game controller", s("PC game controller wireless Windows"), "Once the game starts, the fast movement is easier on a controller, and Ver01.04.00 fixed controllers not being detected.")]),
- dict(slug="dawn-of-war-4-crashing-pc", long=True, cat="Dawn of War IV", date="2026-12-25",
+ dict(slug="dawn-of-war-4-crashing-pc", yt="VHQzTVjPHA8", long=True, cat="Dawn of War IV", date="2026-12-25",
  seo_title="Dawn of War 4 Crashing on PC: Error 0x11C7 and 3 More Fixes",
  title="Dawn of War 4 Crashing on PC: Error 0x11C7, the Necron Crash and Crashes on Startup",
  desc="Dawn of War 4 crashing on PC is fixed for many players by installing Patch 2 (December 17, 2026), which fixed a Necron teleportation crash on certain graphics cards. If Steam shows error 0x11C7 when you press Play, turn off Smart App Control in Windows Security. For crashes in long battles, let Windows manage the paging file, then verify the game files and switch the Steam Overlay off.",
