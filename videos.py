@@ -44,10 +44,12 @@ VIDEOS = {
 
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
 PENDING = {
+    "marvel-tokon-0xc0000142": "2383747939856433173",
     "gta6-ssd-osusume": "-6346835893294772768",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
 PENDING_EN = {
+    "ps5-update-26-08-14-42-00-wont-install": "-2361622252033191964",
     "aion-2-not-launching-1138-100134": "-1617583689726144607",
 }
