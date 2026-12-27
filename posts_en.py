@@ -2995,4 +2995,63 @@ A. Check the path. The file must be named PS5UPDATE.PUP and sit inside a folder 
  items=[("USB flash drive 32GB", s("USB 3.0 flash drive 32GB"), "The tool for Method 4. Any FAT32 or exFAT drive with room for the update file works, and it is handy to keep one ready for the next update."),
   ("Cat 6 Ethernet cable", s("Cat 6 ethernet cable 25 ft"), "For Method 2. A wired connection keeps large system downloads from stopping partway on weak Wi-Fi."),
   ("USB-C to USB-A data cable", s("USB-C to USB-A data cable 6 ft"), "Safe Mode needs the controller connected by a cable that carries data, not a charge-only cable.")]),
+dict(slug="steam-error-e502-l3-winter-sale", long=True, cat="Steam", date="2026-12-28",
+ seo_title="Steam Error E502 L3: 4 Fixes for Sale Checkout",
+ title="Steam Error E502 L3: How to Get a Purchase Through During the Winter Sale (4 Fixes)",
+ desc="Steam error E502 L3 means the store's servers could not handle your request, which is common while a big sale is on. Buy through store.steampowered.com in a private browser window or the Steam mobile app, clear the client's web browser data and cache, and check your purchase history for a pending order before you pay again.",
+ summary="Quick fix for Steam error E502 L3: stop retrying in the client and open store.steampowered.com in a private browser window, or use the Steam mobile app. To keep using the client, go to Steam › Settings › In Game and delete the web browser data, then Steam › Settings › Downloads › Clear Cache. Before you press Purchase again, open Account details › View purchase history. If the order shows as pending, do not buy it a second time.",
+ body="""You add a game to the cart, press the button to pay, and Steam answers with "Something went wrong. We were unable to service your request. Please try again later." and the code E502 L3. Sometimes the store will not even load, and the same message sits where the front page should be.
+The Steam Winter Sale 2026 opened on December 17 and, according to sale trackers, ends on Monday, January 4, 2027 at 10 a.m. Pacific. That is exactly the kind of period when this code turns up, so here is what it means and what you can actually do about it.
+## What E502 L3 is telling you
+The message comes from Steam's side of the connection, not from your PC. Guides that track the error describe it as a bad gateway response from the store: your request reached Steam, and the servers behind the store were too busy or too unsettled to answer it. It tends to appear during large sales, around big launches and around Steam's maintenance window.
+Two things follow from that:
+- Your account is not banned or locked. The code says nothing about you.
+- Nothing you change on your PC can fix Steam's servers. What you can do is take a different route to the store, clear out anything stale on your side, and avoid paying twice.
+Valve has not published a statement on the cause, and the steps below are the ones that Steam users and troubleshooting guides report working. A related code, E502 L2, shows the same message and is handled the same way.
+## Route 1: buy outside the client
+This is the one to try first because it costs nothing and often works within a minute.
+1. Leave the store tab in the Steam client alone
+2. Open a private or incognito window in your browser
+3. Go to store.steampowered.com and sign in
+4. Add the game to the cart and check out there
+A private window starts without old cookies or cached pages, so you get a clean session with the store. If you would rather not sign in on a browser, the Steam mobile app is a second route. Switching the phone from Wi-Fi to cellular data sends the request over a different connection, which helps when the problem sits on your network path.
+The purchase lands on your account either way. The game will be in your library in the client once the payment completes.
+## Route 2: clear what the client has stored
+The Steam client has its own built-in browser for the store, and it can keep showing a saved copy of the failed page. Two settings reset it.
+Delete the web browser data:
+1. In the client, click Steam in the top left
+2. Open Settings
+3. Open In Game
+4. Find Delete Web Browser Data and press Delete, then confirm
+Clear the cache:
+1. Click Steam in the top left
+2. Open Settings
+3. Open Downloads
+4. Press Clear Cache and confirm
+5. Sign back in when Steam restarts
+Clearing the cache signs you out, so have your password and Steam Guard ready. Your installed games are not removed.
+If you use a VPN or a proxy, switch it off before you try the store again. Guides on this error note that they can break store requests on their own.
+## Before you pay again, look for a pending order
+This is the step that saves money. A payment can be accepted on the bank's side while the store still shows the error, so pressing Purchase five times can leave five holds on your card.
+1. Click your profile name in the top right of the client or the website
+2. Open Account details
+3. Open View purchase history
+4. Look for the game with a status of Pending
+If it is there, do not buy it again. Pending holds from failed attempts usually drop off without you doing anything. If the charge stays and the game never arrives, open that purchase in the history and contact Steam Support from it.
+If nothing is listed, wait about 15 minutes and try once more. Steam's load is shown on steamstat.us, a status page run by SteamDB rather than Valve, and it is a quick way to see whether the store is struggling for everyone.
+## If the code keeps coming back
+- Remove the items from the cart, sign out, sign in, and add them again
+- Try a different payment method, or add funds to your Steam Wallet first and pay from the balance
+- On a Steam Deck, press the Steam button, then Power, then Restart
+- Come back outside the busiest hour. The sale has days left, and the discounts do not change while it runs
+## Frequently asked questions
+Q. Does E502 L3 mean my account or card has been blocked?
+A. No. The code describes a failed response from Steam's store servers and is not tied to your account. A card problem shows a different message about the payment itself.
+Q. Will clearing the cache delete my games or saves?
+A. No. Clear Cache under Steam › Settings › Downloads signs you out and resets the client's stored data, and your installed games stay where they are.
+Q. I was charged but the game is not in my library. What now?
+A. Check Account details › View purchase history. If the purchase is pending, wait for it to complete or drop off, and contact Steam Support from that purchase if the charge remains without the game.""",
+ items=[("Steam gift card", s("Steam gift card digital code"), "Wallet funds are a second way to pay when a card checkout keeps failing, and they work in the browser and the mobile app too."),
+  ("1TB NVMe SSD", s("1TB NVMe SSD M.2 2280"), "Room for what you pick up in the sale. Check that your PC has a free M.2 slot before you order."),
+  ("512GB microSD card for Steam Deck", s("512GB microSD card A2 U3"), "Extra storage if the sale purchases are going on a Steam Deck.")]),
 ]
