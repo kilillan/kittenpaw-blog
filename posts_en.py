@@ -3054,4 +3054,81 @@ A. Check Account details › View purchase history. If the purchase is pending, 
  items=[("Steam gift card", s("Steam gift card digital code"), "Wallet funds are a second way to pay when a card checkout keeps failing, and they work in the browser and the mobile app too."),
   ("1TB NVMe SSD", s("1TB NVMe SSD M.2 2280"), "Room for what you pick up in the sale. Check that your PC has a free M.2 slot before you order."),
   ("512GB microSD card for Steam Deck", s("512GB microSD card A2 U3"), "Extra storage if the sale purchases are going on a Steam Deck.")]),
+ dict(slug="marvel-tokon-error-0xc0000142-pc", long=True, cat="MARVEL Tokon", date="2026-12-29",
+ seo_title="0xc0000142 in MARVEL Tokon on PC: 4 Launch Fixes",
+ title="0xc0000142 in MARVEL Tokon on PC: How to Fix the Crash at Launch (Steam and Epic)",
+ desc="To fix error 0xc0000142 in MARVEL Tōkon: Fighting Souls on PC, update the game first: the December 14, 2026 patch fixes this launch crash. If it still will not start, verify the game files in Steam, reinstall the PlayStation PC SDK runtime, then repair Microsoft Visual C++.",
+ summary="Quick fix for error 0xc0000142: update MARVEL Tōkon: Fighting Souls, because the patch released December 14, 2026 lists this launch crash as fixed on PC. In Steam, click Steam › Exit, reopen it, select the game in your Library and press Update. On Epic, restart the launcher and update the game. Still crashing? Go to Properties › Installed Files › Verify integrity of game files, then reinstall the PlayStation PC SDK runtime, and last repair Microsoft Visual C++ from Windows Settings.",
+ body="""You press Play, and instead of the game a Windows error with the code 0xc0000142 appears. The standard Windows wording for this code is "The application was unable to start correctly (0xc0000142). Click OK to close the application." MARVEL Tōkon: Fighting Souls never gets as far as its own menu.
+There is good news on this one. The developer has already shipped a patch that names this code, so a game update comes first. The other three steps are here for anyone who is up to date and still stuck, and each one is labeled with how well proven it is.
+## Why Windows shows this code
+0xc0000142 belongs to Windows, not to the game. Windows shows it when an app, or one of the components the app loads at startup, fails to initialize. Those components are the DLL files and runtimes a game needs before it can draw anything on screen.
+That tells you three useful things:
+- It is not a "your PC is too weak" message, so lowering graphics settings is not the answer.
+- Other programs can show the same code for their own reasons. Advice written for a different app may not apply here.
+- It does not appear on PS5. This page is only for the PC version, on Steam and the Epic Games Store.
+## Fix 1: install the December 14 patch (the developer's fix)
+The patch released December 14, 2026 lists this under its PC fixes: an issue where error "0xc0000142" could appear when launching the game and cause a crash. The same patch also fixed the Epic Games Store version failing to launch in some environments. If your copy is older than that, nothing else on this page matters yet.
+On Steam:
+1. Click Steam › Exit in the top left, so that Steam closes fully. Closing only the window can leave it running
+2. Open Steam again
+3. Go to Library and select MARVEL Tōkon: Fighting Souls
+4. If the button says Update, press it and let the download finish
+5. Start the game
+On the Epic Games Store:
+1. Close the launcher completely and open it again
+2. Update the game
+3. Start it
+To stop falling behind on Steam, right-click the game › Properties › Updates and check how automatic updates are set.
+## Fix 2: let Steam check the installation (a standard step)
+This is general Steam advice and has not been confirmed for this exact error. It is still the sensible next move, because a file that is missing or damaged can stop a game from starting, and the check is safe to run.
+1. In your Library, right-click the game
+2. Choose Properties
+3. Open Installed Files
+4. Click Verify integrity of game files and wait for it to finish
+5. Restart the PC
+6. Launch the game
+Steam downloads only what is missing or damaged. Your saves are not touched.
+## Fix 3: reinstall the PlayStation PC SDK runtime (a player report)
+The game uses a component called the PlayStation PC SDK when it starts. A player on the Steam forum described reinstalling it as the way out of a launch crash. Results are mixed: in that thread, one player said it worked and another said it did not. It was also reported for launch crashes in general, not only for 0xc0000142. Treat it as worth a try, not as a sure thing.
+Remove the current copy:
+1. Open Windows Settings › Apps › Installed apps
+2. Find PlayStation PC SDK and uninstall it
+Install it again from the game's own folder:
+1. In Steam, right-click the game › Manage › Browse local files
+2. Open MTFS › Binaries › Win64 › Prerequisites › PSPCRUNTIME
+3. Right-click the .bat file in that folder and choose Run as administrator. It starts the SDK installer
+4. Finish the installation
+5. Start the game
+You might be tempted to reinstall the whole game instead. According to the player who reported this, that does not repair this component, so the separate reinstall is the part that counts.
+## Fix 4: repair Microsoft Visual C++ (a standard step)
+Many Windows programs depend on the Visual C++ runtime, and a damaged copy can stop an app before it opens. As with Fix 2, this is general Windows advice and is not confirmed for this game.
+1. Open Settings › Apps › Installed apps
+2. Find Microsoft Visual C++ 2015-2022 Redistributable
+3. Click the three dots next to it, then Modify
+4. Choose Repair and let it finish
+5. If both x64 and x86 are listed, repeat the repair for the other one
+6. Restart the PC and launch the game
+## Two suggestions to skip
+You may see people recommend these for launch crashes:
+- Turning off hardware virtualization in the BIOS
+- Removing Windows security updates
+Neither is proven to help here. Both reach well beyond one game: they can affect security or other software on your PC. Leave them alone.
+## Still stuck? What to tell support
+If all four steps fail, contact the game's official support. A complete first message saves a round of questions, so include:
+- The error code, 0xc0000142
+- When it appears, for example right after you press Play
+- Whether you use Steam or the Epic Games Store
+- Which fixes you have tried
+- Your Windows version and graphics card model
+## Frequently asked questions
+Q. Does error 0xc0000142 mean my PC cannot run MARVEL Tōkon?
+A. No. The code means that the app, or a component it loads at startup, failed to initialize. It says nothing about how powerful your PC is.
+Q. Will I lose my saves if I verify the game files?
+A. No. Steam only downloads missing or damaged game files again, and it does not touch your saves.
+Q. I play on the Epic Games Store. Is there a fix for me too?
+A. Yes. Restart the launcher and update the game. The December 14, 2026 patch covers 0xc0000142 on PC and also fixed the Epic version failing to launch in some environments.""",
+ items=[("1TB NVMe SSD", s("1TB NVMe SSD M.2 2280"), "Free space for game updates and reinstalls. It will not fix 0xc0000142 by itself, and you should check that your PC has a free M.2 slot first."),
+  ("16GB DDR4 RAM kit", s("16GB DDR4 RAM kit desktop"), "This error is not a memory shortage, but extra RAM helps if you keep a browser and voice chat open while you play. Check whether your board takes DDR4 or DDR5."),
+  ("Arcade fight stick for PC", s("arcade fight stick PC compatible"), "For when the game starts again. Check that the listing names PC support before you order.")]),
 ]
