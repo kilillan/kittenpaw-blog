@@ -44,6 +44,7 @@ VIDEOS = {
 
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
 PENDING = {
+    "switch2-game-card-yomikomenai": "2905610750070901996",
     "ps5-ce-108262-9": "-5483731393884830742",
     "marvel-tokon-0xc0000142": "2383747939856433173",
     "umamusume-update-dekinai-android12": "5955919429761256555",
@@ -52,6 +53,7 @@ PENDING = {
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
 PENDING_EN = {
+    "helldivers-2-crashing-eac-0xc0000142": "-720179688964272751",
     "marvel-tokon-error-0xc0000142-pc": "-8550194050637479454",
     "ps5-update-26-08-14-42-00-wont-install": "-2361622252033191964",
     "steam-error-e502-l3-winter-sale": "7412079432204305021",
