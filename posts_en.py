@@ -3131,4 +3131,68 @@ A. Yes. Restart the launcher and update the game. The December 14, 2026 patch co
  items=[("1TB NVMe SSD", s("1TB NVMe SSD M.2 2280"), "Free space for game updates and reinstalls. It will not fix 0xc0000142 by itself, and you should check that your PC has a free M.2 slot first."),
   ("16GB DDR4 RAM kit", s("16GB DDR4 RAM kit desktop"), "This error is not a memory shortage, but extra RAM helps if you keep a browser and voice chat open while you play. Check whether your board takes DDR4 or DDR5."),
   ("Arcade fight stick for PC", s("arcade fight stick PC compatible"), "For when the game starts again. Check that the listing names PC support before you order.")]),
+ dict(slug="helldivers-2-crashing-eac-0xc0000142", long=True, cat="Helldivers 2", date="2026-12-30",
+ seo_title="Helldivers 2 0xc0000142 After the EAC Update: 4 Fixes",
+ title="Helldivers 2 Error 0xc0000142: Fix the Crash After the Easy Anti-Cheat Update on PC (Arrowhead's Steps)",
+ desc="To fix error 0xc0000142 in Helldivers 2 after the Easy Anti-Cheat update, restart your PC with Restart, not Shut down: Arrowhead calls this the main fix for the code. If the game still crashes, run GGuninst.exe to remove the old GameGuard files, purge mods and delete the Helldivers2 folder in %appdata%\\Arrowhead, then verify the game files in Steam.",
+ summary="Quick fix for error 0xc0000142 in Helldivers 2: click Start › Power › Restart (not Shut down). Arrowhead's support article calls a restart the main fix for this code. Still crashing? In Steam, right-click HELLDIVERS 2 › Manage › Browse local files and run GGuninst.exe, then delete the GameGuard folder inside bin if it is still there. Next, remove every mod file and delete the Helldivers2 folder in %appdata%\\Arrowhead. Last, go to Properties › Installed Files › Verify integrity of game files.",
+ body="""Helldivers 2 moved from its old anti-cheat, GameGuard, to Easy Anti-Cheat on PC. Since then, some players press Play and get a Windows box instead of a drop pod: "helldivers2.exe - Application Error. The application was unable to start correctly (0xc0000142). Click OK to close the application." Others see no message at all, just Steam flipping back to the Play button.
+Arrowhead has a support article for exactly this, titled "My game is crashing after the switch to EAC!", last updated December 27, 2026. This page walks through that article in order, adds the click paths, and marks clearly where a step comes from the community rather than the studio.
+## Where each step comes from
+- Arrowhead's article: the restart, the GameGuard removal, the mod purge, the AppData folder, drivers and Windows updates, file verification, and the bin and data rebuild
+- Arrowhead's article, with a caveat: running Steam as administrator, which it says works for some players
+- Community wiki: the Easy Anti-Cheat repair command near the end of this page
+Arrowhead also says it is working on a fuller fix on its side. No version or date is given, so the steps below are the current answer.
+## What 0xc0000142 means here
+The code is a general Windows one. It appears when a program cannot finish loading the parts it needs at startup. The Helldivers community wiki lists it under its Windows name, STATUS_DLL_INIT_FAILED. That is why the fixes below are all about what loads with the game: leftover anti-cheat files, mod files, old settings, and damaged game files.
+## Step 1: restart Windows the right way
+This sounds too simple, yet Arrowhead's article calls it the main fix for any 0xc0000142 error, and it is strict about one detail: use Restart, not Shut down. The article says the two are different.
+1. Save anything open and close Steam
+2. Click Start
+3. Click Power
+4. Click Restart
+5. When Windows is back, open Steam and launch the game
+The same section of the article asks you to update your drivers and install any pending Windows updates before that restart. Check Settings › Windows Update first, then restart once.
+## Step 2: remove what GameGuard left behind
+The old anti-cheat can leave files in the game folder. Arrowhead's article gives two actions.
+1. Open your Steam Library
+2. Right-click HELLDIVERS 2
+3. Choose Manage › Browse local files
+4. Find GGuninst.exe and run it. The article points to the EasyAntiCheat folder for this file. If Windows asks for permission, click Yes
+5. Now open the bin folder. If a folder named GameGuard is still there, delete the whole GameGuard folder
+The full path of that leftover folder, as written in the article, is Steam\\steamapps\\common\\Helldivers 2\\bin\\GameGuard.
+## Step 3: purge mods and clear the Arrowhead AppData folder
+Arrowhead asks for this even if you removed your mods long ago, because uninstalling a mod does not always remove its files.
+1. If you use a mod manager, run its Purge Mods function. Otherwise remove every mod file by hand
+2. Press Windows + R
+3. Type %appdata%\\Arrowhead and press Enter
+4. Delete the folder named Helldivers2
+The game makes a new Helldivers2 folder on the next launch. Your settings file lives in that folder, so expect to set graphics and controls again.
+## Step 4: verify the files, then rebuild bin and data
+1. In your Steam Library, right-click HELLDIVERS 2
+2. Choose Properties
+3. Open Installed Files
+4. Click Verify integrity of game files and wait for it to finish
+5. Launch the game
+If it still crashes, the article has a second, heavier pass:
+1. Right-click HELLDIVERS 2 › Manage › Browse local files
+2. Delete the bin folder and the data folder
+3. Run Verify integrity of game files again. Steam downloads fresh copies of both folders
+4. Launch the game
+This is a large download, so check your free disk space before you delete anything.
+## Two more things worth trying
+- Run Steam as administrator. Close Steam, right-click its shortcut, choose Run as administrator, then start the game. Arrowhead's article says this works for some players.
+- Repair Easy Anti-Cheat. This one is from the community wiki, not from Arrowhead. In the game's EasyAntiCheat folder, right-click EasyAntiCheat_EOS_Setup.exe, choose Run as administrator, and pick Install or Repair.
+## When to contact Arrowhead
+If the game still fails and a crash report window offers to create a memory dump, let it. Then open a Player Support ticket with Arrowhead and attach the dump. That is the route the article asks for, and it gives the studio the data for the fuller fix it says it is working on.
+## Frequently asked questions
+Q. Does error 0xc0000142 mean my Helldivers 2 install is ruined?
+A. No. Arrowhead's own article treats it as fixable, and its main fix is a proper Windows restart. A reinstall is not on its list. The heaviest step it gives is deleting the bin and data folders and verifying the files.
+Q. Will deleting the Helldivers2 folder in AppData erase my progress?
+A. That folder holds local settings such as your configuration file, so your options reset. This page does not ask you to touch anything else, and the game recreates the folder the next time it starts.
+Q. Is this a PlayStation 5 problem too?
+A. The Arrowhead article covers Steam on Windows only, and every step in it is a PC step. On console, install the latest game update and contact support if the game will not start.""",
+ items=[("1TB NVMe SSD", s("1TB NVMe SSD M.2 2280"), "Step 4 downloads the bin and data folders again, and the game is large. A second fast drive gives it room. Check that your PC has a free M.2 slot first."),
+  ("Xbox Wireless Controller for PC", s("Xbox wireless controller PC"), "For when you are back on the ground. It works on Windows over USB-C or Bluetooth."),
+  ("Gaming headset with microphone", s("gaming headset microphone PC"), "Helldivers 2 is a co-op game, and calling out stratagems is half of it. Pick one with a mic that mutes when you flip it up.")]),
 ]

@@ -38,6 +38,7 @@ LABELS = {
     "silver-palace-pc-fatal-error": ("Fatal error!", "白銀の城 PC版が落ちる時の直し方"),
     "umamusume-renkei-password-mukou": ("連携パスワード無効", "ウマ娘 再設定と引き継ぎの手順"),
     "ps5-ce-108262-9": ("CE-108262-9", "PS5 読み取りエラーの公式手順4つ"),
+    "switch2-game-card-yomikomenai": ("読み込めません", "Switch 2 ゲームカードの直し方4つ"),
     "marvel-tokon-0xc0000142": ("0xc0000142", "MARVEL Tōkon PC版が起動しない時の直し方"),
     "umamusume-update-dekinai-android12": ("Android 12以上", "ウマ娘 アップデートできない時"),
     "aot3-steam-controller-not-working": ("反応しない", "進撃の巨人3 Steam コントローラー"),
