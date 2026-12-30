@@ -3195,4 +3195,70 @@ A. The Arrowhead article covers Steam on Windows only, and every step in it is a
  items=[("1TB NVMe SSD", s("1TB NVMe SSD M.2 2280"), "Step 4 downloads the bin and data folders again, and the game is large. A second fast drive gives it room. Check that your PC has a free M.2 slot first."),
   ("Xbox Wireless Controller for PC", s("Xbox wireless controller PC"), "For when you are back on the ground. It works on Windows over USB-C or Bluetooth."),
   ("Gaming headset with microphone", s("gaming headset microphone PC"), "Helldivers 2 is a co-op game, and calling out stratagems is half of it. Pick one with a mic that mutes when you flip it up.")]),
+ dict(slug="path-of-exile-2-lag-fix-pc", long=True, cat="Path of Exile 2", date="2026-12-31",
+ seo_title="Path of Exile 2 Lag Fix on PC: Stop Stuttering (1.0)",
+ title="Path of Exile 2 Lag Fix on PC: How to Stop Stuttering and FPS Drops in 1.0",
+ desc="To fix lag and stuttering in Path of Exile 2 on PC, switch the renderer under Options › Graphics › Renderer (DirectX 12 to Vulkan, or back) and restart the game. If it still hitches, delete the ShaderCache folders in %appdata%\\Path of Exile 2, set the game to High performance in Windows Graphics settings, and close overlays such as MSI Afterburner and the Steam Overlay.",
+ summary="Quick fix for Path of Exile 2 lag and stuttering on PC: open Options › Graphics › Renderer, change DirectX 12 to Vulkan (or Vulkan to DirectX 12), and restart the game. Still hitching? Close the game, press Windows + R, open %appdata%\\Path of Exile 2 and delete every folder that starts with ShaderCache. Then set the game to High performance under Settings › System › Display › Graphics, and quit MSI Afterburner, RivaTuner and the Steam Overlay. These are community-confirmed fixes, not an official Grinding Gear Games list.",
+ body="""Path of Exile 2 left early access on December 11, 2026, and the patches have not stopped since: 1.0.1 arrived on December 23 and hotfixes followed over the holidays. Several of them fixed crashes. None of them promised to end stutter, and players on perfectly capable PCs still report a game that hitches when a pack explodes, freezes for a beat on entering a new area, or drops frames in town.
+This page covers the four changes that players report working most often, in the order that costs you the least time. One thing up front: Grinding Gear Games has not published an official "lag fix" list. Everything here comes from player guides and forum threads, so treat each step as a test. Change one thing, play for ten minutes, and keep it only if the game feels better.
+## First, work out which kind of lag you have
+"Lag" covers two different problems, and only one of them lives on your PC.
+- Stutter and FPS drops: the picture freezes or jerks, but when it recovers your character is where you expected. This is a rendering problem. The four fixes below are for this
+- Network lag: enemies and your character snap back to an earlier position, or skills fire late. This is the connection to the server. Skip to "If the lag is really your connection"
+- Hitching only in the first minutes after a patch: normal. The game is rebuilding its shaders. Give it one full map before you change anything
+## Fix 1: switch the renderer
+Path of Exile 2 can draw the game with DirectX 12 or with Vulkan. They build and cache shaders in different ways, and on a given graphics card and driver one of them usually behaves better than the other.
+1. Open Options
+2. Go to Graphics
+3. Find Renderer
+4. If it says DirectX 12, pick Vulkan. If it says Vulkan, pick DirectX 12
+5. Save, then close the game completely and start it again
+The first run on a new renderer will stutter while it compiles shaders. Judge it on the second map, not the first.
+If the game is too unstable to reach the Options menu, the same setting is in a text file. Open Documents › My Games › Path of Exile 2, open the file named poe2_production_Config, and change the renderer entry between DirectX12 and Vulkan.
+## Fix 2: clear the shader cache
+The game stores compiled shaders on disk so it does not have to rebuild them every session. After a run of patches and driver updates, that cache can hold stale entries, and the game hitches every time it trips over one.
+1. Close Path of Exile 2
+2. Press Windows + R
+3. Type %appdata%\\Path of Exile 2 and press Enter
+4. Delete every folder whose name starts with ShaderCache (for example ShaderCacheVulkan, or the one for DirectX)
+5. Start the game and play for a few minutes
+Delete only those folders. Nothing in them is a save or a setting, and the game recreates them on its own. Expect the first few minutes to be rough while the cache refills, then check whether the regular hitching is gone.
+## Fix 3: make Windows use the fast graphics card
+This one matters most on laptops and on desktops whose processor has built-in graphics. Windows sometimes starts a game on the weak chip, and the result looks exactly like lag.
+1. Open Settings
+2. Go to System › Display
+3. Open Graphics
+4. Add the game as a desktop app: browse to the Path of Exile 2 .exe in the folder where the game is installed
+5. Select it in the list and open Options
+6. Choose High performance and save
+Restart the game afterwards. If the game was already on the right card, this changes nothing and does no harm.
+## Fix 4: close overlays and monitoring tools
+Tools that draw on top of the game hook into every frame it renders. Player guides for 1.0 single out two of them.
+1. Quit MSI Afterburner and RivaTuner Statistics Server from the system tray (closing the window is not enough)
+2. In your Steam Library, right-click Path of Exile 2
+3. Choose Properties
+4. On the General tab, turn off "Enable the Steam Overlay while in-game"
+5. Restart the game
+If you like having a frame counter, turn it back on later, once you know the game runs smoothly without it.
+## After every patch
+Two habits save a lot of confusion during a busy patch month.
+- Fully restart the client after a hotfix. Player guides note that some hotfixes only apply their client changes after a complete restart, so a game left open overnight may still be running the old code
+- Verify the files if a patch was interrupted: in Steam, right-click Path of Exile 2 › Properties › Installed Files › Verify integrity of game files
+## If the lag is really your connection
+When the world rubber-bands rather than stutters, the fixes above will not help. Things worth trying, taken from the same player guides:
+- Turn off any VPN
+- Pick a different gateway on the login screen
+- Stay in the login queue once you are in it. Leaving puts you at the back of a new one
+Between December 19 and 22, players on several European and US gateways reported disconnects that no local change fixed. When that happens, it is a server-side problem and the only real option is to wait.
+## Frequently asked questions
+Q. Is Vulkan or DirectX 12 better for Path of Exile 2?
+A. Neither wins on every PC. Results depend on your graphics card and driver, so the reliable method is to try the one you are not using, play a full map, and keep whichever feels smoother.
+Q. Will deleting the ShaderCache folders remove my characters or settings?
+A. No. Characters are stored on the game servers, and the ShaderCache folders hold only compiled shaders. The game rebuilds them the next time it runs, which causes some stutter for the first few minutes.
+Q. The game stutters only right after an update. Is something broken?
+A. Usually not. A patch or a new graphics driver makes the game compile its shaders again, and that shows up as hitching in the first areas you load. If it has not settled after a few maps, start with Fix 1.""",
+ items=[("1TB NVMe SSD", s("1TB NVMe SSD M.2 2280"), "Shader caches and area loads both hit the drive. If the game sits on a hard disk, moving it to an NVMe drive is the hardware change you will notice most. Check for a free M.2 slot first."),
+  ("32GB DDR5 RAM kit", s("32GB DDR5 RAM kit"), "Helps when the game shares memory with a browser, a trade site and voice chat. Check whether your motherboard takes DDR5 or DDR4 before ordering."),
+  ("Cat 6 Ethernet cable", s("Cat 6 ethernet cable"), "For the network kind of lag. A wired connection removes Wi-Fi drops from the list of suspects.")]),
 ]
