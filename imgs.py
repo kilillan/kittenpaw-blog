@@ -40,6 +40,7 @@ LABELS = {
     "ps5-ce-108262-9": ("CE-108262-9", "PS5 読み取りエラーの公式手順4つ"),
     "switch2-game-card-yomikomenai": ("読み込めません", "Switch 2 ゲームカードの直し方4つ"),
     "aot3-switch2-ochiru": ("突然終了する", "進撃の巨人3 Switch 2の直し方5つ"),
+    "windows-update-download-machi": ("ダウンロード待ち", "Windows Updateが進まない時の直し方4つ"),
     "marvel-tokon-0xc0000142": ("0xc0000142", "MARVEL Tōkon PC版が起動しない時の直し方"),
     "umamusume-update-dekinai-android12": ("Android 12以上", "ウマ娘 アップデートできない時"),
     "aot3-steam-controller-not-working": ("反応しない", "進撃の巨人3 Steam コントローラー"),

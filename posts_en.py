@@ -3261,4 +3261,71 @@ A. Usually not. A patch or a new graphics driver makes the game compile its shad
  items=[("1TB NVMe SSD", s("1TB NVMe SSD M.2 2280"), "Shader caches and area loads both hit the drive. If the game sits on a hard disk, moving it to an NVMe drive is the hardware change you will notice most. Check for a free M.2 slot first."),
   ("32GB DDR5 RAM kit", s("32GB DDR5 RAM kit"), "Helps when the game shares memory with a browser, a trade site and voice chat. Check whether your motherboard takes DDR5 or DDR4 before ordering."),
   ("Cat 6 Ethernet cable", s("Cat 6 ethernet cable"), "For the network kind of lag. A wired connection removes Wi-Fi drops from the list of suspects.")]),
+ dict(slug="rust-new-engine-not-launching-crash", long=True, cat="Rust", date="2027-01-01",
+ seo_title="Rust New Engine Not Launching or Crashing: 4 Fixes",
+ title="Rust New Engine Not Launching or Crashing: Bootstrap Tier0 and CChromaEditorLibrary64 Fixes",
+ desc="If Rust's new engine closes at Bootstrap Tier0 or shows a CChromaEditorLibrary64 error, update your graphics driver first, because the new engine only runs on Vulkan. For the Chroma error, add -rgbeffects.enabled false to Rust's launch options in Steam. AMD players report fewer crashes with Anti-Aliasing and Upscaling set to None, and you can always go back to Default Public Version.",
+ summary="Quick fix when Rust's new engine stops at Bootstrap Tier0 or will not launch: update your graphics driver (a clean install on NVIDIA, the newest Adrenalin on AMD), then verify Rust's files in Steam. The new engine only runs on Vulkan, so a broken driver stops it at launch. For the CChromaEditorLibrary64 error, add -rgbeffects.enabled false to Rust's launch options. If nothing helps, switch back to Default Public Version in Steam: you keep your servers, your wipe and your base. These are fixes players report for a test build, not an official Facepunch list.",
+ body="""You opted in to Rust's new engine, pressed Play, and the game closed again. Maybe it stopped at Bootstrap Tier0, maybe it showed an error about CChromaEditorLibrary64, or maybe it ran for twenty minutes and then died on a server. This guide sorts those problems by symptom and starts with the easiest thing to try.
+Please read this first: the new engine is a public test branch, not a finished release. The fixes below are reported by the community. They come from the Output Lag guide to the Rust new engine (updated December 25, 2026) and from the bug-report channel on the official Rust Discord. They are not an official Facepunch fix list, and they do not work for everyone.
+## What the new engine test is, and what the errors mean
+Facepunch is replacing Unity with its own engine for Rust. It announced the change on December 3, 2026, and opened the client as a public test on December 18, 2026, on a Steam beta branch called new-engine. On Windows it is a download of about 48 GB and takes about 71 GB on an SSD once installed.
+Match what you see to the likely cause:
+- The game closes at Bootstrap Tier0, or while joining a server: reported mostly on AMD cards. On December 18, Facepunch said it was investigating a shader bug
+- An error names CChromaEditorLibrary64: this is the Razer Chroma library, which belongs to the RGB lighting effects
+- It will not launch on an NVIDIA card: often an outdated or broken graphics driver
+- It crashes after 5 to 40 minutes on a server: lighter graphics settings and regular restarts are the advice here
+- It closes right away on an old PC: the processor probably lacks AVX2. That is the guide's inference, and it points to Intel chips from before 2013
+## Start with the graphics driver, then verify the files
+The new engine runs only on Vulkan. There is no other graphics API to fall back on, so an old or damaged driver can stop the game before you see a menu.
+On an NVIDIA card:
+1. Download the current driver for your card and do a clean installation
+2. In Steam, right-click Rust and choose Properties
+3. Open Installed Files
+4. Click Verify integrity of game files and let Steam finish
+5. Launch Rust again
+On an AMD card, install the newest AMD Adrenalin driver, let Steam finish any Rust update so you are on the latest game build, and launch again.
+You may also see advice to do a clean uninstall and roll back to Adrenalin 25.12.1. Some AMD players on the Rust Discord said that cured their launch crashes, but reactions were mixed. Treat it as an experiment, not a known fix.
+## Clear the CChromaEditorLibrary64 error with one launch option
+According to the Output Lag guide, this is the setting Facepunch suggested. It turns off Rust's RGB lighting effects, which is the part of the game that uses the library named in the error.
+1. In Steam, right-click Rust and choose Properties
+2. Stay on the General tab and find Launch Options
+3. Add this text exactly as written: -rgbeffects.enabled false
+4. Close the window and start the game
+Keep the hyphen at the start and the space before the word false.
+## If Rust crashes on an AMD card, or after a while on a server
+Several AMD players on the Rust Discord report that switching off two display settings stopped their crashes. Others still crash with both off, so this is a workaround and not a cure. You also need to be able to reach the menu to try it.
+1. In the game, open Settings, then Screen
+2. Set Anti-Aliasing to None
+3. Set Upscaling to None
+4. Join a server and play for a while to test it
+If the game runs well at first and then crashes after 5 to 40 minutes, the guide suggests three more steps:
+- Lower the graphics preset
+- Turn global illumination down
+- Restart the game between long sessions
+## Switch back to the normal version of Rust
+Do this when nothing else has worked, when your processor is old, or when you just want to play tonight. You return to the regular client on the same servers and in the same wipe.
+1. In Steam, right-click Rust and choose Properties
+2. Open Game Versions & Betas
+3. Select Default Public Version
+4. Wait while Steam downloads the regular files again, about 34 GB on Windows
+Watch the clock: the guide warns against switching in the hour before a wipe. To try the test again later, pick new-engine in the same menu. You do not need an access code.
+## AMD cards that still have no working fix
+For some AMD owners, no setting helps yet. As of December 22 and 23, 2026, the RX 6700 XT, RX 7700 XT and RX 7800 XT were still reported as failing to launch. An update on December 22 also broke the game on some RX 9000 cards.
+If you have one of these and the driver step changed nothing, go back to Default Public Version and wait for a newer test build. Reinstalling the test again and again only costs you a 48 GB download each time.
+## Before you report a crash
+A good report helps get the test build fixed. There are three things to know:
+- In the game: press F7 to send a crash report
+- On your PC: crash files are saved under AppData\\Local\\Temp\\Facepunch Studios LTD\\Rust\\crashes
+- On Discord: reports go in the #new-engine-bug-reports channel on the official Rust Discord
+## Frequently asked questions
+Q. Will I lose my base if I switch back to the default version?
+A. No. Both versions play on the same servers and in the same wipe, so your base and progress carry over. Just avoid switching in the last hour before a wipe.
+Q. Do I need a new graphics card for Rust's new engine?
+A. Not necessarily. The engine needs working Vulkan support, so update your driver before you think about hardware. The Output Lag guide says cards in the RTX 3060 class or newer see gains. If the game closes right away on a very old PC, the processor may be the problem instead, because the engine probably needs AVX2.
+Q. When does Rust's new engine release?
+A. There is no release date yet. The public test opened on December 18, 2026, and the next devblog is expected on January 7, 2027.""",
+ items=[("1TB NVMe SSD", s("1TB NVMe SSD M.2 2280"), "The new engine test takes about 71 GB on an SSD, on top of the regular game if you keep both. Check for a free M.2 slot first."),
+  ("GeForce RTX 5060 graphics card", s("GeForce RTX 5060 graphics card"), "The guide says cards in the RTX 3060 class or newer see gains from the new engine. Only worth it if your current card is older than that."),
+  ("32GB DDR5 RAM kit", s("32GB DDR5 RAM kit"), "Rust is heavy on memory on busy servers. Check whether your motherboard takes DDR5 or DDR4 before ordering.")]),
 ]
