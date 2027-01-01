@@ -3328,4 +3328,59 @@ A. There is no release date yet. The public test opened on December 18, 2026, an
  items=[("1TB NVMe SSD", s("1TB NVMe SSD M.2 2280"), "The new engine test takes about 71 GB on an SSD, on top of the regular game if you keep both. Check for a free M.2 slot first."),
   ("GeForce RTX 5060 graphics card", s("GeForce RTX 5060 graphics card"), "The guide says cards in the RTX 3060 class or newer see gains from the new engine. Only worth it if your current card is older than that."),
   ("32GB DDR5 RAM kit", s("32GB DDR5 RAM kit"), "Rust is heavy on memory on busy servers. Check whether your motherboard takes DDR5 or DDR4 before ordering.")]),
+ dict(slug="bannerlord-crash-on-launch-1-5-8", long=True, cat="Mount & Blade II: Bannerlord", date="2027-01-02",
+ seo_title="Bannerlord Crash on Launch After 1.5.8: 4 Fixes",
+ title="Bannerlord Crash on Launch After Patch 1.5.8: Let War Sails 1.3.8 Finish, Verify Files, Then Check Mods",
+ desc="If Bannerlord crashes on launch after patch 1.5.8, do not press Play until both the base game and the War Sails 1.3.8 update have finished downloading. Then verify the game files in Steam and start once with every third-party module unticked. On PlayStation and Xbox, use Check for Update, because the console patch can arrive a few hours late.",
+ summary="Quick fix for the Bannerlord crash on launch after patch 1.5.8: open Steam's Downloads page and wait until both Mount & Blade II: Bannerlord 1.5.8 and War Sails 1.3.8 have finished, because the game crashes if only one of them is updated. Then right-click Bannerlord, choose Properties, Installed Files, Verify integrity of game files. If it still crashes, untick every third-party module in the launcher. On console, use Check for Update for the game and the expansion.",
+ body="""Bannerlord patch 1.5.8 went out on December 30, 2026, together with War Sails 1.3.8. Since then a lot of players have pressed Play and gone straight back to the desktop. There is no error code to search for with this one. The game simply closes while it is starting.
+The cause is unusually well understood for a launch crash, because the studio described it in advance. According to the coverage of TaleWorlds' patch notes, the base game and the War Sails expansion are two separate downloads, and the game crashes if you start it while only one of them has been updated. So most of this guide is about making sure the two versions match, and only then looking at files and mods.
+A note on sources: the TaleWorlds patch notes page would not load for us, so the studio's warning is reported here as news sites relayed it on December 30 and 31, not quoted from the page itself. Steps that come from players instead of the studio are marked.
+## Why a version mismatch stops the game
+War Sails is an expansion that plugs into the base game. Patch 1.5.8 changes the base game, and 1.3.8 changes the expansion to match. Steam and the consoles treat these as two items in the download queue. If the base game finishes first and you launch right away, the new game loads an old expansion, and it falls over before the menu.
+This also explains why the crash hit people with no mods at all, and why it often fixed itself an hour later.
+## Fix 1: wait until both downloads have finished
+On Steam:
+1. Do not press Play yet
+2. Click Downloads at the bottom of the Steam window
+3. Check that nothing for Mount & Blade II: Bannerlord or War Sails is queued, paused or in progress
+4. If an update shows as finished but the game still behaves like the old version, close Steam completely and open it again
+5. Start the game
+This is the step the studio itself pointed to. It costs nothing, so do it before anything else.
+## Fix 2: verify the game files on Steam
+An update that was interrupted can leave files missing or half written.
+1. Open your Steam Library
+2. Right-click Mount & Blade II: Bannerlord
+3. Choose Properties
+4. Open the Installed Files tab
+5. Click Verify integrity of game files
+6. Wait for Steam to finish, then launch
+If you own War Sails, open the DLC tab in the same Properties window first and confirm the expansion is ticked. Steam then checks it together with the base game.
+On other PC stores the same check has a different name. In the Epic Games Launcher it is Library, the three-dot menu on the game, Manage, then Verify. In GOG Galaxy, select the game, open the settings menu beside Play, then Manage installation and Verify / Repair.
+## Fix 3: start once without mods
+Mods are the other common reason a Bannerlord patch day ends in a crash. A module built for the previous version can break the moment the game updates.
+1. Open the Bannerlord launcher
+2. Untick every third-party module, leaving only the official ones
+3. Press Play
+If the game now starts, a mod is the cause. Update your framework mods first (Harmony, ButterLib and similar), then switch the others back on a few at a time until the crash returns. Reports on the patch say 1.5.8 should now show a warning that names the module behind a mod version crash, which makes this search much shorter than it used to be.
+## Fix 4: on PlayStation and Xbox, ask for the update
+Consoles have no verify button, and the console patch can appear a few hours after the PC one. Reinstalling will not make it arrive sooner.
+- PlayStation: highlight the game on the home screen, press the Options button, choose Check for Update. Do the same for War Sails if it shows as a separate item
+- Xbox: open My games & apps, choose Manage, then Updates, and let the queue clear for the game and the expansion
+Then launch. If only one of the two has updated so far, wait for the other.
+## If it still crashes on PC (community steps)
+These two come from players on the Steam forums, not from TaleWorlds. Try them in this order.
+1. Reset the configuration. Open Documents, then the Mount and Blade II Bannerlord folder, and rename the Configs folder to Configs.old. The game creates fresh settings on the next start. You will need to set your graphics options again
+2. Reinstall as a last resort. Copy Documents\\Mount and Blade II Bannerlord\\Game Saves somewhere safe first, then uninstall and reinstall the game and War Sails
+When the crash reporter appears, note the Crash Identifier it gives you. The studio asks for that when you report a crash on the TaleWorlds forums. Logs are kept in C:\\ProgramData\\Mount and Blade II Bannerlord\\logs.
+## Frequently asked questions
+Q. Is there an error code for the Bannerlord 1.5.8 launch crash?
+A. No. The game closes during startup without a code. If you see a crash reporter window, the Crash Identifier in it is what support will ask for.
+Q. I do not own War Sails. Can I still get this crash?
+A. The mismatch crash needs the expansion, so without it you are more likely looking at an interrupted update or an outdated mod. Go straight to Fix 2 and Fix 3.
+Q. Will verifying files or resetting Configs delete my saves?
+A. No. Verifying only replaces game files, and the Configs folder holds settings. Saves live in a separate Game Saves folder. Back that folder up before a full reinstall anyway.""",
+ items=[("1TB NVMe SSD", s("1TB NVMe SSD M.2 2280"), "Patch days are easier with room to spare, and Bannerlord's long campaign loads are much shorter on an NVMe drive. Check for a free M.2 slot first."),
+  ("Cat 6 Ethernet cable", s("Cat 6 ethernet cable"), "Two separate downloads have to finish before the game will start. A wired connection makes a half-finished update less likely."),
+  ("64GB USB flash drive", s("64GB USB flash drive"), "For a copy of your Game Saves folder before you reinstall or experiment with mods.")]),
 ]
