@@ -51,6 +51,7 @@ PENDING = {
     "umamusume-update-dekinai-android12": "5955919429761256555",
     "gta6-ssd-osusume": "-6346835893294772768",
     "aot3-switch2-ochiru": "756133051358528805",
+    "azur-promilia-pc-error-4551": "239232790427812773",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
@@ -61,4 +62,5 @@ PENDING_EN = {
     "steam-error-e502-l3-winter-sale": "7412079432204305021",
     "aion-2-not-launching-1138-100134": "-1617583689726144607",
     "rust-new-engine-not-launching-crash": "8300506729531524372",
+    "bannerlord-crash-on-launch-1-5-8": "-2234699341436008402",
 }
