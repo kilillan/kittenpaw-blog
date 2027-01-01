@@ -3195,7 +3195,7 @@ A. The Arrowhead article covers Steam on Windows only, and every step in it is a
  items=[("1TB NVMe SSD", s("1TB NVMe SSD M.2 2280"), "Step 4 downloads the bin and data folders again, and the game is large. A second fast drive gives it room. Check that your PC has a free M.2 slot first."),
   ("Xbox Wireless Controller for PC", s("Xbox wireless controller PC"), "For when you are back on the ground. It works on Windows over USB-C or Bluetooth."),
   ("Gaming headset with microphone", s("gaming headset microphone PC"), "Helldivers 2 is a co-op game, and calling out stratagems is half of it. Pick one with a mic that mutes when you flip it up.")]),
- dict(slug="path-of-exile-2-lag-fix-pc", long=True, cat="Path of Exile 2", date="2026-12-31",
+ dict(slug="path-of-exile-2-lag-fix-pc", long=True, cat="Path of Exile 2", date="2026-12-31", yt="PVt5GiQtJmY",
  seo_title="Path of Exile 2 Lag Fix on PC: Stop Stuttering (1.0)",
  title="Path of Exile 2 Lag Fix on PC: How to Stop Stuttering and FPS Drops in 1.0",
  desc="To fix lag and stuttering in Path of Exile 2 on PC, switch the renderer under Options › Graphics › Renderer (DirectX 12 to Vulkan, or back) and restart the game. If it still hitches, delete the ShaderCache folders in %appdata%\\Path of Exile 2, set the game to High performance in Windows Graphics settings, and close overlays such as MSI Afterburner and the Steam Overlay.",
