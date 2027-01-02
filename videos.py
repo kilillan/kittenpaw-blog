@@ -41,6 +41,7 @@ VIDEOS = {
     "silver-palace-pc-fatal-error": "Uew8kmlBBjY",
     "umamusume-renkei-password-mukou": "RpUaNpfPs7A",
     "windows-update-download-machi": "Nd4NHUnMb8g",
+    "azur-promilia-pc-error-4551": "TkBcZ0NSbZw",
 }
 
 # 記事スラッグ → Metricool投稿のuuid（公開待ち）。公開後に動画IDを VIDEOS に移す。
@@ -51,7 +52,6 @@ PENDING = {
     "umamusume-update-dekinai-android12": "5955919429761256555",
     "gta6-ssd-osusume": "-6346835893294772768",
     "aot3-switch2-ochiru": "756133051358528805",
-    "azur-promilia-pc-error-4551": "239232790427812773",
 }
 
 # English guide slug → Metricool post uuid of its English long-form (waiting to publish). A daily job moves these to the yt field in posts_en.py.
